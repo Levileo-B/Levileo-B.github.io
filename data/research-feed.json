@@ -1,54 +1,54 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-28T09:27:20.959436+00:00",
-  "attempted_at": "2026-11-28T09:27:20.959436+00:00",
+  "updated": "2026-11-29T09:27:29.579746+00:00",
+  "attempted_at": "2026-11-29T09:27:29.579746+00:00",
   "sources": [
     {
       "journal_id": "frontiers",
       "status": "ok",
-      "last_success": "2026-11-28T09:27:20.959436+00:00",
+      "last_success": "2026-11-29T09:27:29.579746+00:00",
       "errors": []
     },
     {
       "journal_id": "isprs",
       "status": "ok",
-      "last_success": "2026-11-28T09:27:20.959436+00:00",
+      "last_success": "2026-11-29T09:27:29.579746+00:00",
       "errors": []
     },
     {
       "journal_id": "jfr",
       "status": "ok",
-      "last_success": "2026-11-28T09:27:20.959436+00:00",
+      "last_success": "2026-11-29T09:27:29.579746+00:00",
       "errors": []
     },
     {
       "journal_id": "ral",
       "status": "ok",
-      "last_success": "2026-11-28T09:27:20.959436+00:00",
+      "last_success": "2026-11-29T09:27:29.579746+00:00",
       "errors": []
     },
     {
       "journal_id": "ras",
       "status": "ok",
-      "last_success": "2026-11-28T09:27:20.959436+00:00",
+      "last_success": "2026-11-29T09:27:29.579746+00:00",
       "errors": []
     },
     {
       "journal_id": "remote-sensing",
       "status": "ok",
-      "last_success": "2026-11-28T09:27:20.959436+00:00",
+      "last_success": "2026-11-29T09:27:29.579746+00:00",
       "errors": []
     },
     {
       "journal_id": "scientific-reports",
       "status": "ok",
-      "last_success": "2026-11-28T09:27:20.959436+00:00",
+      "last_success": "2026-11-29T09:27:29.579746+00:00",
       "errors": []
     },
     {
       "journal_id": "tro",
       "status": "ok",
-      "last_success": "2026-11-28T09:27:20.959436+00:00",
+      "last_success": "2026-11-29T09:27:29.579746+00:00",
       "errors": []
     }
   ],
@@ -2375,66 +2375,6 @@
       ],
       "kind": "期刊论文",
       "url": "https://doi.org/10.1002/rob.70260",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1002/rob.70254",
-      "title": "Performance Evaluation of Different Laser SLAM Algorithms for Unmanned Mining Vehicles",
-      "journal_id": "jfr",
-      "published": "2026-06-01",
-      "topics": [
-        "navigation"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1002/rob.70254",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1016/j.isprsjprs.2026.04.019",
-      "title": "GateMamba: Feature gated mixer in state space model for point cloud 3D object detection",
-      "journal_id": "isprs",
-      "published": "2026-06",
-      "topics": [
-        "point-cloud"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1016/j.isprsjprs.2026.04.019",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1016/j.isprsjprs.2026.03.037",
-      "title": "Ranking-aware continual learning for LiDAR place recognition",
-      "journal_id": "isprs",
-      "published": "2026-06",
-      "topics": [
-        "point-cloud"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1016/j.isprsjprs.2026.03.037",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1016/j.isprsjprs.2026.03.036",
-      "title": "AGI2P: Benchmarking Aerial–Ground Image-to-Point cloud localization with a large-scale dataset",
-      "journal_id": "isprs",
-      "published": "2026-06",
-      "topics": [
-        "point-cloud"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1016/j.isprsjprs.2026.03.036",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1016/j.isprsjprs.2026.03.033",
-      "title": "Through the perspective of LiDAR: A feature-enriched and uncertainty-aware annotation pipeline for terrestrial point cloud segmentation",
-      "journal_id": "isprs",
-      "published": "2026-06",
-      "topics": [
-        "point-cloud"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1016/j.isprsjprs.2026.03.033",
       "source": "crossref"
     }
   ]
