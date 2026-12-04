@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-03T18:14:48+00:00",
-  "updated": "2026-12-03T18:14:48+00:00",
+  "generated_at": "2026-12-04T09:44:31+00:00",
+  "updated": "2026-12-04T09:44:31+00:00",
   "timezone": "Asia/Singapore",
   "limit": 10,
   "week": {
     "start": "2026-11-30T00:00:00+08:00",
-    "end": "2026-12-03T18:14:48+00:00",
-    "total": 376,
+    "end": "2026-12-04T09:44:31+00:00",
+    "total": 437,
     "items": [
       {
         "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security",
@@ -22,6 +22,52 @@
         ],
         "source_count": 2,
         "observed_days": 2
+      },
+      {
+        "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+        "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+        "date": "2026-12-04T07:16:32+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "综合",
+          "财经"
+        ],
+        "sources": [
+          "BBC Business",
+          "BBC World"
+        ],
+        "source_count": 2,
+        "observed_days": 1
+      },
+      {
+        "title": "How I almost found the eMudhra d=4 Private Key",
+        "link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+        "date": "2026-12-03T22:33:57+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发"
+        ],
+        "sources": [
+          "Hacker News",
+          "Lobsters"
+        ],
+        "source_count": 2,
+        "observed_days": 1
+      },
+      {
+        "title": "Rex is now available to everyone",
+        "link": "https://www.superlogical.com/updates/rex-available-to-everyone",
+        "date": "2026-12-03T17:20:53+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发"
+        ],
+        "sources": [
+          "Hacker News",
+          "Lobsters"
+        ],
+        "source_count": 2,
+        "observed_days": 1
       },
       {
         "title": "Tech companies issue urgent call for advanced security over AI threat",
@@ -112,48 +158,6 @@
         ],
         "source_count": 1,
         "observed_days": 4
-      },
-      {
-        "title": "New drug burns fat even on a diet packed with fat and sugar",
-        "link": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
-        "date": "2026-12-01T12:56:20+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "科研"
-        ],
-        "sources": [
-          "ScienceDaily"
-        ],
-        "source_count": 1,
-        "observed_days": 3
-      },
-      {
-        "title": "派评 | 近期值得关注的 App",
-        "link": "https://sspai.com/post/119811",
-        "date": "2026-11-30T09:47:40+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "科技"
-        ],
-        "sources": [
-          "少数派"
-        ],
-        "source_count": 1,
-        "observed_days": 3
-      },
-      {
-        "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
-        "link": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
-        "date": "2026-12-02T13:10:00+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "AI"
-        ],
-        "sources": [
-          "MIT Technology Review"
-        ],
-        "source_count": 1,
-        "observed_days": 2
       }
     ],
     "by_category": {
@@ -257,43 +261,43 @@
           "observed_days": 2
         },
         {
-          "title": "Rethinking governance for AI at scale",
-          "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-          "date": "2026-12-03T14:00:00+00:00",
+          "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+          "link": "https://www.qbitai.com/2026/12/515018.html",
+          "date": "2026-12-04T06:37:47+00:00",
           "date_is_observed": false,
           "categories": [
             "AI"
           ],
           "sources": [
-            "MIT Technology Review"
+            "量子位"
           ],
           "source_count": 1,
           "observed_days": 1
         },
         {
-          "title": "Building for two complementary modes of AI work",
-          "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-          "date": "2026-12-03T14:00:00+00:00",
+          "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+          "link": "https://www.qbitai.com/2026/12/514978.html",
+          "date": "2026-12-04T06:30:35+00:00",
           "date_is_observed": false,
           "categories": [
             "AI"
           ],
           "sources": [
-            "MIT Technology Review"
+            "量子位"
           ],
           "source_count": 1,
           "observed_days": 1
         },
         {
-          "title": "The Download: A renewables power couple and encryption alarm bells",
-          "link": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
-          "date": "2026-12-03T13:10:00+00:00",
+          "title": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇",
+          "link": "https://www.qbitai.com/2026/12/514970.html",
+          "date": "2026-12-04T06:29:50+00:00",
           "date_is_observed": false,
           "categories": [
             "AI"
           ],
           "sources": [
-            "MIT Technology Review"
+            "量子位"
           ],
           "source_count": 1,
           "observed_days": 1
@@ -314,6 +318,36 @@
           ],
           "source_count": 2,
           "observed_days": 2
+        },
+        {
+          "title": "How I almost found the eMudhra d=4 Private Key",
+          "link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+          "date": "2026-12-03T22:33:57+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News",
+            "Lobsters"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
+          "title": "Rex is now available to everyone",
+          "link": "https://www.superlogical.com/updates/rex-available-to-everyone",
+          "date": "2026-12-03T17:20:53+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News",
+            "Lobsters"
+          ],
+          "source_count": 2,
+          "observed_days": 1
         },
         {
           "title": "ty 1.0: an extremely fast Python type checker and language server",
@@ -414,34 +448,6 @@
           ],
           "source_count": 1,
           "observed_days": 2
-        },
-        {
-          "title": "从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践",
-          "link": "https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html",
-          "date": "2026-12-03T18:14:48+00:00",
-          "date_is_observed": true,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "美团技术团队"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Ask HN: What would happen if AI companys monetize their math research?",
-          "link": "https://news.ycombinator.com/item?id=50749677",
-          "date": "2026-12-03T17:50:40+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Hacker News"
-          ],
-          "source_count": 1,
-          "observed_days": 1
         }
       ],
       "科技": [
@@ -686,9 +692,9 @@
           "observed_days": 2
         },
         {
-          "title": "This popular fermented food could help flush nanoplastics from your body",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261202040834.htm",
-          "date": "2026-12-03T10:34:09+00:00",
+          "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
+          "date": "2026-12-04T07:36:17+00:00",
           "date_is_observed": false,
           "categories": [
             "科研"
@@ -700,23 +706,9 @@
           "observed_days": 1
         },
         {
-          "title": "Oxford scientists discover a material that breaks a fundamental rule of solar energy",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
-          "date": "2026-12-03T03:23:42+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "ScienceDaily"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Meet the moth with a magnificent moustache — November’s best science images",
-          "link": "https://www.nature.com/articles/d41586-026-03794-6",
-          "date": "2026-12-03T00:00:00+00:00",
+          "title": "A rare runaway pulsar hurtles away from home",
+          "link": "https://www.nature.com/articles/d41586-026-03915-1",
+          "date": "2026-12-04T00:00:00+00:00",
           "date_is_observed": false,
           "categories": [
             "科研"
@@ -726,9 +718,39 @@
           ],
           "source_count": 1,
           "observed_days": 1
+        },
+        {
+          "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
+          "date": "2026-12-03T19:37:21+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科研"
+          ],
+          "sources": [
+            "ScienceDaily"
+          ],
+          "source_count": 1,
+          "observed_days": 1
         }
       ],
       "综合": [
+        {
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+          "date": "2026-12-04T07:16:32+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
         {
           "title": "Tech companies issue urgent call for advanced security over AI threat",
           "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no",
@@ -832,9 +854,9 @@
           "observed_days": 2
         },
         {
-          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-          "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
-          "date": "2026-12-03T16:49:43+00:00",
+          "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+          "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo",
+          "date": "2026-12-04T09:21:24+00:00",
           "date_is_observed": false,
           "categories": [
             "综合"
@@ -846,23 +868,9 @@
           "observed_days": 1
         },
         {
-          "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
-          "link": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo",
-          "date": "2026-12-03T16:46:35+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合"
-          ],
-          "sources": [
-            "BBC World"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Race to form new Israeli governing coalition hit by ultimatum",
-          "link": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro",
-          "date": "2026-12-03T13:51:18+00:00",
+          "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+          "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o",
+          "date": "2026-12-04T07:12:22+00:00",
           "date_is_observed": false,
           "categories": [
             "综合"
@@ -875,6 +883,22 @@
         }
       ],
       "财经": [
+        {
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+          "date": "2026-12-04T07:16:32+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
         {
           "title": "Tech companies issue urgent call for advanced security over AI threat",
           "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no",
@@ -950,37 +974,9 @@
           "observed_days": 2
         },
         {
-          "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-          "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-          "date": "2026-12-03T18:01:31+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "CNBC"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-          "link": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
-          "date": "2026-12-03T17:56:21+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "CNBC"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Electricity grid operator boss resigns as government backs fresh leadership",
-          "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o",
-          "date": "2026-12-03T17:49:22+00:00",
+          "title": "Bitcoin hits two-year low over AI encryption fears",
+          "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no",
+          "date": "2026-12-04T09:37:17+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
@@ -992,9 +988,9 @@
           "observed_days": 1
         },
         {
-          "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
-          "link": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
-          "date": "2026-12-03T17:46:49+00:00",
+          "title": "Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+          "link": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+          "date": "2026-12-04T09:32:06+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
@@ -1006,9 +1002,23 @@
           "observed_days": 1
         },
         {
-          "title": "Inside Wealth: Billionaire family offices bet on robotics startups outside the U.S.",
-          "link": "https://www.cnbc.com/2026/12/03/billionaire-family-offices-bet-on-robotics-startups-outside-the-us.html",
-          "date": "2026-12-03T17:15:25+00:00",
+          "title": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
+          "link": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html",
+          "date": "2026-12-04T09:07:43+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "财经"
+          ],
+          "sources": [
+            "CNBC"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
+          "link": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html",
+          "date": "2026-12-04T06:57:20+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
@@ -1024,8 +1034,8 @@
   },
   "month": {
     "start": "2026-12-01T00:00:00+08:00",
-    "end": "2026-12-03T18:14:48+00:00",
-    "total": 259,
+    "end": "2026-12-04T09:44:31+00:00",
+    "total": 320,
     "items": [
       {
         "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security",
@@ -1041,6 +1051,52 @@
         ],
         "source_count": 2,
         "observed_days": 2
+      },
+      {
+        "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+        "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+        "date": "2026-12-04T07:16:32+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "综合",
+          "财经"
+        ],
+        "sources": [
+          "BBC Business",
+          "BBC World"
+        ],
+        "source_count": 2,
+        "observed_days": 1
+      },
+      {
+        "title": "How I almost found the eMudhra d=4 Private Key",
+        "link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+        "date": "2026-12-03T22:33:57+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发"
+        ],
+        "sources": [
+          "Hacker News",
+          "Lobsters"
+        ],
+        "source_count": 2,
+        "observed_days": 1
+      },
+      {
+        "title": "Rex is now available to everyone",
+        "link": "https://www.superlogical.com/updates/rex-available-to-everyone",
+        "date": "2026-12-03T17:20:53+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发"
+        ],
+        "sources": [
+          "Hacker News",
+          "Lobsters"
+        ],
+        "source_count": 2,
+        "observed_days": 1
       },
       {
         "title": "Tech companies issue urgent call for advanced security over AI threat",
@@ -1130,48 +1186,6 @@
         ],
         "source_count": 1,
         "observed_days": 3
-      },
-      {
-        "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
-        "link": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
-        "date": "2026-12-02T13:10:00+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "AI"
-        ],
-        "sources": [
-          "MIT Technology Review"
-        ],
-        "source_count": 1,
-        "observed_days": 2
-      },
-      {
-        "title": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
-        "link": "https://sspai.com/post/119918",
-        "date": "2026-12-02T09:31:00+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "科技"
-        ],
-        "sources": [
-          "少数派"
-        ],
-        "source_count": 1,
-        "observed_days": 2
-      },
-      {
-        "title": "Popular artificial sweetener contains a chemical that can break apart human DNA",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261202040211.htm",
-        "date": "2026-12-02T09:02:11+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "科研"
-        ],
-        "sources": [
-          "ScienceDaily"
-        ],
-        "source_count": 1,
-        "observed_days": 2
       }
     ],
     "by_category": {
@@ -1233,6 +1247,76 @@
           "observed_days": 2
         },
         {
+          "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+          "link": "https://www.qbitai.com/2026/12/515018.html",
+          "date": "2026-12-04T06:37:47+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "AI"
+          ],
+          "sources": [
+            "量子位"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+          "link": "https://www.qbitai.com/2026/12/514978.html",
+          "date": "2026-12-04T06:30:35+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "AI"
+          ],
+          "sources": [
+            "量子位"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇",
+          "link": "https://www.qbitai.com/2026/12/514970.html",
+          "date": "2026-12-04T06:29:50+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "AI"
+          ],
+          "sources": [
+            "量子位"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "面壁智能周树峰：密度定律推动智能从云端走向端侧",
+          "link": "https://www.qbitai.com/2026/12/514935.html",
+          "date": "2026-12-04T06:24:02+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "AI"
+          ],
+          "sources": [
+            "量子位"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "开源中国D轮融资完成 穿越周期筑牢开发者底座",
+          "link": "https://www.qbitai.com/2026/12/514932.html",
+          "date": "2026-12-04T06:17:48+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "AI"
+          ],
+          "sources": [
+            "量子位"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
           "title": "Rethinking governance for AI at scale",
           "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
           "date": "2026-12-03T14:00:00+00:00",
@@ -1242,76 +1326,6 @@
           ],
           "sources": [
             "MIT Technology Review"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Building for two complementary modes of AI work",
-          "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-          "date": "2026-12-03T14:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "MIT Technology Review"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "The Download: A renewables power couple and encryption alarm bells",
-          "link": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
-          "date": "2026-12-03T13:10:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "MIT Technology Review"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
-          "link": "https://www.qbitai.com/2026/12/514545.html",
-          "date": "2026-12-03T06:41:33+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "量子位"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
-          "link": "https://www.qbitai.com/2026/12/514540.html",
-          "date": "2026-12-03T06:05:26+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "量子位"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "上海创智学院：一群学生，从零训出千亿级开源基模",
-          "link": "https://www.qbitai.com/2026/12/514531.html",
-          "date": "2026-12-03T04:59:37+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "量子位"
           ],
           "source_count": 1,
           "observed_days": 1
@@ -1332,6 +1346,36 @@
           ],
           "source_count": 2,
           "observed_days": 2
+        },
+        {
+          "title": "How I almost found the eMudhra d=4 Private Key",
+          "link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+          "date": "2026-12-03T22:33:57+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News",
+            "Lobsters"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
+          "title": "Rex is now available to everyone",
+          "link": "https://www.superlogical.com/updates/rex-available-to-everyone",
+          "date": "2026-12-03T17:20:53+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News",
+            "Lobsters"
+          ],
+          "source_count": 2,
+          "observed_days": 1
         },
         {
           "title": "ty 1.0: an extremely fast Python type checker and language server",
@@ -1391,37 +1435,9 @@
           "observed_days": 2
         },
         {
-          "title": "从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践",
-          "link": "https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html",
-          "date": "2026-12-03T18:14:48+00:00",
-          "date_is_observed": true,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "美团技术团队"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Ask HN: What would happen if AI companys monetize their math research?",
-          "link": "https://news.ycombinator.com/item?id=50749677",
-          "date": "2026-12-03T17:50:40+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Hacker News"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "[分享发现] Antigravity 现在已经全面支持香港地区了，有港卡和香港手机号的老哥可以单独注册一个号开冲了！",
-          "link": "https://www.v2ex.com/t/1262030",
-          "date": "2026-12-03T17:44:18+00:00",
+          "title": "[推广] [AI 中转站] Claude Code 全系列模型 1.37 折，满血不掺水，人民币计费制，计费透明",
+          "link": "https://www.v2ex.com/t/1262247",
+          "date": "2026-12-04T09:40:16+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -1433,23 +1449,23 @@
           "observed_days": 1
         },
         {
-          "title": "Prelude 9B open European model",
-          "link": "https://openeurollm.eu/blog/prelude-announcement",
-          "date": "2026-12-03T17:32:51+00:00",
+          "title": "[Android] [自荐] 用哈基米 Jio 搓了个 Android TV 音乐播放器 Auralink（Compose / Emby / Jellyfin / WebDAV / SMB / TTML 歌词）",
+          "link": "https://www.v2ex.com/t/1262246",
+          "date": "2026-12-04T09:34:30+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
           ],
           "sources": [
-            "Hacker News"
+            "V2EX"
           ],
           "source_count": 1,
           "observed_days": 1
         },
         {
-          "title": "[分享创造] 做了一个 AI 游戏导航站，欢迎大家提交自己的游戏",
-          "link": "https://www.v2ex.com/t/1262028",
-          "date": "2026-12-03T17:29:47+00:00",
+          "title": "[分享创造] 帮助你发现网站关联 Homebrew 包的浏览器扩展",
+          "link": "https://www.v2ex.com/t/1262245",
+          "date": "2026-12-04T09:31:15+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -1505,79 +1521,9 @@
           "observed_days": 2
         },
         {
-          "title": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
-          "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-          "date": "2026-12-03T18:11:43+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "The Verge"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "My AI shopping agent failed me on Black Friday",
-          "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-          "date": "2026-12-03T17:50:09+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "The Verge"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "LinkedIn still has a ton of AI posts",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
-          "date": "2026-12-03T17:30:05+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "The Verge"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Aura’s best digital photo frame is cheaper than ever ahead of the holidays",
-          "link": "https://www.theverge.com/gadgets/1049415/aura-carver-digital-photo-frame-deal-sale",
-          "date": "2026-12-03T17:09:57+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "The Verge"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Xbox’s next Halo game is being built by Fortnite and Call of Duty veterans",
-          "link": "https://www.theverge.com/news/1049267/activision-next-halo-game-methodical-games-xbox",
-          "date": "2026-12-03T16:51:59+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "The Verge"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "2026 苹果年度 App 发布：AI 退居幕后，「古法手搓」获大奖",
-          "link": "https://www.ifanr.com/1698237",
-          "date": "2026-12-03T16:11:51+00:00",
+          "title": "AI 已经能「开盒」所有人",
+          "link": "https://www.ifanr.com/1698594",
+          "date": "2026-12-04T08:48:03+00:00",
           "date_is_observed": false,
           "categories": [
             "科技"
@@ -1589,15 +1535,85 @@
           "observed_days": 1
         },
         {
-          "title": "新王 MiniMax M4 突袭！3T，谁说国模掉队了？",
-          "link": "https://www.ifanr.com/1698206",
-          "date": "2026-12-03T15:43:28+00:00",
+          "title": "Mastodon 5.0 释出",
+          "link": "https://www.solidot.org/story?sid=86076",
+          "date": "2026-12-04T08:26:55+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "Solidot"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "比特币币值跌至 5 万美元",
+          "link": "https://www.solidot.org/story?sid=86075",
+          "date": "2026-12-04T07:53:51+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "Solidot"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "工信部起草人形机器人人机关系伦理标准",
+          "link": "https://www.solidot.org/story?sid=86074",
+          "date": "2026-12-04T07:33:24+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "Solidot"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "2026 数码趋势盘点：消费电子的黄金时代结束了",
+          "link": "https://www.ifanr.com/1698489",
+          "date": "2026-12-04T07:05:30+00:00",
           "date_is_observed": false,
           "categories": [
             "科技"
           ],
           "sources": [
             "爱范儿"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "今年冬季中国气温总体偏高",
+          "link": "https://www.solidot.org/story?sid=86073",
+          "date": "2026-12-04T06:51:24+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "Solidot"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本",
+          "link": "https://sspai.com/post/119145",
+          "date": "2026-12-04T06:48:59+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "少数派"
           ],
           "source_count": 1,
           "observed_days": 1
@@ -1661,6 +1677,48 @@
           "observed_days": 2
         },
         {
+          "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
+          "date": "2026-12-04T07:36:17+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科研"
+          ],
+          "sources": [
+            "ScienceDaily"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "A rare runaway pulsar hurtles away from home",
+          "link": "https://www.nature.com/articles/d41586-026-03915-1",
+          "date": "2026-12-04T00:00:00+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科研"
+          ],
+          "sources": [
+            "Nature"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
+          "date": "2026-12-03T19:37:21+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科研"
+          ],
+          "sources": [
+            "ScienceDaily"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
           "title": "This popular fermented food could help flush nanoplastics from your body",
           "link": "https://www.sciencedaily.com/releases/2026/12/261202040834.htm",
           "date": "2026-12-03T10:34:09+00:00",
@@ -1701,51 +1759,25 @@
           ],
           "source_count": 1,
           "observed_days": 1
-        },
-        {
-          "title": "What is Lean? A guide to the software verifying AI maths breakthroughs",
-          "link": "https://www.nature.com/articles/d41586-026-03876-5",
-          "date": "2026-12-03T00:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "Nature"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Internet security needs urgent ‘post-quantum’ upgrade — what you need to know",
-          "link": "https://www.nature.com/articles/d41586-026-03971-7",
-          "date": "2026-12-03T00:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "Nature"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults",
-          "link": "https://www.nature.com/articles/s41586-026-11476-6",
-          "date": "2026-12-03T00:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "Nature"
-          ],
-          "source_count": 1,
-          "observed_days": 1
         }
       ],
       "综合": [
+        {
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+          "date": "2026-12-04T07:16:32+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
         {
           "title": "Tech companies issue urgent call for advanced security over AI threat",
           "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no",
@@ -1793,9 +1825,9 @@
           "observed_days": 2
         },
         {
-          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-          "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
-          "date": "2026-12-03T16:49:43+00:00",
+          "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+          "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo",
+          "date": "2026-12-04T09:21:24+00:00",
           "date_is_observed": false,
           "categories": [
             "综合"
@@ -1807,9 +1839,9 @@
           "observed_days": 1
         },
         {
-          "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
-          "link": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo",
-          "date": "2026-12-03T16:46:35+00:00",
+          "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+          "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o",
+          "date": "2026-12-04T07:12:22+00:00",
           "date_is_observed": false,
           "categories": [
             "综合"
@@ -1821,37 +1853,9 @@
           "observed_days": 1
         },
         {
-          "title": "Race to form new Israeli governing coalition hit by ultimatum",
-          "link": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro",
-          "date": "2026-12-03T13:51:18+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合"
-          ],
-          "sources": [
-            "BBC World"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Record-breaking El Niño pushes global temperatures to new heights",
-          "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o",
-          "date": "2026-12-03T09:49:12+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合"
-          ],
-          "sources": [
-            "BBC World"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "中國微短劇熱潮下的監管風暴：「霸道總裁」、穿越劇等常見套路遭整治",
-          "link": "https://www.bbc.com/zhongwen/articles/cwm2my7v3j56o/trad",
-          "date": "2026-12-03T09:17:24+00:00",
+          "title": "黃之鋒就「勾結外國勢力危害國家安全」十年刑期提上訴",
+          "link": "https://www.bbc.com/zhongwen/articles/cmgj3wzwwj6vo/trad",
+          "date": "2026-12-04T06:53:37+00:00",
           "date_is_observed": false,
           "categories": [
             "综合"
@@ -1863,9 +1867,23 @@
           "observed_days": 1
         },
         {
-          "title": "俄羅斯襲烏克蘭多處25人死亡，德國駐基輔大使館受損",
-          "link": "https://www.bbc.com/zhongwen/articles/cq8j43l3ge3xo/trad",
-          "date": "2026-12-03T04:56:56+00:00",
+          "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+          "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro",
+          "date": "2026-12-04T04:38:48+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合"
+          ],
+          "sources": [
+            "BBC World"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "香港蔡天鳳「烹屍命案」：前夫家三名被告謀殺罪成，判囚終生",
+          "link": "https://www.bbc.com/zhongwen/articles/crd61xx27y1wo/trad",
+          "date": "2026-12-04T04:24:57+00:00",
           "date_is_observed": false,
           "categories": [
             "综合"
@@ -1877,21 +1895,37 @@
           "observed_days": 1
         },
         {
-          "title": "中國男子將一位日本女子推落東京鐵軌，將被控謀殺",
-          "link": "https://www.bbc.com/zhongwen/articles/cx7v2053zm0eo/trad",
-          "date": "2026-12-03T04:41:13+00:00",
+          "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+          "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o",
+          "date": "2026-12-04T04:22:31+00:00",
           "date_is_observed": false,
           "categories": [
             "综合"
           ],
           "sources": [
-            "BBC 中文"
+            "BBC World"
           ],
           "source_count": 1,
           "observed_days": 1
         }
       ],
       "财经": [
+        {
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+          "date": "2026-12-04T07:16:32+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
         {
           "title": "Tech companies issue urgent call for advanced security over AI threat",
           "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no",
@@ -1939,37 +1973,9 @@
           "observed_days": 2
         },
         {
-          "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-          "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-          "date": "2026-12-03T18:01:31+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "CNBC"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-          "link": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
-          "date": "2026-12-03T17:56:21+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "CNBC"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Electricity grid operator boss resigns as government backs fresh leadership",
-          "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o",
-          "date": "2026-12-03T17:49:22+00:00",
+          "title": "Bitcoin hits two-year low over AI encryption fears",
+          "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no",
+          "date": "2026-12-04T09:37:17+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
@@ -1981,9 +1987,9 @@
           "observed_days": 1
         },
         {
-          "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
-          "link": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
-          "date": "2026-12-03T17:46:49+00:00",
+          "title": "Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+          "link": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+          "date": "2026-12-04T09:32:06+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
@@ -1995,9 +2001,9 @@
           "observed_days": 1
         },
         {
-          "title": "Inside Wealth: Billionaire family offices bet on robotics startups outside the U.S.",
-          "link": "https://www.cnbc.com/2026/12/03/billionaire-family-offices-bet-on-robotics-startups-outside-the-us.html",
-          "date": "2026-12-03T17:15:25+00:00",
+          "title": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
+          "link": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html",
+          "date": "2026-12-04T09:07:43+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
@@ -2009,9 +2015,9 @@
           "observed_days": 1
         },
         {
-          "title": "Tech companies give markets a scare about encryption. What investors need to know",
-          "link": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
-          "date": "2026-12-03T14:13:57+00:00",
+          "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
+          "link": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html",
+          "date": "2026-12-04T06:57:20+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
@@ -2023,9 +2029,23 @@
           "observed_days": 1
         },
         {
-          "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-          "link": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo",
-          "date": "2026-12-03T10:18:30+00:00",
+          "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
+          "link": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
+          "date": "2026-12-04T05:17:33+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "财经"
+          ],
+          "sources": [
+            "CNBC"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "Number of billionaires hits record high, banking giant says",
+          "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o",
+          "date": "2026-12-04T01:51:56+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
