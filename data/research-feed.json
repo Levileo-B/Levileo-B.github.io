@@ -1,58 +1,83 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-02T23:22:47.199660+00:00",
-  "attempted_at": "2026-12-02T23:22:47.199660+00:00",
+  "updated": "2026-12-04T02:32:33.359530+00:00",
+  "attempted_at": "2026-12-04T02:32:33.359530+00:00",
   "sources": [
     {
       "journal_id": "frontiers",
       "status": "ok",
-      "last_success": "2026-12-02T23:22:47.199660+00:00",
+      "last_success": "2026-12-04T02:32:33.359530+00:00",
       "errors": []
     },
     {
       "journal_id": "isprs",
       "status": "ok",
-      "last_success": "2026-12-02T23:22:47.199660+00:00",
+      "last_success": "2026-12-04T02:32:33.359530+00:00",
       "errors": []
     },
     {
       "journal_id": "jfr",
       "status": "ok",
-      "last_success": "2026-12-02T23:22:47.199660+00:00",
+      "last_success": "2026-12-04T02:32:33.359530+00:00",
       "errors": []
     },
     {
       "journal_id": "ral",
       "status": "ok",
-      "last_success": "2026-12-02T23:22:47.199660+00:00",
+      "last_success": "2026-12-04T02:32:33.359530+00:00",
       "errors": []
     },
     {
       "journal_id": "ras",
       "status": "ok",
-      "last_success": "2026-12-02T23:22:47.199660+00:00",
+      "last_success": "2026-12-04T02:32:33.359530+00:00",
       "errors": []
     },
     {
       "journal_id": "remote-sensing",
       "status": "ok",
-      "last_success": "2026-12-02T23:22:47.199660+00:00",
+      "last_success": "2026-12-04T02:32:33.359530+00:00",
       "errors": []
     },
     {
       "journal_id": "scientific-reports",
       "status": "ok",
-      "last_success": "2026-12-02T23:22:47.199660+00:00",
+      "last_success": "2026-12-04T02:32:33.359530+00:00",
       "errors": []
     },
     {
       "journal_id": "tro",
       "status": "ok",
-      "last_success": "2026-12-02T23:22:47.199660+00:00",
+      "last_success": "2026-12-04T02:32:33.359530+00:00",
       "errors": []
     }
   ],
   "papers": [
+    {
+      "id": "10.3390/rs18234187",
+      "title": "UAV Hyperspectral and LiDAR Fusion for Species-Level Mapping of Intertidal Seaweed: Contributions of Canopy Structure and Elevation",
+      "journal_id": "remote-sensing",
+      "published": "2026-12-03",
+      "topics": [
+        "point-cloud",
+        "navigation"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.3390/rs18234187",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1038/s41598-026-82776-0",
+      "title": "A comparative study of mobile robot localization methods in indoor–outdoor transition scenarios",
+      "journal_id": "scientific-reports",
+      "published": "2026-12-03",
+      "topics": [
+        "navigation"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1038/s41598-026-82776-0",
+      "source": "crossref"
+    },
     {
       "id": "10.1038/s41598-026-82915-7",
       "title": "Weakly supervised mapping of archaeological features in aerial and LiDAR imagery",
@@ -1561,18 +1586,6 @@
       "source": "crossref"
     },
     {
-      "id": "10.3390/rs18213749",
-      "title": "Reliability-Aware Feedback-Controlled Fusion for Spatially Disjoint HSI–LiDAR Classification",
-      "journal_id": "remote-sensing",
-      "published": "2026-10-30",
-      "topics": [
-        "point-cloud"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.3390/rs18213749",
-      "source": "crossref"
-    },
-    {
       "id": "10.1038/s41598-026-74626-w",
       "title": "Intelligent fine-grained classification of tunnel surrounding rock mass by integrating tunnel face point clouds and measurement-while-drilling data",
       "journal_id": "scientific-reports",
@@ -1702,18 +1715,6 @@
       ],
       "kind": "期刊论文",
       "url": "https://doi.org/10.1038/s41598-026-76140-5",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1038/s41598-026-72932-x",
-      "title": "RailMASDet: a 3D object detection method for railway LiDAR point cloud foreign object detection",
-      "journal_id": "scientific-reports",
-      "published": "2026-10-16",
-      "topics": [
-        "point-cloud"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1038/s41598-026-72932-x",
       "source": "crossref"
     },
     {
