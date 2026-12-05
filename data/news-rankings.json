@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-04T19:09:42+00:00",
-  "updated": "2026-12-04T19:09:41+00:00",
+  "generated_at": "2026-12-05T01:51:30+00:00",
+  "updated": "2026-12-05T01:51:30+00:00",
   "timezone": "Asia/Singapore",
   "limit": 10,
   "week": {
     "start": "2026-11-30T00:00:00+08:00",
-    "end": "2026-12-04T19:09:42+00:00",
-    "total": 486,
+    "end": "2026-12-05T01:51:30+00:00",
+    "total": 514,
     "items": [
       {
         "title": "How I almost found the eMudhra d=4 Private Key",
@@ -52,6 +52,37 @@
         ],
         "source_count": 2,
         "observed_days": 2
+      },
+      {
+        "title": "Post-Quantum GitHub SSH",
+        "link": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+        "date": "2026-12-04T20:34:00+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发"
+        ],
+        "sources": [
+          "Hacker News",
+          "Lobsters"
+        ],
+        "source_count": 2,
+        "observed_days": 1
+      },
+      {
+        "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+        "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
+        "date": "2026-12-04T18:24:10+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "综合",
+          "财经"
+        ],
+        "sources": [
+          "BBC Business",
+          "BBC World"
+        ],
+        "source_count": 2,
+        "observed_days": 1
       },
       {
         "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
@@ -130,34 +161,6 @@
         ],
         "source_count": 2,
         "observed_days": 1
-      },
-      {
-        "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-        "link": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-        "date": "2026-11-30T17:30:00+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "开发"
-        ],
-        "sources": [
-          "GitHub Blog"
-        ],
-        "source_count": 1,
-        "observed_days": 5
-      },
-      {
-        "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-        "link": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
-        "date": "2026-11-30T16:00:00+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "开发"
-        ],
-        "sources": [
-          "GitHub Blog"
-        ],
-        "source_count": 1,
-        "observed_days": 5
       }
     ],
     "by_category": {
@@ -350,6 +353,21 @@
           "observed_days": 2
         },
         {
+          "title": "Post-Quantum GitHub SSH",
+          "link": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+          "date": "2026-12-04T20:34:00+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News",
+            "Lobsters"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "ty 1.0: an extremely fast Python type checker and language server",
           "link": "https://astral.sh/blog/ty-1.0",
           "date": "2026-12-01T16:55:20+00:00",
@@ -431,20 +449,6 @@
           ],
           "sources": [
             "美团技术团队"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "How do you build securely when AI is writing more of the code?",
-          "link": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
-          "date": "2026-12-02T18:30:34+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "GitHub Blog"
           ],
           "source_count": 1,
           "observed_days": 2
@@ -736,6 +740,22 @@
       ],
       "综合": [
         {
+          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
+          "date": "2026-12-04T18:24:10+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
           "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
           "date": "2026-12-04T07:16:32+00:00",
@@ -866,23 +886,25 @@
           ],
           "source_count": 1,
           "observed_days": 2
-        },
-        {
-          "title": "金正恩國事訪問中國並與習近平會談 目前我們都知道什麼",
-          "link": "https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad",
-          "date": "2026-12-01T11:51:23+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合"
-          ],
-          "sources": [
-            "BBC 中文"
-          ],
-          "source_count": 1,
-          "observed_days": 2
         }
       ],
       "财经": [
+        {
+          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
+          "date": "2026-12-04T18:24:10+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
         {
           "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
           "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
@@ -988,9 +1010,9 @@
           "observed_days": 2
         },
         {
-          "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
-          "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
-          "date": "2026-12-04T19:00:46+00:00",
+          "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+          "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+          "date": "2026-12-04T22:49:55+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
@@ -1002,23 +1024,9 @@
           "observed_days": 1
         },
         {
-          "title": "Potential government shutdown could derail holiday travel",
-          "link": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
-          "date": "2026-12-04T18:59:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "CNBC"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-          "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-          "date": "2026-12-04T18:58:12+00:00",
+          "title": "Bitcoin faces a race against time to prepare for quantum threat",
+          "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+          "date": "2026-12-04T21:28:07+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
@@ -1034,8 +1042,8 @@
   },
   "month": {
     "start": "2026-12-01T00:00:00+08:00",
-    "end": "2026-12-04T19:09:42+00:00",
-    "total": 369,
+    "end": "2026-12-05T01:51:30+00:00",
+    "total": 397,
     "items": [
       {
         "title": "How I almost found the eMudhra d=4 Private Key",
@@ -1081,6 +1089,37 @@
         ],
         "source_count": 2,
         "observed_days": 2
+      },
+      {
+        "title": "Post-Quantum GitHub SSH",
+        "link": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+        "date": "2026-12-04T20:34:00+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发"
+        ],
+        "sources": [
+          "Hacker News",
+          "Lobsters"
+        ],
+        "source_count": 2,
+        "observed_days": 1
+      },
+      {
+        "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+        "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
+        "date": "2026-12-04T18:24:10+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "综合",
+          "财经"
+        ],
+        "sources": [
+          "BBC Business",
+          "BBC World"
+        ],
+        "source_count": 2,
+        "observed_days": 1
       },
       {
         "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
@@ -1158,34 +1197,6 @@
         ],
         "source_count": 1,
         "observed_days": 5
-      },
-      {
-        "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-        "link": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
-        "date": "2026-11-30T16:00:00+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "开发"
-        ],
-        "sources": [
-          "GitHub Blog"
-        ],
-        "source_count": 1,
-        "observed_days": 5
-      },
-      {
-        "title": "Popular artificial sweetener contains a chemical that can break apart human DNA",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261202040211.htm",
-        "date": "2026-12-02T09:02:11+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "科研"
-        ],
-        "sources": [
-          "ScienceDaily"
-        ],
-        "source_count": 1,
-        "observed_days": 3
       }
     ],
     "by_category": {
@@ -1378,6 +1389,21 @@
           "observed_days": 2
         },
         {
+          "title": "Post-Quantum GitHub SSH",
+          "link": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+          "date": "2026-12-04T20:34:00+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News",
+            "Lobsters"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "ty 1.0: an extremely fast Python type checker and language server",
           "link": "https://astral.sh/blog/ty-1.0",
           "date": "2026-12-01T16:55:20+00:00",
@@ -1458,20 +1484,6 @@
           ],
           "sources": [
             "GitHub Blog"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "The Big List of Slop",
-          "link": "https://ohadravid.github.io/posts/2026-11-list-of-slop/",
-          "date": "2026-12-01T15:42:22+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Lobsters"
           ],
           "source_count": 1,
           "observed_days": 2
@@ -1747,21 +1759,37 @@
           "observed_days": 2
         },
         {
-          "title": "What the world’s biggest AI research conference reveals about the future of the field",
-          "link": "https://www.nature.com/articles/d41586-026-02726-8",
-          "date": "2026-12-04T00:00:00+00:00",
+          "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+          "date": "2026-12-04T18:28:02+00:00",
           "date_is_observed": false,
           "categories": [
             "科研"
           ],
           "sources": [
-            "Nature"
+            "ScienceDaily"
           ],
           "source_count": 1,
           "observed_days": 1
         }
       ],
       "综合": [
+        {
+          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
+          "date": "2026-12-04T18:24:10+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
         {
           "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
           "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
@@ -1893,23 +1921,25 @@
           ],
           "source_count": 1,
           "observed_days": 2
-        },
-        {
-          "title": "金正恩國事訪問中國並與習近平會談 目前我們都知道什麼",
-          "link": "https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad",
-          "date": "2026-12-01T11:51:23+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合"
-          ],
-          "sources": [
-            "BBC 中文"
-          ],
-          "source_count": 1,
-          "observed_days": 2
         }
       ],
       "财经": [
+        {
+          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
+          "date": "2026-12-04T18:24:10+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
         {
           "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
           "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
@@ -1987,9 +2017,9 @@
           "observed_days": 2
         },
         {
-          "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
-          "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
-          "date": "2026-12-04T19:00:46+00:00",
+          "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+          "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+          "date": "2026-12-04T22:49:55+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
@@ -2001,9 +2031,9 @@
           "observed_days": 1
         },
         {
-          "title": "Potential government shutdown could derail holiday travel",
-          "link": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
-          "date": "2026-12-04T18:59:00+00:00",
+          "title": "Bitcoin faces a race against time to prepare for quantum threat",
+          "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+          "date": "2026-12-04T21:28:07+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
@@ -2015,9 +2045,9 @@
           "observed_days": 1
         },
         {
-          "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-          "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-          "date": "2026-12-04T18:58:12+00:00",
+          "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+          "link": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+          "date": "2026-12-04T21:11:46+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
@@ -2029,23 +2059,9 @@
           "observed_days": 1
         },
         {
-          "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-          "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o",
-          "date": "2026-12-04T18:33:59+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "BBC Business"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
-          "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-          "date": "2026-12-04T18:17:29+00:00",
+          "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
+          "link": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+          "date": "2026-12-04T20:51:32+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
