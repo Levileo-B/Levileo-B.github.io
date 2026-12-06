@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-06T01:43:30+00:00",
-  "updated": "2026-12-06T01:43:30+00:00",
+  "generated_at": "2026-12-06T10:27:46+00:00",
+  "updated": "2026-12-06T10:27:46+00:00",
   "timezone": "Asia/Singapore",
   "limit": 10,
   "week": {
     "start": "2026-11-30T00:00:00+08:00",
-    "end": "2026-12-06T01:43:30+00:00",
-    "total": 596,
+    "end": "2026-12-06T10:27:46+00:00",
+    "total": 624,
     "items": [
       {
         "title": "Post-Quantum GitHub SSH",
@@ -85,6 +85,21 @@
         "observed_days": 2
       },
       {
+        "title": "Minisign 2 is here",
+        "link": "https://00f.net/2026/12/04/minisign2/",
+        "date": "2026-12-05T21:49:17+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发"
+        ],
+        "sources": [
+          "Hacker News",
+          "Lobsters"
+        ],
+        "source_count": 2,
+        "observed_days": 1
+      },
+      {
         "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
         "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
         "date": "2026-12-04T07:16:32+00:00",
@@ -136,21 +151,6 @@
         "title": "ty 1.0: an extremely fast Python type checker and language server",
         "link": "https://astral.sh/blog/ty-1.0",
         "date": "2026-12-01T16:55:20+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "开发"
-        ],
-        "sources": [
-          "Hacker News",
-          "Lobsters"
-        ],
-        "source_count": 2,
-        "observed_days": 1
-      },
-      {
-        "title": "Why I can't sell you a €1 email inbox",
-        "link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-        "date": "2026-11-29T18:35:02+00:00",
         "date_is_observed": false,
         "categories": [
           "开发"
@@ -368,6 +368,21 @@
           "observed_days": 2
         },
         {
+          "title": "Minisign 2 is here",
+          "link": "https://00f.net/2026/12/04/minisign2/",
+          "date": "2026-12-05T21:49:17+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News",
+            "Lobsters"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "ty 1.0: an extremely fast Python type checker and language server",
           "link": "https://astral.sh/blog/ty-1.0",
           "date": "2026-12-01T16:55:20+00:00",
@@ -435,20 +450,6 @@
           ],
           "sources": [
             "阮一峰的网络日志"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践",
-          "link": "https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html",
-          "date": "2026-12-03T18:14:48+00:00",
-          "date_is_observed": true,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "美团技术团队"
           ],
           "source_count": 1,
           "observed_days": 3
@@ -1042,8 +1043,8 @@
   },
   "month": {
     "start": "2026-12-01T00:00:00+08:00",
-    "end": "2026-12-06T01:43:30+00:00",
-    "total": 479,
+    "end": "2026-12-06T10:27:46+00:00",
+    "total": 507,
     "items": [
       {
         "title": "Post-Quantum GitHub SSH",
@@ -1122,6 +1123,21 @@
         "observed_days": 2
       },
       {
+        "title": "Minisign 2 is here",
+        "link": "https://00f.net/2026/12/04/minisign2/",
+        "date": "2026-12-05T21:49:17+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发"
+        ],
+        "sources": [
+          "Hacker News",
+          "Lobsters"
+        ],
+        "source_count": 2,
+        "observed_days": 1
+      },
+      {
         "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
         "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
         "date": "2026-12-04T07:16:32+00:00",
@@ -1183,20 +1199,6 @@
         ],
         "source_count": 2,
         "observed_days": 1
-      },
-      {
-        "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-        "link": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-        "date": "2026-11-30T17:30:00+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "开发"
-        ],
-        "sources": [
-          "GitHub Blog"
-        ],
-        "source_count": 1,
-        "observed_days": 6
       }
     ],
     "by_category": {
@@ -1404,6 +1406,21 @@
           "observed_days": 2
         },
         {
+          "title": "Minisign 2 is here",
+          "link": "https://00f.net/2026/12/04/minisign2/",
+          "date": "2026-12-05T21:49:17+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News",
+            "Lobsters"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "ty 1.0: an extremely fast Python type checker and language server",
           "link": "https://astral.sh/blog/ty-1.0",
           "date": "2026-12-01T16:55:20+00:00",
@@ -1470,20 +1487,6 @@
           ],
           "sources": [
             "美团技术团队"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "How do you build securely when AI is writing more of the code?",
-          "link": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
-          "date": "2026-12-02T18:30:34+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "GitHub Blog"
           ],
           "source_count": 1,
           "observed_days": 3
