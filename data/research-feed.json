@@ -1,58 +1,70 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-05T09:46:37.054179+00:00",
-  "attempted_at": "2026-12-05T09:46:37.054179+00:00",
+  "updated": "2026-12-06T09:28:51.561034+00:00",
+  "attempted_at": "2026-12-06T09:28:51.561034+00:00",
   "sources": [
     {
       "journal_id": "frontiers",
       "status": "ok",
-      "last_success": "2026-12-05T09:46:37.054179+00:00",
+      "last_success": "2026-12-06T09:28:51.561034+00:00",
       "errors": []
     },
     {
       "journal_id": "isprs",
       "status": "ok",
-      "last_success": "2026-12-05T09:46:37.054179+00:00",
+      "last_success": "2026-12-06T09:28:51.561034+00:00",
       "errors": []
     },
     {
       "journal_id": "jfr",
       "status": "ok",
-      "last_success": "2026-12-05T09:46:37.054179+00:00",
+      "last_success": "2026-12-06T09:28:51.561034+00:00",
       "errors": []
     },
     {
       "journal_id": "ral",
       "status": "ok",
-      "last_success": "2026-12-05T09:46:37.054179+00:00",
+      "last_success": "2026-12-06T09:28:51.561034+00:00",
       "errors": []
     },
     {
       "journal_id": "ras",
       "status": "ok",
-      "last_success": "2026-12-05T09:46:37.054179+00:00",
+      "last_success": "2026-12-06T09:28:51.561034+00:00",
       "errors": []
     },
     {
       "journal_id": "remote-sensing",
       "status": "ok",
-      "last_success": "2026-12-05T09:46:37.054179+00:00",
+      "last_success": "2026-12-06T09:28:51.561034+00:00",
       "errors": []
     },
     {
       "journal_id": "scientific-reports",
       "status": "ok",
-      "last_success": "2026-12-05T09:46:37.054179+00:00",
+      "last_success": "2026-12-06T09:28:51.561034+00:00",
       "errors": []
     },
     {
       "journal_id": "tro",
       "status": "ok",
-      "last_success": "2026-12-05T09:46:37.054179+00:00",
+      "last_success": "2026-12-06T09:28:51.561034+00:00",
       "errors": []
     }
   ],
   "papers": [
+    {
+      "id": "10.1038/s41598-026-82421-w",
+      "title": "Continuous curvature path planning for unmanned vehicles integrating multi-strategy Dung Beetle Optimization and RL-driven adaptive DWA",
+      "journal_id": "scientific-reports",
+      "published": "2026-12-05",
+      "topics": [
+        "avoidance"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1038/s41598-026-82421-w",
+      "source": "crossref"
+    },
     {
       "id": "10.1038/s41598-026-82755-5",
       "title": "A CTF point cloud registration framework based on optimized SAC-IA and ICP",
@@ -1703,18 +1715,6 @@
       ],
       "kind": "期刊论文",
       "url": "https://doi.org/10.1038/s41598-026-72118-5",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1038/s41598-026-71931-2",
-      "title": "A LiDAR-driven urban energy benchmarking framework for mapping building energy intensity and carbon emissions in hyper-arid cities",
-      "journal_id": "scientific-reports",
-      "published": "2026-10-21",
-      "topics": [
-        "point-cloud"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1038/s41598-026-71931-2",
       "source": "crossref"
     },
     {
