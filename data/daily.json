@@ -1,105 +1,76 @@
 {
-  "updated": "2026-12-06T19:19:02+00:00",
+  "updated": "2026-12-07T01:54:01+00:00",
   "leetcode": {
-    "date": "2026-12-06",
-    "id": "2097",
-    "title": "Valid Arrangement of Pairs",
-    "titleEn": "Valid Arrangement of Pairs",
-    "slug": "valid-arrangement-of-pairs",
-    "difficulty": "Hard",
+    "date": "2026-12-07",
+    "id": "2086",
+    "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+    "titleEn": "Minimum Number of Food Buckets to Feed the Hamsters",
+    "slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
+    "difficulty": "Medium",
     "tags": [
-      "Array",
-      "Depth-First Search",
-      "Graph Theory",
-      "Eulerian Circuit"
+      "String",
+      "Dynamic Programming",
+      "Greedy"
     ],
-    "link": "https://leetcode.com/problems/valid-arrangement-of-pairs/",
+    "link": "https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/",
     "source": "https://leetcode.com"
   },
   "english": {
-    "title": "Ico",
-    "text": "Ico is a 2001 action-adventure video game by Sony Computer Entertainment for the PlayStation 2. It was first released in September and December 2001 for North America and Japan, respectively, with a March 2002 release for Europe. It was first re-released in Europe with its spiritual successor, Shadow of the Colossus, in 2006. A high-definition remaster, included in the Ico & Shadow of the Colossus Collection, was released for PlayStation 3 in 2011. The story follows Ico and Yorda as they escape an abandoned castle to save each other from being sacrificed. Players control Ico, who must protect Yorda from enemies, assist her across obstacles, and solve puzzles.",
-    "words": 108,
-    "url": "https://en.wikipedia.org/wiki/Ico",
-    "date": "2026-12-06",
+    "title": "Map",
+    "text": "In cartography, a map is a representation or abstraction of geographic reality. Maps are used for a wide range of purposes, including navigation, scientific research, governance, and warfare. A common use is route planning, which enables users to find their way to their destination. Specialized maps called charts are used for nautical navigation and aviation. Scientists use maps to organize spatial data in fields such as geology, meteorology, seismology and demographics. Governments use maps for administrative functions such as census, electoral districts, property taxation, dispatching police, and coordinating disaster relief. Military and security organizations use maps for mission planning, surveillance, border management, logistics, and intelligence analysis.",
+    "words": 106,
+    "url": "https://en.wikipedia.org/wiki/Map",
+    "date": "2026-12-07",
     "source": "Wikipedia 每日精选条目",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "video": {
-    "title": "Cities How They Grow",
-    "creator": "Encyclopedia Britannica Films, Inc.",
-    "year": "1952",
-    "url": "https://archive.org/download/CitiesHowThe/CitiesHowThe_512kb.mp4",
-    "page": "https://archive.org/details/CitiesHowThe",
-    "date": "2026-12-06",
+    "title": "001054",
+    "creator": "",
+    "year": "",
+    "url": "https://archive.org/download/001054/001054.mp4",
+    "page": "https://archive.org/details/001054",
+    "date": "2026-12-07",
     "source": "Internet Archive · Prelinger Archives",
     "license": "公有领域",
     "licenseUrl": "https://archive.org/details/prelinger"
   },
   "music": [
     {
-      "title": "Wild 003 : Yggdrasil - The ride of the valkyries",
-      "artist": "wildness records",
-      "url": "https://archive.org/download/Wild003Yggdrasil-TheRideOfTheValkyries/AltarOfSacrifice.mp3",
-      "page": "https://archive.org/details/Wild003Yggdrasil-TheRideOfTheValkyries",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/2.0/fr/"
+      "title": "Soisloscerdos Podcast#18 - Ruido Y Maraca - MixTape",
+      "artist": "Ruido y Maraca",
+      "url": "https://archive.org/download/slcpc18/Ruido_Y_Maraca-MixTape-Soisloscerdos_Podcat18.mp3",
+      "page": "https://archive.org/details/slcpc18",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     },
     {
-      "title": "Ritmo Cartel - Negoro Quereido",
-      "artist": "",
-      "url": "https://archive.org/download/RitmoCartel-NegoroQuereido_764/01-NegoroCreido.mp3",
-      "page": "https://archive.org/details/RitmoCartel-NegoroQuereido_764",
+      "title": "Unatoba - Rid Cid Of Arid Acid",
+      "artist": "Zan Hoffman",
+      "url": "https://archive.org/download/ZH27290/290%20Rid%20Cid%20of%20Arid%20Acid.mp3",
+      "page": "https://archive.org/details/ZH27290",
+      "license": "http://creativecommons.org/licenses/by-nd/3.0/"
+    },
+    {
+      "title": "Zea live at Nieuwe Anita",
+      "artist": "Zea",
+      "url": "https://archive.org/download/ZeaLiveAtNieuweAnita/Zea_01.mp3",
+      "page": "https://archive.org/details/ZeaLiveAtNieuweAnita",
       "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
     },
     {
-      "title": "ZP-35 Fantasy In Disguise",
-      "artist": "Thom the world poet; Dick Metcalf",
-      "url": "https://archive.org/download/Zp-35FantasyInDisguise/ThomTheWorldPoetRotcodZzaj-AlwaysSuburbs.mp3",
-      "page": "https://archive.org/details/Zp-35FantasyInDisguise",
-      "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
-    },
-    {
-      "title": "Psi Side",
-      "artist": "Sound Pressure Level",
-      "url": "https://archive.org/download/SDR003/SDR003_01_NuovoPianeta.mp3",
-      "page": "https://archive.org/details/SDR003",
-      "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
-    },
-    {
-      "title": "SA50 - Dark Hall - Demo II (1340)",
-      "artist": "Dark Hall",
-      "url": "https://archive.org/download/SA50-DarkHall-DemoII1340/01DarkCaves_vbr.mp3",
-      "page": "https://archive.org/details/SA50-DarkHall-DemoII1340",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/us/"
-    },
-    {
-      "title": "[A055] Right Carrier Orchestra - 2022 - \"Idem\"",
-      "artist": "right carrier orchestra",
-      "url": "https://archive.org/download/a055_rco_2022_idem/01%20-%20Que.mp3",
-      "page": "https://archive.org/details/a055_rco_2022_idem",
-      "license": "https://creativecommons.org/licenses/by-nd/4.0/"
-    },
-    {
-      "title": "certainty's theorem crisis",
-      "artist": "x-flow",
-      "url": "https://archive.org/download/abdicate_cellcontextsonicflow1105_02/certainty_s_theorem_crisis.mp3",
-      "page": "https://archive.org/details/abdicate_cellcontextsonicflow1105_02",
+      "title": "[abkt010] b+ ep",
+      "artist": "Juan Farcik",
+      "url": "https://archive.org/download/abkt010_juanfarcik/track1.mp3",
+      "page": "https://archive.org/details/abkt010_juanfarcik",
       "license": "Creative Commons"
     },
     {
-      "title": "Summer Nights",
-      "artist": "Twisted Freak",
-      "url": "https://archive.org/download/ZA0014/01-TwistedFreak-FluidGreen.mp3",
-      "page": "https://archive.org/details/ZA0014",
-      "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
-    },
-    {
-      "title": "[AB]-117 Problem Anderer Leute / RedSK / To-Bo / Stirner split - David Berkowitz (2012)",
-      "artist": "",
-      "url": "https://archive.org/download/ab-117ProblemAndererLeuteRedskTo-boStirnerSplit-David/01.ProblemAndererLeute-Sam.mp3",
-      "page": "https://archive.org/details/ab-117ProblemAndererLeuteRedskTo-boStirnerSplit-David",
-      "license": "http://creativecommons.org/licenses/by-nc/2.5/bg/"
+      "title": "Ohsaurus - Isothica EP",
+      "artist": "Ohsaurus",
+      "url": "https://archive.org/download/webelotrax-ohsaurus-isothica-ep/Commute%20MASTER%202.mp3",
+      "page": "https://archive.org/details/webelotrax-ohsaurus-isothica-ep",
+      "license": "Creative Commons"
     },
     {
       "title": "[A158] Bootes - 2026 - \"Sagax\"",
@@ -109,18 +80,46 @@
       "license": "https://creativecommons.org/licenses/by-nd/4.0/"
     },
     {
-      "title": "B Birth Of An Emotional Tense",
-      "artist": "Some",
-      "url": "https://archive.org/download/SDR004B/SDR004B_01_AriTareTucare.mp3",
-      "page": "https://archive.org/details/SDR004B",
-      "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
+      "title": "Nicholas Mackin - A Journey [SLC41]",
+      "artist": "Nicholas Mackin",
+      "url": "https://archive.org/download/slc41.nicholas_mackin-a_journey/01.Nicholas_Mackin-Elephants_Never_Forget-A_Journey-SLC41_Soisloscerdos.mp3",
+      "page": "https://archive.org/details/slc41.nicholas_mackin-a_journey",
+      "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
     },
     {
-      "title": "[APL021] Konrad Bayer - Shall We Go To The Park?",
-      "artist": "Konrad Bayer",
-      "url": "https://archive.org/download/apl021/apl021-01-konrad_bayer_-_absorbed.mp3",
-      "page": "https://archive.org/details/apl021",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/2.0/deed-music"
+      "title": "Warwash - Maar",
+      "artist": "warwash",
+      "url": "https://archive.org/download/slskjan/warwash_-_maar.mp3",
+      "page": "https://archive.org/details/slskjan",
+      "license": "Creative Commons"
+    },
+    {
+      "title": "certainty's theorem crisis",
+      "artist": "x-flow",
+      "url": "https://archive.org/download/abdicate_cellcontextsonicflow1105_02/certainty_s_theorem_crisis.mp3",
+      "page": "https://archive.org/details/abdicate_cellcontextsonicflow1105_02",
+      "license": "Creative Commons"
+    },
+    {
+      "title": "[miniatura065] Roberto Colella - Vida EP",
+      "artist": "",
+      "url": "https://archive.org/download/miniatura065RobertoColella-VidaEp/01-robertoColella-ASpecialBirthday.mp3",
+      "page": "https://archive.org/details/miniatura065RobertoColella-VidaEp",
+      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
+    },
+    {
+      "title": "spontaneous production of coherence",
+      "artist": "x-flow",
+      "url": "https://archive.org/download/abdicate_cellcontextsonicflow1106_02/spontaneous_production_of_coherence.mp3",
+      "page": "https://archive.org/details/abdicate_cellcontextsonicflow1106_02",
+      "license": "http://creativecommons.org/licenses/by-nc-sa/2.5/"
+    },
+    {
+      "title": "When Tomorrow Fades",
+      "artist": "Gypsy",
+      "url": "https://archive.org/download/whentomorrowfades/When%20Tomorrow%20Fades.mp3",
+      "page": "https://archive.org/details/whentomorrowfades",
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
     }
   ]
 }
