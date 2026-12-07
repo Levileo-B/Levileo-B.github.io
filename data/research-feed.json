@@ -1,58 +1,73 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-06T09:28:51.561034+00:00",
-  "attempted_at": "2026-12-06T09:28:51.561034+00:00",
+  "updated": "2026-12-07T10:31:38.365390+00:00",
+  "attempted_at": "2026-12-07T10:31:38.365390+00:00",
   "sources": [
     {
       "journal_id": "frontiers",
       "status": "ok",
-      "last_success": "2026-12-06T09:28:51.561034+00:00",
+      "last_success": "2026-12-07T10:31:38.365390+00:00",
       "errors": []
     },
     {
       "journal_id": "isprs",
       "status": "ok",
-      "last_success": "2026-12-06T09:28:51.561034+00:00",
+      "last_success": "2026-12-07T10:31:38.365390+00:00",
       "errors": []
     },
     {
       "journal_id": "jfr",
       "status": "ok",
-      "last_success": "2026-12-06T09:28:51.561034+00:00",
+      "last_success": "2026-12-07T10:31:38.365390+00:00",
       "errors": []
     },
     {
       "journal_id": "ral",
       "status": "ok",
-      "last_success": "2026-12-06T09:28:51.561034+00:00",
+      "last_success": "2026-12-07T10:31:38.365390+00:00",
       "errors": []
     },
     {
       "journal_id": "ras",
       "status": "ok",
-      "last_success": "2026-12-06T09:28:51.561034+00:00",
+      "last_success": "2026-12-07T10:31:38.365390+00:00",
       "errors": []
     },
     {
       "journal_id": "remote-sensing",
-      "status": "ok",
-      "last_success": "2026-12-06T09:28:51.561034+00:00",
-      "errors": []
+      "status": "partial",
+      "last_success": "2026-12-07T10:31:38.365390+00:00",
+      "errors": [
+        "navigation: TimeoutError"
+      ]
     },
     {
       "journal_id": "scientific-reports",
       "status": "ok",
-      "last_success": "2026-12-06T09:28:51.561034+00:00",
+      "last_success": "2026-12-07T10:31:38.365390+00:00",
       "errors": []
     },
     {
       "journal_id": "tro",
       "status": "ok",
-      "last_success": "2026-12-06T09:28:51.561034+00:00",
+      "last_success": "2026-12-07T10:31:38.365390+00:00",
       "errors": []
     }
   ],
   "papers": [
+    {
+      "id": "10.1038/s41598-026-79371-8",
+      "title": "Design of YOLOv8-SLAM robot path planning method for outdoor complex environments",
+      "journal_id": "scientific-reports",
+      "published": "2026-12-07",
+      "topics": [
+        "navigation",
+        "avoidance"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1038/s41598-026-79371-8",
+      "source": "crossref"
+    },
     {
       "id": "10.1038/s41598-026-82421-w",
       "title": "Continuous curvature path planning for unmanned vehicles integrating multi-strategy Dung Beetle Optimization and RL-driven adaptive DWA",
@@ -1703,18 +1718,6 @@
       ],
       "kind": "期刊论文",
       "url": "https://doi.org/10.1038/s41598-026-77136-x",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1038/s41598-026-72118-5",
-      "title": "Hybrid optimization of multimodal SLAM for underground robots with seismic vibration geomagnetic and tactile sensing",
-      "journal_id": "scientific-reports",
-      "published": "2026-10-21",
-      "topics": [
-        "navigation"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1038/s41598-026-72118-5",
       "source": "crossref"
     },
     {
