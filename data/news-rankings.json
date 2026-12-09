@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-09T00:46:19+00:00",
-  "updated": "2026-12-09T00:46:19+00:00",
+  "generated_at": "2026-12-09T12:50:42+00:00",
+  "updated": "2026-12-09T12:50:42+00:00",
   "timezone": "Asia/Singapore",
   "limit": 10,
   "week": {
     "start": "2026-12-07T00:00:00+08:00",
-    "end": "2026-12-09T00:46:19+00:00",
-    "total": 259,
+    "end": "2026-12-09T12:50:42+00:00",
+    "total": 319,
     "items": [
       {
         "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
@@ -22,6 +22,22 @@
         ],
         "source_count": 2,
         "observed_days": 2
+      },
+      {
+        "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+        "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
+        "date": "2026-12-09T09:49:37+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "综合",
+          "财经"
+        ],
+        "sources": [
+          "BBC Business",
+          "BBC World"
+        ],
+        "source_count": 2,
+        "observed_days": 1
       },
       {
         "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
@@ -141,20 +157,6 @@
         ],
         "sources": [
           "BBC 中文"
-        ],
-        "source_count": 1,
-        "observed_days": 2
-      },
-      {
-        "title": "Peterson: Why this could be the last boring Fed meeting",
-        "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-        "date": "2026-12-08T12:37:25+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "财经"
-        ],
-        "sources": [
-          "CNBC"
         ],
         "source_count": 1,
         "observed_days": 2
@@ -348,9 +350,9 @@
           "observed_days": 2
         },
         {
-          "title": "[推广] ChatGPT Plus/Pro 稳定充值（充值个人账户）",
-          "link": "https://www.v2ex.com/t/1263218",
-          "date": "2026-12-09T00:44:19+00:00",
+          "title": "[推广] open7x 自研 AI API Claude Code 中转",
+          "link": "https://www.v2ex.com/t/1263442",
+          "date": "2026-12-09T12:38:40+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -362,9 +364,9 @@
           "observed_days": 1
         },
         {
-          "title": "[Claude] claude kyc 现在啥价格",
-          "link": "https://www.v2ex.com/t/1263217",
-          "date": "2026-12-09T00:39:17+00:00",
+          "title": "[分享创造] [送码]新写了一个 AI 语音面试工具，帮助大家针对某个具体岗位做语音面试训练及简历修改，送 10 个兑换码",
+          "link": "https://www.v2ex.com/t/1263441",
+          "date": "2026-12-09T12:35:25+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -376,9 +378,9 @@
           "observed_days": 1
         },
         {
-          "title": "[程序员] 昨晚开始 Antigravity 已经写不动 复杂的代码了。你们也是这样吗？",
-          "link": "https://www.v2ex.com/t/1263216",
-          "date": "2026-12-09T00:22:11+00:00",
+          "title": "[分享创造] 给最近很火的开源项目 Peanuts Native 做了个独立社区指南与 153 款支持游戏在线查询站",
+          "link": "https://www.v2ex.com/t/1263440",
+          "date": "2026-12-09T12:28:12+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -390,9 +392,9 @@
           "observed_days": 1
         },
         {
-          "title": "[分享创造] 做了一个 100% 离线运行的 Mac Word 文档脱敏工具：先脱敏再发给 AI，改完一键还原",
-          "link": "https://www.v2ex.com/t/1263215",
-          "date": "2026-12-09T00:21:42+00:00",
+          "title": "[上海] 上海年三十下午和年初一上午，有什么地方好玩的吗？",
+          "link": "https://www.v2ex.com/t/1263438",
+          "date": "2026-12-09T12:06:34+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -404,9 +406,9 @@
           "observed_days": 1
         },
         {
-          "title": "[推广] 独立开发：把 LLM API 的中转报价、异常价格和变价记录摊开",
-          "link": "https://www.v2ex.com/t/1263213",
-          "date": "2026-12-09T00:14:03+00:00",
+          "title": "[情感问题] 求助各位成熟人士，情感问题，交流问题，关于好好说话",
+          "link": "https://www.v2ex.com/t/1263437",
+          "date": "2026-12-09T12:03:38+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -418,23 +420,23 @@
           "observed_days": 1
         },
         {
-          "title": "After the Lead Detonation in Iowa",
-          "link": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
-          "date": "2026-12-08T20:58:32+00:00",
+          "title": "What is your personal infosec setup?",
+          "link": "https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup",
+          "date": "2026-12-09T10:38:00+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
           ],
           "sources": [
-            "Hacker News"
+            "Lobsters"
           ],
           "source_count": 1,
           "observed_days": 1
         },
         {
-          "title": "Cloudflare CLI (cf) 1.0 is now generally available",
-          "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-          "date": "2026-12-08T20:39:37+00:00",
+          "title": "Ask HN: What are the best resources/examples for writing well",
+          "link": "https://news.ycombinator.com/item?id=50820868",
+          "date": "2026-12-09T10:29:58+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -674,9 +676,9 @@
           "observed_days": 2
         },
         {
-          "title": "Saturn’s icy moon may be making alien life easier to find",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
-          "date": "2026-12-08T13:42:23+00:00",
+          "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
+          "date": "2026-12-09T12:31:22+00:00",
           "date_is_observed": false,
           "categories": [
             "科研"
@@ -688,9 +690,9 @@
           "observed_days": 1
         },
         {
-          "title": "“Zombie cells” reveal a hidden weakness that could help fight aging",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261207182508.htm",
-          "date": "2026-12-08T08:47:02+00:00",
+          "title": "Popular salty snacks linked to 32% higher risk of chronic bowel disease",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261208005144.htm",
+          "date": "2026-12-09T12:10:03+00:00",
           "date_is_observed": false,
           "categories": [
             "科研"
@@ -702,9 +704,9 @@
           "observed_days": 1
         },
         {
-          "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
-          "date": "2026-12-08T03:20:21+00:00",
+          "title": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
+          "date": "2026-12-09T12:04:16+00:00",
           "date_is_observed": false,
           "categories": [
             "科研"
@@ -716,9 +718,9 @@
           "observed_days": 1
         },
         {
-          "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
-          "date": "2026-12-08T00:42:14+00:00",
+          "title": "Breakthrough drug reverses signs of skin aging and dramatically speeds healing",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261209014531.htm",
+          "date": "2026-12-09T09:46:59+00:00",
           "date_is_observed": false,
           "categories": [
             "科研"
@@ -731,6 +733,22 @@
         }
       ],
       "综合": [
+        {
+          "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+          "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
+          "date": "2026-12-09T09:49:37+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
         {
           "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
           "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
@@ -866,23 +884,25 @@
           ],
           "source_count": 1,
           "observed_days": 2
-        },
-        {
-          "title": "印度的晶片製造雄心正在起飛 能追上台灣或韓國嗎？",
-          "link": "https://www.bbc.com/zhongwen/articles/cj20q3nvp01xo/trad",
-          "date": "2026-12-07T07:44:12+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合"
-          ],
-          "sources": [
-            "BBC 中文"
-          ],
-          "source_count": 1,
-          "observed_days": 2
         }
       ],
       "财经": [
+        {
+          "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+          "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
+          "date": "2026-12-09T09:49:37+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
         {
           "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
           "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
@@ -1018,28 +1038,14 @@
           ],
           "source_count": 1,
           "observed_days": 2
-        },
-        {
-          "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-          "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-          "date": "2026-12-09T00:23:14+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "CNBC"
-          ],
-          "source_count": 1,
-          "observed_days": 1
         }
       ]
     }
   },
   "month": {
     "start": "2026-12-01T00:00:00+08:00",
-    "end": "2026-12-09T00:46:19+00:00",
-    "total": 779,
+    "end": "2026-12-09T12:50:42+00:00",
+    "total": 839,
     "items": [
       {
         "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
@@ -1148,6 +1154,22 @@
         "observed_days": 2
       },
       {
+        "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+        "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
+        "date": "2026-12-09T09:49:37+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "综合",
+          "财经"
+        ],
+        "sources": [
+          "BBC Business",
+          "BBC World"
+        ],
+        "source_count": 2,
+        "observed_days": 1
+      },
+      {
         "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
         "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
         "date": "2026-12-08T18:58:15+00:00",
@@ -1167,22 +1189,6 @@
         "title": "World on borrowed time with AI safety, Microsoft warns",
         "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o",
         "date": "2026-12-08T17:47:05+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "综合",
-          "财经"
-        ],
-        "sources": [
-          "BBC Business",
-          "BBC World"
-        ],
-        "source_count": 2,
-        "observed_days": 1
-      },
-      {
-        "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-        "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
-        "date": "2026-12-08T01:09:29+00:00",
         "date_is_observed": false,
         "categories": [
           "综合",
@@ -1790,6 +1796,22 @@
           "observed_days": 2
         },
         {
+          "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+          "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
+          "date": "2026-12-09T09:49:37+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
           "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
           "date": "2026-12-08T18:58:15+00:00",
@@ -1916,20 +1938,6 @@
           ],
           "source_count": 2,
           "observed_days": 1
-        },
-        {
-          "title": "華裔廚師在紐約地鐵遭毆打後身亡  數千民眾遊行悼念",
-          "link": "https://www.bbc.com/zhongwen/articles/c6j9m8d9gmk0o/trad",
-          "date": "2026-12-06T07:07:27+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合"
-          ],
-          "sources": [
-            "BBC 中文"
-          ],
-          "source_count": 1,
-          "observed_days": 3
         }
       ],
       "财经": [
@@ -1950,6 +1958,22 @@
           "observed_days": 2
         },
         {
+          "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+          "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
+          "date": "2026-12-09T09:49:37+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
           "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
           "date": "2026-12-08T18:58:15+00:00",
@@ -2076,20 +2100,6 @@
           ],
           "source_count": 2,
           "observed_days": 1
-        },
-        {
-          "title": "Wall Street to launch all-night share trading",
-          "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o",
-          "date": "2026-12-04T13:26:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "BBC Business"
-          ],
-          "source_count": 1,
-          "observed_days": 3
         }
       ]
     }
