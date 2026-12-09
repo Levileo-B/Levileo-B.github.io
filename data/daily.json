@@ -1,89 +1,70 @@
 {
-  "updated": "2026-12-08T13:18:52+00:00",
+  "updated": "2026-12-09T00:46:19+00:00",
   "leetcode": {
-    "date": "2026-12-08",
-    "id": "2256",
-    "title": "Minimum Average Difference",
-    "titleEn": "Minimum Average Difference",
-    "slug": "minimum-average-difference",
-    "difficulty": "Medium",
+    "date": "2026-12-09",
+    "id": "2301",
+    "title": "Match Substring After Replacement",
+    "titleEn": "Match Substring After Replacement",
+    "slug": "match-substring-after-replacement",
+    "difficulty": "Hard",
     "tags": [
       "Array",
-      "Prefix Sum"
+      "Hash Table",
+      "String",
+      "String Matching"
     ],
-    "link": "https://leetcode.com/problems/minimum-average-difference/",
+    "link": "https://leetcode.com/problems/match-substring-after-replacement/",
     "source": "https://leetcode.com"
   },
   "english": {
-    "title": "Hilda Dajč",
-    "text": "Hilda Dajč was a Yugoslav Jewish student and Holocaust victim. Her letters from the Sajmište concentration camp are effectively the only surviving documents written by Jewish prisoners held there, and represent one of the few surviving first-person accounts from German-occupied Serbia during the Holocaust.",
-    "words": 44,
-    "url": "https://en.wikipedia.org/wiki/Hilda_Daj%C4%8D",
-    "date": "2026-12-08",
+    "title": "Sicilian Baroque",
+    "text": "Sicilian Baroque is the distinctive form of Baroque architecture which evolved on the island of Sicily, off the southern coast of Italy, in the 17th and 18th centuries, when it was part of the Spanish Empire. The style is recognisable not only by its typical Baroque curves and flourishes, but also by distinctive grinning masks and putti and a particular flamboyance that has given Sicily a unique architectural identity.",
+    "words": 69,
+    "url": "https://en.wikipedia.org/wiki/Sicilian_Baroque",
+    "date": "2026-12-09",
     "source": "Wikipedia 每日精选条目",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "video": {
-    "title": "Home Movie: Luna Collection: 004377",
-    "creator": "Luna Family",
-    "year": "",
-    "url": "https://archive.org/download/202470_Luna_Collection_004377/202470_Luna_Collection_004377_master.intros.mp4",
-    "page": "https://archive.org/details/202470_Luna_Collection_004377",
-    "date": "2026-12-08",
+    "title": "Army Nurse, The",
+    "creator": "U.S. Army Pictorial Service",
+    "year": "1945",
+    "url": "https://archive.org/download/0143_Army_Nurse_The_10_19_27_00/0143_Army_Nurse_The_10_19_27_00.m4v",
+    "page": "https://archive.org/details/0143_Army_Nurse_The_10_19_27_00",
+    "date": "2026-12-09",
     "source": "Internet Archive · Prelinger Archives",
     "license": "公有领域",
     "licenseUrl": "https://archive.org/details/prelinger"
   },
   "music": [
     {
-      "title": "[vrw002] dave zeal : lansdowne",
-      "artist": "dave zeal",
-      "url": "https://archive.org/download/vrw002.lansdowne/01.Lansdowne.mp3",
-      "page": "https://archive.org/details/vrw002.lansdowne",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/2.5/"
-    },
-    {
-      "title": "Live at Albert's House",
-      "artist": "The Dook",
-      "url": "https://archive.org/download/hc170/hc170_the_dook_-_live_at_alberts_house_vbr.mp3",
-      "page": "https://archive.org/details/hc170",
+      "title": "William Kern of WORLDMEETS.US - LSP Reviews live - June 2008",
+      "artist": "",
+      "url": "https://archive.org/download/williamlspcreviews0608/williamkernofworldmeetsusinterview_vbr.mp3",
+      "page": "https://archive.org/details/williamlspcreviews0608",
       "license": "Creative Commons"
     },
     {
-      "title": "DISCORDCORE",
-      "artist": "DJ Poop",
-      "url": "https://archive.org/download/discordcore-1/DISCORDCORE_1.mp3",
-      "page": "https://archive.org/details/discordcore-1",
-      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      "title": "Blind Statement",
+      "artist": "Michele Del Zotto, Michele Spanghero",
+      "url": "https://archive.org/download/headphonica.hplive008/M_Del_Zotto__M_Spanghero__Blind_Statement__01.mp3",
+      "page": "https://archive.org/details/headphonica.hplive008",
+      "license": "http://creativecommons.org/licenses/by-nc-sa/2.5/it/"
     },
     {
-      "title": "The Comet Project",
-      "artist": "Dan Powell",
-      "url": "https://archive.org/download/hc178a/hc178_01_beilba_by_dan_powell.mp3",
-      "page": "https://archive.org/details/hc178a",
-      "license": "Creative Commons"
+      "title": "[A174] Scida - 2026 - \"Terebra\"",
+      "artist": "scida",
+      "url": "https://archive.org/download/a174_scida_2026_terebra/01%20-%20T%200.mp3",
+      "page": "https://archive.org/details/a174_scida_2026_terebra",
+      "license": "https://creativecommons.org/licenses/by-nd/4.0/"
     },
     {
-      "title": "woulg - This Switch [illep046]",
-      "artist": "woulg",
-      "url": "https://archive.org/download/illep046/01_-_woulg_-_PullsMe.mp3",
-      "page": "https://archive.org/details/illep046",
-      "license": "Creative Commons"
-    },
-    {
-      "title": "[GV-340] Чайник Болотных Богов - Голоса катусов",
-      "artist": "Чайник Болотных Богов",
-      "url": "https://archive.org/download/gv-340/01.1.mp3",
-      "page": "https://archive.org/details/gv-340",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
-    },
-    {
-      "title": "Chefkirk - MEGAmix",
-      "artist": "Roger H. Smith",
-      "url": "https://archive.org/download/tibmp3s63/chefkirk-megamix.mp3",
-      "page": "https://archive.org/details/tibmp3s63",
-      "license": "Creative Commons"
+      "title": "Sci Fi Industries - Orpheus's Walk [enrmp376]",
+      "artist": "Sci Fi Industries",
+      "url": "https://archive.org/download/enrmp376_sci_fi_industries_-_orpheus_s_walk/01_sci_fi_industries_-_mountrey.mp3",
+      "page": "https://archive.org/details/enrmp376_sci_fi_industries_-_orpheus_s_walk",
+      "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
     },
     {
       "title": "Catharsiss & Deconstructive Screwdriver Criticism - war AND peace",
@@ -93,32 +74,53 @@
       "license": "Creative Commons"
     },
     {
-      "title": "h-a-z-e vol.1 (Dedicate to William S. Burroughs)",
-      "artist": "",
-      "url": "https://archive.org/download/haze_vol1/1.mp3",
-      "page": "https://archive.org/details/haze_vol1",
-      "license": "http://creativecommons.org/licenses/by-nc/3.0/"
+      "title": "Obscurae",
+      "artist": "RYDOX",
+      "url": "https://archive.org/download/slc014/slc014-_-01-_-rydox-_-Intro.mp3",
+      "page": "https://archive.org/details/slc014",
+      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
     },
     {
-      "title": "tdimhatbimb by michl bridge [hc062]",
-      "artist": "",
-      "url": "https://archive.org/download/hc062/hc062_01_jeux_by_michl_bridge.mp3",
-      "page": "https://archive.org/details/hc062",
+      "title": "Enough Records Radio Show #116",
+      "artist": "ps",
+      "url": "https://archive.org/download/enrshow116_enough_records_radio_show__116/00_ps_-_enough_records_radio_show__116.mp3",
+      "page": "https://archive.org/details/enrshow116_enough_records_radio_show__116",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "title": "The Dropcast - 1/11/08 - Episode 3: The Verbs",
+      "artist": "LemonDrop Records",
+      "url": "https://archive.org/download/dropcast_1-11-08/DropcastEpisode3-TheVerbs.mp3",
+      "page": "https://archive.org/details/dropcast_1-11-08",
+      "license": "http://creativecommons.org/licenses/by-nc/3.0/us/"
+    },
+    {
+      "title": "J-1792 - Lifestyle [enrmp410]",
+      "artist": "J-1792",
+      "url": "https://archive.org/download/enrmp410_j-1792_-_lifestyle/01_j-1792_-_1792.mp3",
+      "page": "https://archive.org/details/enrmp410_j-1792_-_lifestyle",
+      "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
+    },
+    {
+      "title": "woulg - This Switch [illep046]",
+      "artist": "woulg",
+      "url": "https://archive.org/download/illep046/01_-_woulg_-_PullsMe.mp3",
+      "page": "https://archive.org/details/illep046",
       "license": "Creative Commons"
     },
     {
-      "title": "Humanfobia - Indenumbra II [Poltergeist] (EP)(2017)",
-      "artist": "Humanfobia",
-      "url": "https://archive.org/download/humanfobia-indenumbra-poltergeist-ep/01%20-%20Indenumbra%20Poltergeist.mp3",
-      "page": "https://archive.org/details/humanfobia-indenumbra-poltergeist-ep",
-      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+      "title": "SCHIZOIDAL - first [snr03]",
+      "artist": "Schizoidal",
+      "url": "https://archive.org/download/snr03/Dangerous.products.mp3",
+      "page": "https://archive.org/details/snr03",
+      "license": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
     },
     {
-      "title": "Mkstshmunt",
-      "artist": "Zan Hoffman",
-      "url": "https://archive.org/download/ZH27395/395%20Mkstshmunt.mp3",
-      "page": "https://archive.org/details/ZH27395",
-      "license": "http://creativecommons.org/licenses/by-nd/3.0/"
+      "title": "stoned6",
+      "artist": "slot",
+      "url": "https://archive.org/download/wanklank.eighteen/stoned6.mp3",
+      "page": "https://archive.org/details/wanklank.eighteen",
+      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
     }
   ]
 }
