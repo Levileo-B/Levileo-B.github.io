@@ -1,105 +1,48 @@
 {
-  "updated": "2026-12-09T12:50:42+00:00",
+  "updated": "2026-12-10T04:12:31+00:00",
   "leetcode": {
-    "date": "2026-12-09",
-    "id": "2301",
-    "title": "Match Substring After Replacement",
-    "titleEn": "Match Substring After Replacement",
-    "slug": "match-substring-after-replacement",
-    "difficulty": "Hard",
+    "date": "2026-12-10",
+    "id": "2295",
+    "title": "Replace Elements in an Array",
+    "titleEn": "Replace Elements in an Array",
+    "slug": "replace-elements-in-an-array",
+    "difficulty": "Medium",
     "tags": [
       "Array",
       "Hash Table",
-      "String",
-      "String Matching"
+      "Simulation"
     ],
-    "link": "https://leetcode.com/problems/match-substring-after-replacement/",
+    "link": "https://leetcode.com/problems/replace-elements-in-an-array/",
     "source": "https://leetcode.com"
   },
   "english": {
-    "title": "Sicilian Baroque",
-    "text": "Sicilian Baroque is the distinctive form of Baroque architecture which evolved on the island of Sicily, off the southern coast of Italy, in the 17th and 18th centuries, when it was part of the Spanish Empire. The style is recognisable not only by its typical Baroque curves and flourishes, but also by distinctive grinning masks and putti and a particular flamboyance that has given Sicily a unique architectural identity.",
-    "words": 69,
-    "url": "https://en.wikipedia.org/wiki/Sicilian_Baroque",
-    "date": "2026-12-09",
+    "title": "Louis Slotin",
+    "text": "Louis Alexander Slotin was a Canadian physicist and chemist who took part in the Manhattan Project. Born and raised in the North End of Winnipeg, Manitoba, Slotin earned both his Bachelor of Science and Master of Science degrees from the University of Manitoba, and his doctorate in physical chemistry at King's College London in 1936. Afterwards, he joined the University of Chicago as a research associate to help design a cyclotron.",
+    "words": 71,
+    "url": "https://en.wikipedia.org/wiki/Louis_Slotin",
+    "date": "2026-12-10",
     "source": "Wikipedia 每日精选条目",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "video": {
-    "title": "0494 Untitled Transportation In NYC",
+    "title": "Make Up",
     "creator": "",
     "year": "",
-    "url": "https://archive.org/download/0494UntitledTransportationInNYC/0494_Untitled_Transportation_In_NYC.m4v",
-    "page": "https://archive.org/details/0494UntitledTransportationInNYC",
-    "date": "2026-12-09",
+    "url": "https://archive.org/download/rpmakeup/RP-Make_Up.mp4",
+    "page": "https://archive.org/details/rpmakeup",
+    "date": "2026-12-10",
     "source": "Internet Archive · Prelinger Archives",
     "license": "公有领域",
     "licenseUrl": "https://archive.org/details/prelinger"
   },
   "music": [
     {
-      "title": "Dr. NoiseM - Flexi-Terror",
-      "artist": "Dr. NoiseM Tapes",
-      "url": "https://archive.org/download/dr-noisem-flexi-terror/01-1.%20Dr.%20NoiseM%20-%20Klakutta%20liegt%20am%20Ganges%20%28Flexi-Terror%20Mix%29.mp3",
-      "page": "https://archive.org/details/dr-noisem-flexi-terror",
-      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
-    },
-    {
-      "title": "Vocês Sempre Andarão Aí",
-      "artist": "Quarto Nove Ilda.",
-      "url": "https://archive.org/download/01-quarto-nove-ilda.-voces-sempre-andarao-ai-ep-xvii-i-mmxxi-q9i/01_-_Quarto_Nove_Ilda._-_Ai_Que_M%27Amassas_A_Camisa_%28Mix_Original%29.mp3",
-      "page": "https://archive.org/details/01-quarto-nove-ilda.-voces-sempre-andarao-ai-ep-xvii-i-mmxxi-q9i",
-      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
-    },
-    {
-      "title": "087DIYChurch_TheHistoryOfColourTV",
-      "artist": "G.O:D",
-      "url": "https://archive.org/download/087DIYChurch_TheHistoryOfColourTV/087DIYChurch_TheHistoryOfColourTV.mp3",
-      "page": "https://archive.org/details/087DIYChurch_TheHistoryOfColourTV",
+      "title": "[deepx146] Faris - Kukufs EP",
+      "artist": "Deep-X Recordings",
+      "url": "https://archive.org/download/deepx146/deepx146-01_-_Faris_-_Kukufs.mp3",
+      "page": "https://archive.org/details/deepx146",
       "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
-    },
-    {
-      "title": "REBUS",
-      "artist": "Art Electronix",
-      "url": "https://archive.org/download/0kbps072/Art%20Electronix%20-%20Abnormal%20Rewinder.mp3",
-      "page": "https://archive.org/details/0kbps072",
-      "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
-    },
-    {
-      "title": "senza titolo col faccione",
-      "artist": "nefasto celiba",
-      "url": "https://archive.org/download/0kbps082/01%20per%20fomentare%20la%20paura%20domestica.mp3",
-      "page": "https://archive.org/details/0kbps082",
-      "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
-    },
-    {
-      "title": "Destroy Mercedes - Volúmen Uno [16RPM.DES.VOL1]",
-      "artist": "Destroy Mercedes",
-      "url": "https://archive.org/download/16rpm_des_vol1/16rpm_des_vol1_01.mp3",
-      "page": "https://archive.org/details/16rpm_des_vol1",
-      "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
-    },
-    {
-      "title": "Tacut (single)",
-      "artist": "Sentem",
-      "url": "https://archive.org/download/sentem-tacut/I.Tacut.mp3",
-      "page": "https://archive.org/details/sentem-tacut",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
-    },
-    {
-      "title": "Shrine - Harmony, Bliss, Rust [mir020]",
-      "artist": "Shrine",
-      "url": "https://archive.org/download/mir020/mir020-01-harmony.mp3",
-      "page": "https://archive.org/details/mir020",
-      "license": "Creative Commons"
-    },
-    {
-      "title": "Street Fighter",
-      "artist": "Jérémie Guerrier",
-      "url": "https://archive.org/download/bitchland.STREETFIGHTER/01%20Pacific%20Bluffs.mp3",
-      "page": "https://archive.org/details/bitchland.STREETFIGHTER",
-      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
     },
     {
       "title": "digital Phlow: 60 Minuten mit mo.",
@@ -109,18 +52,74 @@
       "license": "Creative Commons"
     },
     {
-      "title": "177DIYChurch_Sun in UR Head",
-      "artist": "G.O:D",
-      "url": "https://archive.org/download/177DIYChurch/177DIYChurch_SunInURheaD.mp3",
-      "page": "https://archive.org/details/177DIYChurch",
+      "title": "Dr. NoiseM - Flexi-Terror",
+      "artist": "Dr. NoiseM Tapes",
+      "url": "https://archive.org/download/dr-noisem-flexi-terror/01-1.%20Dr.%20NoiseM%20-%20Klakutta%20liegt%20am%20Ganges%20%28Flexi-Terror%20Mix%29.mp3",
+      "page": "https://archive.org/details/dr-noisem-flexi-terror",
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+    },
+    {
+      "title": "Залежь - 2021 - У",
+      "artist": "Залежь",
+      "url": "https://archive.org/download/zlzhu_202101/%D0%97%D0%B0%D0%BB%D0%B5%D0%B6%D1%8C%20-%202021%20-%20%D0%A3/1.%20%D0%92%D0%BD%D0%B8%D0%B7.mp3",
+      "page": "https://archive.org/details/zlzhu_202101",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "title": "Electrodoser",
+      "artist": "",
+      "url": "https://archive.org/download/Electrodoser/01.Automatic_Remix_512_Neo_Sanguine_ElectroDoseR.mp3",
+      "page": "https://archive.org/details/Electrodoser",
+      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
+    },
+    {
+      "title": "delta waves - under clouds over ground (emp005)",
+      "artist": "",
+      "url": "https://archive.org/download/delta_waves_ucog/delta_waves_ucog_01_foryoursmile.mp3.mp3",
+      "page": "https://archive.org/details/delta_waves_ucog",
       "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
     },
     {
-      "title": "12689 - The Numbers Strike Back [STORAGEUNIT012]",
-      "artist": "12689",
-      "url": "https://archive.org/download/12689-TheNumbersStrikeBackstorageunit012/01%20Bowser%20Wrecks%20My%20House.mp3",
-      "page": "https://archive.org/details/12689-TheNumbersStrikeBackstorageunit012",
-      "license": "http://creativecommons.org/licenses/by-nd/3.0/"
+      "title": "Cistern Overload Vol 3",
+      "artist": "",
+      "url": "https://archive.org/download/CVNT008/01.%20Darkside9878%20-%20PeepCoreShitShow.mp3",
+      "page": "https://archive.org/details/CVNT008",
+      "license": "Creative Commons"
+    },
+    {
+      "title": "[Eg0_039] Ars Sonor & Meklabor : Box of Matches",
+      "artist": "Ars Sonor & Meklabor",
+      "url": "https://archive.org/download/eg0_039/01.LifeCycleOfAMatchfeat.Mystified.mp3",
+      "page": "https://archive.org/details/eg0_039",
+      "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
+    },
+    {
+      "title": "DKR.030/v2.0 Hollow Psalms",
+      "artist": "La Machine de la Mort",
+      "url": "https://archive.org/download/hollow-psalms/01%20-%20Generation%20Epitaph.mp3",
+      "page": "https://archive.org/details/hollow-psalms",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "title": "The Dryad [AS67]",
+      "artist": "Alan Morse Davies",
+      "url": "https://archive.org/download/dryad/01.%20The%20Dryad.mp3",
+      "page": "https://archive.org/details/dryad",
+      "license": "http://creativecommons.org/licenses/by-nc/3.0/"
+    },
+    {
+      "title": "[Eg0_136] Gusev K.P. : Mnogoodin",
+      "artist": "Gusev K.P.",
+      "url": "https://archive.org/download/eg0_136/01.%205113.mp3",
+      "page": "https://archive.org/details/eg0_136",
+      "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
+    },
+    {
+      "title": "LeDentist vs. DokterD - Right On EP [efp010]",
+      "artist": "LeDentist vs. DokterD",
+      "url": "https://archive.org/download/efp010/efp010-ledentist-01-lesbianpoolparty_dokterd_rmx.mp3",
+      "page": "https://archive.org/details/efp010",
+      "license": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
     }
   ]
 }
