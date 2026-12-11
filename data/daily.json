@@ -1,125 +1,124 @@
 {
-  "updated": "2026-12-10T19:45:42+00:00",
+  "updated": "2026-12-11T10:18:29+00:00",
   "leetcode": {
-    "date": "2026-12-10",
-    "id": "2295",
-    "title": "Replace Elements in an Array",
-    "titleEn": "Replace Elements in an Array",
-    "slug": "replace-elements-in-an-array",
+    "date": "2026-12-11",
+    "id": "3983",
+    "title": "Subsequence After One Replacement",
+    "titleEn": "Subsequence After One Replacement",
+    "slug": "subsequence-after-one-replacement",
     "difficulty": "Medium",
     "tags": [
-      "Array",
-      "Hash Table",
-      "Simulation"
+      "Two Pointers",
+      "String"
     ],
-    "link": "https://leetcode.com/problems/replace-elements-in-an-array/",
+    "link": "https://leetcode.com/problems/subsequence-after-one-replacement/",
     "source": "https://leetcode.com"
   },
   "english": {
-    "title": "Louis Slotin",
-    "text": "Louis Alexander Slotin was a Canadian physicist and chemist who took part in the Manhattan Project. Slotin was the second person killed by an accidental uncontrolled nuclear fission chain reaction.",
-    "words": 30,
-    "url": "https://en.wikipedia.org/wiki/Louis_Slotin",
-    "date": "2026-12-10",
+    "title": "Robert de Chesney",
+    "text": "Robert de Chesney was a medieval English Bishop of Lincoln. He was the brother of an important royal official, William de Chesney, and the uncle of Gilbert Foliot, successively Bishop of Hereford and Bishop of London. Educated at Oxford or Paris, Chesney was Archdeacon of Leicester before he was elected bishop in December 1148.",
+    "words": 54,
+    "url": "https://en.wikipedia.org/wiki/Robert_de_Chesney",
+    "date": "2026-12-11",
     "source": "Wikipedia 每日精选条目",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "video": {
-    "title": "Passenger Train, The (Second Edition)",
-    "creator": "Encyclopaedia Britannica Films",
-    "year": "1955",
-    "url": "https://archive.org/download/0168_Passenger_Train_The_Second_Edition_00_29_29_00/0168_Passenger_Train_The_Second_Edition_00_29_29_00.m4v",
-    "page": "https://archive.org/details/0168_Passenger_Train_The_Second_Edition_00_29_29_00",
-    "date": "2026-12-10",
+    "title": "Free Air",
+    "creator": "Handy (Jam) Organization",
+    "year": "1937",
+    "url": "https://archive.org/download/FreeAir1937/FreeAir1937_512kb.mp4",
+    "page": "https://archive.org/details/FreeAir1937",
+    "date": "2026-12-11",
     "source": "Internet Archive · Prelinger Archives",
     "license": "公有领域",
     "licenseUrl": "https://archive.org/details/prelinger"
   },
   "music": [
     {
-      "title": "[EdP007] Aide Auditive and Miosine - live at Pit Noack's flat - Hannover",
-      "artist": "Aide Auditive and Miosine",
-      "url": "https://archive.org/download/edp007AideAuditiveAndMiosine-LiveAtHannover/A.mp3",
-      "page": "https://archive.org/details/edp007AideAuditiveAndMiosine-LiveAtHannover",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
-    },
-    {
-      "title": "[Siro762] Concealed Sequence - Hivemind EP",
+      "title": "hippocamp v's the lost weekends [hc137]",
       "artist": "",
-      "url": "https://archive.org/download/siro762ConcealedSequence-HivemindEp/01-ConcealedSequence-Neuronet.mp3",
-      "page": "https://archive.org/details/siro762ConcealedSequence-HivemindEp",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+      "url": "https://archive.org/download/hc137/hc137_01_little_dark_clouds_by_wolf_sun.mp3",
+      "page": "https://archive.org/details/hc137",
+      "license": "http://creativecommons.org/licenses/by-nc-nd/2.5/"
     },
     {
-      "title": "Luciftias : Staring into Oblivion [Eg0_256]",
-      "artist": "Luciftias",
-      "url": "https://archive.org/download/eg0_256/1-Luciftias-Neos_Helios.mp3",
-      "page": "https://archive.org/details/eg0_256",
-      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
-    },
-    {
-      "title": "Trillion Catz - Keep It Real [SLC25]",
-      "artist": "Trillion Catz",
-      "url": "https://archive.org/download/slc25.trillion_catz-keep_it_real/1.Trillion_Catz-Zero_Fighter.mp3",
-      "page": "https://archive.org/details/slc25.trillion_catz-keep_it_real",
+      "title": "[GV-262] Abstracode - The Guest. Part I Dear Friend...",
+      "artist": "Abstracode",
+      "url": "https://archive.org/download/gv262/01.Abstracode-Morning.mp3",
+      "page": "https://archive.org/details/gv262",
       "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
     },
     {
-      "title": "CCI n.kra - House Falling [slapmp3_032]",
-      "artist": "CCI n.kra",
-      "url": "https://archive.org/download/slap032/032-01-cci_nkra-house_falling_01.mp3",
-      "page": "https://archive.org/details/slap032",
+      "title": "PXRec008MS_MDX_Project-Ich_Chef,_du_Turnschuh",
+      "artist": "Dan X, Mr the Voice Moshi",
+      "url": "https://archive.org/download/PXRec008MS_MDX_Project-Ich_Chef_du_Turnschuh/1.MDX_Project-Ich_Chef_du_Turnschuh.mp3",
+      "page": "https://archive.org/details/PXRec008MS_MDX_Project-Ich_Chef_du_Turnschuh",
+      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/de/"
+    },
+    {
+      "title": "(Petroglyph487) Matthew VandenBrook - Moment",
+      "artist": "Matthew VandenBrook",
+      "url": "https://archive.org/download/Petroglyph487MatthewVandenBrook-Moment/01%20-%20Matthew%20VandenBrook%20-%20Moment.mp3",
+      "page": "https://archive.org/details/Petroglyph487MatthewVandenBrook-Moment",
+      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
+    },
+    {
+      "title": "bloodborN orangEs",
+      "artist": "🧫",
+      "url": "https://archive.org/download/PetriDishEmoji-bloodborNorangEs/%F0%9F%A7%AB%20-%20bloodborN%20orangEs%20-%2001%20bloodborN%20orangEs.mp3",
+      "page": "https://archive.org/details/PetriDishEmoji-bloodborNorangEs",
       "license": "Creative Commons"
     },
     {
-      "title": "Passau",
-      "artist": "Kryptic Universe",
-      "url": "https://archive.org/download/slc010/slc010-_-01-_-Kryptic_Universe-_-November_Jazz.mp3",
-      "page": "https://archive.org/details/slc010",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
-    },
-    {
-      "title": "Morceaux d'Ekumen / Pieces of Ekumen",
-      "artist": "Ekumen",
-      "url": "https://archive.org/download/ekumen2006/01_measroch_crapaud.mp3",
-      "page": "https://archive.org/details/ekumen2006",
-      "license": "http://creativecommons.org/licenses/by-nd/2.5/"
-    },
-    {
-      "title": "Soisloscerdos Podcast#18 - Ruido Y Maraca - MixTape",
-      "artist": "Ruido y Maraca",
-      "url": "https://archive.org/download/slcpc18/Ruido_Y_Maraca-MixTape-Soisloscerdos_Podcat18.mp3",
-      "page": "https://archive.org/details/slcpc18",
-      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
-    },
-    {
-      "title": "[Eg0_232] Seuil Optique : Les Habitants, Besides",
-      "artist": "Seuil Optique",
-      "url": "https://archive.org/download/eg0_232/Seuil%20Optique%20-%20Les%20Habitants%2C%20Besides%20-%2001%20Position.mp3",
-      "page": "https://archive.org/details/eg0_232",
-      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
-    },
-    {
-      "title": "[Siro222] Hockobcovelc & Postmeshische - Pre Charged Pneumatic MenZura Z-Zolli (acousyic)",
-      "artist": "Sirona_Records",
-      "url": "https://archive.org/download/siro222HockobcovelcPostmeshische-PreChargedPneumaticMenzuraZ-zolli/01-Hockobcovelc-PreChargedPneumatic.mp3",
-      "page": "https://archive.org/details/siro222HockobcovelcPostmeshische-PreChargedPneumaticMenzuraZ-zolli",
+      "title": "phone call interruption",
+      "artist": "alice in droneland",
+      "url": "https://archive.org/download/PhoneCallInterruption/PhoneCallInterruption.mp3",
+      "page": "https://archive.org/details/PhoneCallInterruption",
       "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
     },
     {
-      "title": "LeDentist vs. DokterD - Right On EP [efp010]",
-      "artist": "LeDentist vs. DokterD",
-      "url": "https://archive.org/download/efp010/efp010-ledentist-01-lesbianpoolparty_dokterd_rmx.mp3",
-      "page": "https://archive.org/details/efp010",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      "title": "Realworld Trilogy",
+      "artist": "Kikai Kikagu",
+      "url": "https://archive.org/download/KIKEP001/dream.mp3",
+      "page": "https://archive.org/details/KIKEP001",
+      "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
     },
     {
-      "title": "Battlehawk - Live @ 7th Ave (Tokyo) [CYC-008]",
-      "artist": "Battlehawk",
-      "url": "https://archive.org/download/CYC-008/BH-1_01.mp3",
-      "page": "https://archive.org/details/CYC-008",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/2.0/deed-music"
+      "title": "[GV-391] Arctica Feat. Reverse Eternity — Annuminas",
+      "artist": "Arctica Feat. Reverse Eternity",
+      "url": "https://archive.org/download/gv391/01Arctica-Annuminas-01Annuminasphase1.mp3",
+      "page": "https://archive.org/details/gv391",
+      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
+    },
+    {
+      "title": "Sculptor Void - Amorphous Chaos Of The Lower Limits (2019)",
+      "artist": "Sculptor Void",
+      "url": "https://archive.org/download/RAWCOFFIN329/01.%20Unspeakable%20Dweller%20on%20the%20Threshold.mp3",
+      "page": "https://archive.org/details/RAWCOFFIN329",
+      "license": "Creative Commons"
+    },
+    {
+      "title": "this cold e.p. by moodsaver [hc115]",
+      "artist": "",
+      "url": "https://archive.org/download/hc115/hc115_01_first_season_by_moodsaver.mp3",
+      "page": "https://archive.org/details/hc115",
+      "license": "Creative Commons"
+    },
+    {
+      "title": "Toni Dimitrov & DR - 1802_18",
+      "artist": "Toni Dimitrov & DR",
+      "url": "https://archive.org/download/PILOTELEVEN_014/ToniDimitrov-DR-1802_18.mp3",
+      "page": "https://archive.org/details/PILOTELEVEN_014",
+      "license": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "title": "PXRec002EP_MDX_Project-Op.Gunfire",
+      "artist": "Dan X , Mr the Voice Moshi",
+      "url": "https://archive.org/download/PXRec002EP_MDX_Project-Op.Gunfire/01-MDX_PROJECT-Gunfire.mp3",
+      "page": "https://archive.org/details/PXRec002EP_MDX_Project-Op.Gunfire",
+      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/de/"
     }
   ]
 }
