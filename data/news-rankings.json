@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T10:18:29+00:00",
-  "updated": "2026-12-11T10:18:29+00:00",
+  "generated_at": "2026-12-12T04:15:17+00:00",
+  "updated": "2026-12-12T04:15:17+00:00",
   "timezone": "Asia/Singapore",
   "limit": 10,
   "week": {
     "start": "2026-12-07T00:00:00+08:00",
-    "end": "2026-12-11T10:18:29+00:00",
-    "total": 500,
+    "end": "2026-12-12T04:15:17+00:00",
+    "total": 561,
     "items": [
       {
         "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
@@ -136,29 +136,29 @@
         "observed_days": 1
       },
       {
-        "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
-        "link": "https://sspai.com/post/120244",
-        "date": "2026-12-09T09:30:00+00:00",
+        "title": "Secure your repository in two minutes with gh secure",
+        "link": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+        "date": "2026-12-08T20:06:26+00:00",
         "date_is_observed": false,
         "categories": [
-          "科技"
+          "开发"
         ],
         "sources": [
-          "少数派"
+          "GitHub Blog"
         ],
         "source_count": 1,
-        "observed_days": 3
+        "observed_days": 4
       },
       {
-        "title": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
-        "link": "https://sspai.com/post/120224",
-        "date": "2026-12-09T07:00:00+00:00",
+        "title": "GitHub availability report: November 2026",
+        "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+        "date": "2026-12-10T01:36:41+00:00",
         "date_is_observed": false,
         "categories": [
-          "科技"
+          "开发"
         ],
         "sources": [
-          "少数派"
+          "GitHub Blog"
         ],
         "source_count": 1,
         "observed_days": 3
@@ -166,6 +166,48 @@
     ],
     "by_category": {
       "AI": [
+        {
+          "title": "Four not-quite-breakthroughs that will shape 2027",
+          "link": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+          "date": "2026-12-11T10:00:00+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "AI"
+          ],
+          "sources": [
+            "MIT Technology Review"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
+        {
+          "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+          "link": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+          "date": "2026-12-11T10:00:00+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "AI"
+          ],
+          "sources": [
+            "MIT Technology Review"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
+        {
+          "title": "The Download: An AI doomsday forecast and the end of gas stations",
+          "link": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+          "date": "2026-12-10T13:10:00+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "AI"
+          ],
+          "sources": [
+            "MIT Technology Review"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
         {
           "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
           "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
@@ -263,48 +305,6 @@
           ],
           "source_count": 1,
           "observed_days": 2
-        },
-        {
-          "title": "Energy Systems for the Future",
-          "link": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
-          "date": "2026-12-08T15:54:39+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "MIT Technology Review"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "倒计时1天！明天一起MEET2027！",
-          "link": "https://www.qbitai.com/2026/12/515992.html",
-          "date": "2026-12-08T10:33:26+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "量子位"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "Why nostalgia and retro tech went mainstream this year",
-          "link": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
-          "date": "2026-12-08T09:40:15+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "MIT Technology Review"
-          ],
-          "source_count": 1,
-          "observed_days": 2
         }
       ],
       "开发": [
@@ -335,7 +335,7 @@
             "GitHub Blog"
           ],
           "source_count": 1,
-          "observed_days": 3
+          "observed_days": 4
         },
         {
           "title": "GitHub availability report: November 2026",
@@ -349,7 +349,7 @@
             "GitHub Blog"
           ],
           "source_count": 1,
-          "observed_days": 2
+          "observed_days": 3
         },
         {
           "title": "Creative coding from algoraves to quantum computing",
@@ -363,7 +363,7 @@
             "GitHub Blog"
           ],
           "source_count": 1,
-          "observed_days": 2
+          "observed_days": 3
         },
         {
           "title": "12 years of the GitHub Security Bug Bounty program",
@@ -375,6 +375,48 @@
           ],
           "sources": [
             "GitHub Blog"
+          ],
+          "source_count": 1,
+          "observed_days": 3
+        },
+        {
+          "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
+          "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
+          "date": "2026-12-10T23:55:00+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "阮一峰的网络日志"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
+        {
+          "title": "Update on the May 2026 GitHub security incident",
+          "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+          "date": "2026-12-10T22:01:44+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "GitHub Blog"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
+        {
+          "title": "让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践",
+          "link": "https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html",
+          "date": "2026-12-10T19:45:42+00:00",
+          "date_is_observed": true,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "美团技术团队"
           ],
           "source_count": 1,
           "observed_days": 2
@@ -406,48 +448,6 @@
           ],
           "source_count": 1,
           "observed_days": 2
-        },
-        {
-          "title": "Yes, P-256 is probably cooked",
-          "link": "https://www.int08h.com/post/how-cooked-are-your-keys/",
-          "date": "2026-12-07T10:03:24+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Lobsters"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "[推广] 短信同步项目稳定维护 7 周年了",
-          "link": "https://www.v2ex.com/t/1263974",
-          "date": "2026-12-11T09:46:38+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "V2EX"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81",
-          "link": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/",
-          "date": "2026-12-11T09:42:28+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Hacker News"
-          ],
-          "source_count": 1,
-          "observed_days": 1
         }
       ],
       "科技": [
@@ -494,9 +494,51 @@
           "observed_days": 3
         },
         {
-          "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
-          "link": "https://sspai.com/post/120288",
-          "date": "2026-12-10T00:15:46+00:00",
+          "title": "老板的需求比战斗机还难追，珠海航展 AI 干活，我看飞机",
+          "link": "https://www.ifanr.com/1700537",
+          "date": "2026-12-11T10:00:14+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "爱范儿"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
+        {
+          "title": "一高危 Windows 漏洞正被大规模利用",
+          "link": "https://www.solidot.org/story?sid=86144",
+          "date": "2026-12-11T09:40:27+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "Solidot"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
+        {
+          "title": "Claude 之父卷入「窃书」丑闻，柯达却想给人类文明留份「底稿」",
+          "link": "https://www.ifanr.com/1700605",
+          "date": "2026-12-11T08:56:09+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "爱范儿"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
+        {
+          "title": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
+          "link": "https://sspai.com/post/84834",
+          "date": "2026-12-11T07:00:36+00:00",
           "date_is_observed": false,
           "categories": [
             "科技"
@@ -508,79 +550,37 @@
           "observed_days": 2
         },
         {
-          "title": "香港首次在 12 月录得雷暴",
-          "link": "https://www.solidot.org/story?sid=86124",
-          "date": "2026-12-09T10:33:49+00:00",
+          "title": "AI 时代，孩子还需要培养阅读能力吗？",
+          "link": "https://sspai.com/post/118462",
+          "date": "2026-12-11T02:45:51+00:00",
           "date_is_observed": false,
           "categories": [
             "科技"
           ],
           "sources": [
-            "Solidot"
+            "少数派"
           ],
           "source_count": 1,
           "observed_days": 2
         },
         {
-          "title": "苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话",
-          "link": "https://www.ifanr.com/1699948",
-          "date": "2026-12-09T10:00:03+00:00",
+          "title": "派早报：小米推出多款新品等",
+          "link": "https://sspai.com/post/120372",
+          "date": "2026-12-11T00:43:14+00:00",
           "date_is_observed": false,
           "categories": [
             "科技"
           ],
           "sources": [
-            "爱范儿"
+            "少数派"
           ],
           "source_count": 1,
           "observed_days": 2
         },
         {
-          "title": "ChatGPT 被控为加拿大校园枪击案枪手出谋划策",
-          "link": "https://www.solidot.org/story?sid=86123",
-          "date": "2026-12-09T09:57:31+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "Solidot"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "英伟达和 OpenAI 联手，想让你的 AI 也能「携号转网」",
-          "link": "https://www.ifanr.com/1699637",
-          "date": "2026-12-09T07:00:38+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "爱范儿"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "人类已经不是 AI 最大的用户：3130万亿Token智能体接管八成 ，国产模型成最大赢家",
-          "link": "https://www.ifanr.com/1699870",
-          "date": "2026-12-09T05:53:55+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "爱范儿"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋",
-          "link": "https://sspai.com/post/120073",
-          "date": "2026-12-09T02:41:01+00:00",
+          "title": "一日一技｜借 ESP8266 实现 NAS 远程开机",
+          "link": "https://sspai.com/post/117393",
+          "date": "2026-12-10T06:10:09+00:00",
           "date_is_observed": false,
           "categories": [
             "科技"
@@ -593,6 +593,20 @@
         }
       ],
       "科研": [
+        {
+          "title": "Modern cars emit less pollution, but their exhaust holds a toxic surprise",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
+          "date": "2026-12-10T13:30:51+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科研"
+          ],
+          "sources": [
+            "ScienceDaily"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
         {
           "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
           "link": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
@@ -718,20 +732,6 @@
           ],
           "source_count": 1,
           "observed_days": 2
-        },
-        {
-          "title": "Diabetes study reveals the hidden cost of keeping blood sugar too steady",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261203012936.htm",
-          "date": "2026-12-07T08:48:28+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "ScienceDaily"
-          ],
-          "source_count": 1,
-          "observed_days": 2
         }
       ],
       "综合": [
@@ -848,9 +848,9 @@
           "observed_days": 1
         },
         {
-          "title": "花23萬元能買個「鐵飯碗」？BBC調查中國的招聘陷阱",
-          "link": "https://www.bbc.com/zhongwen/articles/cw808928xgxjo/trad",
-          "date": "2026-12-10T01:50:58+00:00",
+          "title": "Muse登陸台灣香港：AI代理能做什麼？風險怎麼防？",
+          "link": "https://www.bbc.com/zhongwen/articles/cq702yd3896yo/trad",
+          "date": "2026-12-11T10:07:58+00:00",
           "date_is_observed": false,
           "categories": [
             "综合"
@@ -862,23 +862,23 @@
           "observed_days": 2
         },
         {
-          "title": "Iran in public shutdown over flu outbreak and gas shortages",
-          "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
-          "date": "2026-12-09T12:49:43+00:00",
+          "title": "「在街上不要說中文」：東京推人落軌案後，在日華人夾在悲傷與敵意之間",
+          "link": "https://www.bbc.com/zhongwen/articles/cvy0e62kd857o/trad",
+          "date": "2026-12-11T09:01:26+00:00",
           "date_is_observed": false,
           "categories": [
             "综合"
           ],
           "sources": [
-            "BBC World"
+            "BBC 中文"
           ],
           "source_count": 1,
           "observed_days": 2
         },
         {
-          "title": "陳吉寧落馬後，為何派副總理張國清赴上海「救火」？",
-          "link": "https://www.bbc.com/zhongwen/articles/cx30g211574zo/trad",
-          "date": "2026-12-09T08:03:08+00:00",
+          "title": "中央經濟工作會議定調2027：就業躍升為最大關切",
+          "link": "https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad",
+          "date": "2026-12-11T07:30:32+00:00",
           "date_is_observed": false,
           "categories": [
             "综合"
@@ -1004,9 +1004,9 @@
           "observed_days": 1
         },
         {
-          "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-          "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
-          "date": "2026-12-10T03:59:52+00:00",
+          "title": "UK economy stalls in October but overall growth robust",
+          "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo",
+          "date": "2026-12-11T10:07:51+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
@@ -1018,23 +1018,23 @@
           "observed_days": 2
         },
         {
-          "title": "Peterson: Why this could be the last boring Fed meeting",
-          "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-          "date": "2026-12-08T12:37:25+00:00",
+          "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+          "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo",
+          "date": "2026-12-11T08:45:53+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
           ],
           "sources": [
-            "CNBC"
+            "BBC Business"
           ],
           "source_count": 1,
           "observed_days": 2
         },
         {
-          "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
-          "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo",
-          "date": "2026-12-08T12:22:52+00:00",
+          "title": "From Christmas parties to leaving dos: Should you always go to work socials?",
+          "link": "https://www.bbc.co.uk/news/articles/cm62y945g52wo",
+          "date": "2026-12-11T00:01:36+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
@@ -1050,8 +1050,8 @@
   },
   "month": {
     "start": "2026-12-01T00:00:00+08:00",
-    "end": "2026-12-11T10:18:29+00:00",
-    "total": 1019,
+    "end": "2026-12-12T04:15:17+00:00",
+    "total": 1080,
     "items": [
       {
         "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
@@ -1323,9 +1323,9 @@
           "observed_days": 3
         },
         {
-          "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-          "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-          "date": "2026-12-09T14:54:05+00:00",
+          "title": "Four not-quite-breakthroughs that will shape 2027",
+          "link": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+          "date": "2026-12-11T10:00:00+00:00",
           "date_is_observed": false,
           "categories": [
             "AI"
@@ -1337,9 +1337,9 @@
           "observed_days": 2
         },
         {
-          "title": "Fraud prevention as a catalyst for growth",
-          "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-          "date": "2026-12-09T14:22:13+00:00",
+          "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+          "link": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+          "date": "2026-12-11T10:00:00+00:00",
           "date_is_observed": false,
           "categories": [
             "AI"
@@ -1458,6 +1458,34 @@
           "observed_days": 1
         },
         {
+          "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
+          "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
+          "date": "2026-12-04T00:08:05+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "阮一峰的网络日志"
+          ],
+          "source_count": 1,
+          "observed_days": 9
+        },
+        {
+          "title": "从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践",
+          "link": "https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html",
+          "date": "2026-12-03T18:14:48+00:00",
+          "date_is_observed": true,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "美团技术团队"
+          ],
+          "source_count": 1,
+          "observed_days": 9
+        },
+        {
           "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
           "link": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
           "date": "2026-11-30T17:30:00+00:00",
@@ -1470,34 +1498,6 @@
           ],
           "source_count": 1,
           "observed_days": 9
-        },
-        {
-          "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-          "link": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
-          "date": "2026-11-30T16:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "GitHub Blog"
-          ],
-          "source_count": 1,
-          "observed_days": 9
-        },
-        {
-          "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
-          "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
-          "date": "2026-12-04T00:08:05+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "阮一峰的网络日志"
-          ],
-          "source_count": 1,
-          "observed_days": 8
         }
       ],
       "科技": [

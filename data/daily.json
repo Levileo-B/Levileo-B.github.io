@@ -1,124 +1,126 @@
 {
-  "updated": "2026-12-11T10:18:29+00:00",
+  "updated": "2026-12-12T04:15:17+00:00",
   "leetcode": {
-    "date": "2026-12-11",
-    "id": "3983",
-    "title": "Subsequence After One Replacement",
-    "titleEn": "Subsequence After One Replacement",
-    "slug": "subsequence-after-one-replacement",
+    "date": "2026-12-12",
+    "id": "3732",
+    "title": "Maximum Product of Three Elements After One Replacement",
+    "titleEn": "Maximum Product of Three Elements After One Replacement",
+    "slug": "maximum-product-of-three-elements-after-one-replacement",
     "difficulty": "Medium",
     "tags": [
-      "Two Pointers",
-      "String"
+      "Array",
+      "Math",
+      "Greedy",
+      "Sorting"
     ],
-    "link": "https://leetcode.com/problems/subsequence-after-one-replacement/",
+    "link": "https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/",
     "source": "https://leetcode.com"
   },
   "english": {
-    "title": "Robert de Chesney",
-    "text": "Robert de Chesney was a medieval English Bishop of Lincoln. He was the brother of an important royal official, William de Chesney, and the uncle of Gilbert Foliot, successively Bishop of Hereford and Bishop of London. Educated at Oxford or Paris, Chesney was Archdeacon of Leicester before he was elected bishop in December 1148.",
-    "words": 54,
-    "url": "https://en.wikipedia.org/wiki/Robert_de_Chesney",
-    "date": "2026-12-11",
+    "title": "Hurricane Frances",
+    "text": "Hurricane Frances was the second of four Atlantic hurricanes to affect the U.S. state of Florida during the 2004 season. A deadly and destructive tropical cyclone, Frances also struck the Bahamas and other portions of the Southeastern United States. A Cape Verde hurricane, it formed on August 25 from a tropical wave in the tropical Atlantic Ocean. Within 18 hours of developing, the depression strengthened into Tropical Storm Frances, the sixth named storm of the season. By late the next day, Frances attained hurricane status, and it strengthened further to a major hurricane by August 27. On the following day, Frances became a Category 4 hurricane on the Saffir–Simpson scale, attaining maximum sustained winds of 145 mph (230 km/h). At the time, the hurricane was passing about 135 mi (215 km) north of Saint Thomas, U.S. Virgin Islands.",
+    "words": 138,
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Frances",
+    "date": "2026-12-12",
     "source": "Wikipedia 每日精选条目",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "video": {
-    "title": "Free Air",
-    "creator": "Handy (Jam) Organization",
-    "year": "1937",
-    "url": "https://archive.org/download/FreeAir1937/FreeAir1937_512kb.mp4",
-    "page": "https://archive.org/details/FreeAir1937",
-    "date": "2026-12-11",
+    "title": "Home movie: 000500: 1950s Arkansas, Missouri vacations",
+    "creator": "",
+    "year": "",
+    "url": "https://archive.org/download/000500/000500.m4v",
+    "page": "https://archive.org/details/000500",
+    "date": "2026-12-12",
     "source": "Internet Archive · Prelinger Archives",
     "license": "公有领域",
     "licenseUrl": "https://archive.org/details/prelinger"
   },
   "music": [
     {
-      "title": "hippocamp v's the lost weekends [hc137]",
+      "title": "suKksLuT - porn ep (20k036) 2003",
       "artist": "",
-      "url": "https://archive.org/download/hc137/hc137_01_little_dark_clouds_by_wolf_sun.mp3",
-      "page": "https://archive.org/details/hc137",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/2.5/"
+      "url": "https://archive.org/download/20k036/20k036-suKksLuT-01-me-and-my-girlfriend.mp3",
+      "page": "https://archive.org/details/20k036",
+      "license": "http://creativecommons.org/licenses/publicdomain/"
     },
     {
-      "title": "[GV-262] Abstracode - The Guest. Part I Dear Friend...",
-      "artist": "Abstracode",
-      "url": "https://archive.org/download/gv262/01.Abstracode-Morning.mp3",
-      "page": "https://archive.org/details/gv262",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
-    },
-    {
-      "title": "PXRec008MS_MDX_Project-Ich_Chef,_du_Turnschuh",
-      "artist": "Dan X, Mr the Voice Moshi",
-      "url": "https://archive.org/download/PXRec008MS_MDX_Project-Ich_Chef_du_Turnschuh/1.MDX_Project-Ich_Chef_du_Turnschuh.mp3",
-      "page": "https://archive.org/details/PXRec008MS_MDX_Project-Ich_Chef_du_Turnschuh",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/de/"
-    },
-    {
-      "title": "(Petroglyph487) Matthew VandenBrook - Moment",
-      "artist": "Matthew VandenBrook",
-      "url": "https://archive.org/download/Petroglyph487MatthewVandenBrook-Moment/01%20-%20Matthew%20VandenBrook%20-%20Moment.mp3",
-      "page": "https://archive.org/details/Petroglyph487MatthewVandenBrook-Moment",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
-    },
-    {
-      "title": "bloodborN orangEs",
-      "artist": "🧫",
-      "url": "https://archive.org/download/PetriDishEmoji-bloodborNorangEs/%F0%9F%A7%AB%20-%20bloodborN%20orangEs%20-%2001%20bloodborN%20orangEs.mp3",
-      "page": "https://archive.org/details/PetriDishEmoji-bloodborNorangEs",
+      "title": "xxlounge 22",
+      "artist": "ton99.de",
+      "url": "https://archive.org/download/xxlounge-22-kw52-2006-www.ton99.de/xxlounge-22-kw52-2006-part1-www.ton99.de.mp3",
+      "page": "https://archive.org/details/xxlounge-22-kw52-2006-www.ton99.de",
       "license": "Creative Commons"
     },
     {
-      "title": "phone call interruption",
-      "artist": "alice in droneland",
-      "url": "https://archive.org/download/PhoneCallInterruption/PhoneCallInterruption.mp3",
-      "page": "https://archive.org/details/PhoneCallInterruption",
+      "title": "In Peace",
+      "artist": "Asaguare",
+      "url": "https://archive.org/download/InPeace/InPeaceHiFi.mp3",
+      "page": "https://archive.org/details/InPeace",
       "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
     },
     {
-      "title": "Realworld Trilogy",
-      "artist": "Kikai Kikagu",
-      "url": "https://archive.org/download/KIKEP001/dream.mp3",
-      "page": "https://archive.org/details/KIKEP001",
-      "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
+      "title": "Icoquih",
+      "artist": "Yukiga Futte Uresii",
+      "url": "https://archive.org/download/Icoquih/01_Icoquih_One.mp3",
+      "page": "https://archive.org/details/Icoquih",
+      "license": "http://creativecommons.org/licenses/by/4.0/"
     },
     {
-      "title": "[GV-391] Arctica Feat. Reverse Eternity — Annuminas",
-      "artist": "Arctica Feat. Reverse Eternity",
-      "url": "https://archive.org/download/gv391/01Arctica-Annuminas-01Annuminasphase1.mp3",
-      "page": "https://archive.org/details/gv391",
+      "title": "Catharsiss & Deconstructive Screwdriver Criticism - war AND peace",
+      "artist": "Catharsiss, Deconstructive Screwdriver Criticism",
+      "url": "https://archive.org/download/warANDpeace2007/1.%20war.mp3",
+      "page": "https://archive.org/details/warANDpeace2007",
+      "license": "Creative Commons"
+    },
+    {
+      "title": "203DIYChurch_Worms A_COLLECTIVE_INDIVIDUAL",
+      "artist": "G.O;D",
+      "url": "https://archive.org/download/203DIYChurch/203DIYChurch_WORMS_A_COLLECTIVE_INDIVIDUAL.mp3",
+      "page": "https://archive.org/details/203DIYChurch",
+      "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "title": "DNCN - What Am I? {4four005}",
+      "artist": "DNCN",
+      "url": "https://archive.org/download/4four005/01%20-%20Melod.mp3",
+      "page": "https://archive.org/details/4four005",
+      "license": "Creative Commons"
+    },
+    {
+      "title": "[NSY001] Jerome and Sylvie / Family Recordings for All Purposes",
+      "artist": "Luis Iturra",
+      "url": "https://archive.org/download/JeromeandSylvie_FamilyRecordingsforAllPurposes/01_Intro_Part_I_-_II_-_III.mp3",
+      "page": "https://archive.org/details/JeromeandSylvie_FamilyRecordingsforAllPurposes",
       "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
     },
     {
-      "title": "Sculptor Void - Amorphous Chaos Of The Lower Limits (2019)",
-      "artist": "Sculptor Void",
-      "url": "https://archive.org/download/RAWCOFFIN329/01.%20Unspeakable%20Dweller%20on%20the%20Threshold.mp3",
-      "page": "https://archive.org/details/RAWCOFFIN329",
-      "license": "Creative Commons"
-    },
-    {
-      "title": "this cold e.p. by moodsaver [hc115]",
+      "title": "(o2 label 04 - 086) Ivan Indepth - Awakening (2014)",
       "artist": "",
-      "url": "https://archive.org/download/hc115/hc115_01_first_season_by_moodsaver.mp3",
-      "page": "https://archive.org/details/hc115",
+      "url": "https://archive.org/download/IvanIndepthAwakening/01.Kai.mp3",
+      "page": "https://archive.org/details/IvanIndepthAwakening",
+      "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+    },
+    {
+      "title": "Unsettled",
+      "artist": "Jazzaria.com",
+      "url": "https://archive.org/download/jazzaria_unsettled/unsettled.mp3",
+      "page": "https://archive.org/details/jazzaria_unsettled",
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+    },
+    {
+      "title": "Yankeedoodle electric",
+      "artist": "",
+      "url": "https://archive.org/download/yankeedoodle_202604/Yankeedoodle%2520-%2520Mister%2520Flu%2520-%2520SoundLoadMate.com.mp3",
+      "page": "https://archive.org/details/yankeedoodle_202604",
       "license": "Creative Commons"
     },
     {
-      "title": "Toni Dimitrov & DR - 1802_18",
-      "artist": "Toni Dimitrov & DR",
-      "url": "https://archive.org/download/PILOTELEVEN_014/ToniDimitrov-DR-1802_18.mp3",
-      "page": "https://archive.org/details/PILOTELEVEN_014",
-      "license": "http://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    {
-      "title": "PXRec002EP_MDX_Project-Op.Gunfire",
-      "artist": "Dan X , Mr the Voice Moshi",
-      "url": "https://archive.org/download/PXRec002EP_MDX_Project-Op.Gunfire/01-MDX_PROJECT-Gunfire.mp3",
-      "page": "https://archive.org/details/PXRec002EP_MDX_Project-Op.Gunfire",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/de/"
+      "title": "Major Dan - Escape EP",
+      "artist": "Chris Barky",
+      "url": "https://archive.org/download/uran97_011/uran97_011_01_majordan-escape.mp3",
+      "page": "https://archive.org/details/uran97_011",
+      "license": "Creative Commons"
     }
   ]
 }
