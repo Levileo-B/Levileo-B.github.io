@@ -1,460 +1,302 @@
 {
-  "generated_at": "2026-12-13T08:38:41+00:00",
-  "updated": "2026-12-13T08:38:41+00:00",
+  "generated_at": "2026-12-14T01:00:00+00:00",
+  "updated": "2026-12-14T01:00:00+00:00",
   "timezone": "Asia/Singapore",
   "limit": 10,
   "week": {
-    "start": "2026-12-07T00:00:00+08:00",
-    "end": "2026-12-13T08:38:41+00:00",
-    "total": 640,
+    "start": "2026-12-14T00:00:00+08:00",
+    "end": "2026-12-14T01:00:00+00:00",
+    "total": 27,
     "items": [
       {
-        "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-        "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-        "date": "2026-12-07T16:54:29+00:00",
+        "title": "[中转站] [崇澈 ChongChe Api ]｜99+ 模型 · 倍率 0.1x 起 新用户可领＄5 额度 [可对公，可开票]",
+        "link": "https://www.v2ex.com/t/1264400",
+        "date": "2026-12-14T00:59:09+00:00",
         "date_is_observed": false,
         "categories": [
           "开发"
         ],
         "sources": [
-          "GitHub Blog",
+          "V2EX"
+        ],
+        "source_count": 1,
+        "observed_days": 1
+      },
+      {
+        "title": "[Claude] 求靠谱 Claude Team 拼车，长期月付，支持 Stripe 等第三方支付",
+        "link": "https://www.v2ex.com/t/1264399",
+        "date": "2026-12-14T00:56:10+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发"
+        ],
+        "sources": [
+          "V2EX"
+        ],
+        "source_count": 1,
+        "observed_days": 1
+      },
+      {
+        "title": "[问与答] 给老年人买手机，有推荐的吗？预算是 2500，品牌没限制（苹果不用推荐）Android 就可以",
+        "link": "https://www.v2ex.com/t/1264398",
+        "date": "2026-12-14T00:52:07+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发"
+        ],
+        "sources": [
+          "V2EX"
+        ],
+        "source_count": 1,
+        "observed_days": 1
+      },
+      {
+        "title": "[分享创造] 这样的复古收音机你喜欢吗？有没有一点小时候那种味道",
+        "link": "https://www.v2ex.com/t/1264397",
+        "date": "2026-12-14T00:51:49+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发"
+        ],
+        "sources": [
+          "V2EX"
+        ],
+        "source_count": 1,
+        "observed_days": 1
+      },
+      {
+        "title": "[问与答] 美国针对 HuggingFace 和 Github 的 KYC 提案，可能是灭顶之灾？",
+        "link": "https://www.v2ex.com/t/1264395",
+        "date": "2026-12-14T00:34:53+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发"
+        ],
+        "sources": [
+          "V2EX"
+        ],
+        "source_count": 1,
+        "observed_days": 1
+      },
+      {
+        "title": "貝安德稱若普京透過影片參加G20峰會 他將提出公開譴責",
+        "link": "https://www.bbc.com/zhongwen/articles/cvde10d11lppo/trad",
+        "date": "2026-12-14T00:28:52+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "综合"
+        ],
+        "sources": [
+          "BBC 中文"
+        ],
+        "source_count": 1,
+        "observed_days": 1
+      },
+      {
+        "title": "MIT CADR Lisp Machine Emulator in the Browser",
+        "link": "https://stass.github.io/webcadr/",
+        "date": "2026-12-14T00:25:12+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发"
+        ],
+        "sources": [
           "Hacker News"
         ],
-        "source_count": 2,
-        "observed_days": 4
-      },
-      {
-        "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-        "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
-        "date": "2026-12-09T21:02:37+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "综合",
-          "财经"
-        ],
-        "sources": [
-          "BBC Business",
-          "BBC World"
-        ],
-        "source_count": 2,
+        "source_count": 1,
         "observed_days": 1
       },
       {
-        "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-        "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
-        "date": "2026-12-09T09:49:37+00:00",
+        "title": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
+        "link": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo",
+        "date": "2026-12-14T00:01:45+00:00",
         "date_is_observed": false,
         "categories": [
-          "综合",
           "财经"
         ],
         "sources": [
-          "BBC Business",
-          "BBC World"
-        ],
-        "source_count": 2,
-        "observed_days": 1
-      },
-      {
-        "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-        "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
-        "date": "2026-12-08T18:58:15+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "综合",
-          "财经"
-        ],
-        "sources": [
-          "BBC Business",
-          "BBC World"
-        ],
-        "source_count": 2,
-        "observed_days": 1
-      },
-      {
-        "title": "World on borrowed time with AI safety, Microsoft warns",
-        "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o",
-        "date": "2026-12-08T17:47:05+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "综合",
-          "财经"
-        ],
-        "sources": [
-          "BBC Business",
-          "BBC World"
-        ],
-        "source_count": 2,
-        "observed_days": 1
-      },
-      {
-        "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-        "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
-        "date": "2026-12-08T01:09:29+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "综合",
-          "财经"
-        ],
-        "sources": [
-          "BBC Business",
-          "BBC World"
-        ],
-        "source_count": 2,
-        "observed_days": 1
-      },
-      {
-        "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-        "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo",
-        "date": "2026-12-07T21:16:30+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "综合",
-          "财经"
-        ],
-        "sources": [
-          "BBC Business",
-          "BBC World"
-        ],
-        "source_count": 2,
-        "observed_days": 1
-      },
-      {
-        "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-        "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero",
-        "date": "2026-12-07T10:47:52+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "综合",
-          "财经"
-        ],
-        "sources": [
-          "BBC Business",
-          "BBC World"
-        ],
-        "source_count": 2,
-        "observed_days": 1
-      },
-      {
-        "title": "Secure your repository in two minutes with gh secure",
-        "link": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
-        "date": "2026-12-08T20:06:26+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "开发"
-        ],
-        "sources": [
-          "GitHub Blog"
+          "BBC Business"
         ],
         "source_count": 1,
-        "observed_days": 5
+        "observed_days": 1
       },
       {
-        "title": "GitHub availability report: November 2026",
-        "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-        "date": "2026-12-10T01:36:41+00:00",
+        "title": "早报｜苹果明年新品曝光，智能眼镜、四曲面iPhone或将亮相/充电宝乘机新规拟收紧，仅有3C或不够/OiiOii推出视频模型「大众点评」",
+        "link": "https://www.ifanr.com/1700774",
+        "date": "2026-12-14T00:01:23+00:00",
         "date_is_observed": false,
         "categories": [
-          "开发"
+          "科技"
         ],
         "sources": [
-          "GitHub Blog"
+          "爱范儿"
         ],
         "source_count": 1,
-        "observed_days": 4
+        "observed_days": 1
+      },
+      {
+        "title": "Should India's bank customers be worried about their money?",
+        "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o",
+        "date": "2026-12-13T23:34:11+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "财经"
+        ],
+        "sources": [
+          "BBC Business"
+        ],
+        "source_count": 1,
+        "observed_days": 1
       }
     ],
     "by_category": {
-      "AI": [
-        {
-          "title": "Four not-quite-breakthroughs that will shape 2027",
-          "link": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
-          "date": "2026-12-11T10:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "MIT Technology Review"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-          "link": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-          "date": "2026-12-11T10:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "MIT Technology Review"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "The Download: An AI doomsday forecast and the end of gas stations",
-          "link": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
-          "date": "2026-12-10T13:10:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "MIT Technology Review"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "Why dim software factories are the way forward",
-          "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-          "date": "2026-12-11T18:23:07+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "MIT Technology Review"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
-          "link": "https://www.qbitai.com/2026/12/516661.html",
-          "date": "2026-12-11T14:12:47+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "量子位"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-          "link": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
-          "date": "2026-12-11T13:10:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "MIT Technology Review"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-          "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-          "date": "2026-12-09T14:54:05+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "MIT Technology Review"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "Fraud prevention as a catalyst for growth",
-          "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-          "date": "2026-12-09T14:22:13+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "MIT Technology Review"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "The Download: AI maps the world, and reverse game theory",
-          "link": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
-          "date": "2026-12-09T13:10:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "MIT Technology Review"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
-          "link": "https://www.qbitai.com/2026/12/516191.html",
-          "date": "2026-12-09T10:24:25+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "量子位"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        }
-      ],
       "开发": [
         {
-          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-          "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-          "date": "2026-12-07T16:54:29+00:00",
+          "title": "[中转站] [崇澈 ChongChe Api ]｜99+ 模型 · 倍率 0.1x 起 新用户可领＄5 额度 [可对公，可开票]",
+          "link": "https://www.v2ex.com/t/1264400",
+          "date": "2026-12-14T00:59:09+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
           ],
           "sources": [
-            "GitHub Blog",
+            "V2EX"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "[Claude] 求靠谱 Claude Team 拼车，长期月付，支持 Stripe 等第三方支付",
+          "link": "https://www.v2ex.com/t/1264399",
+          "date": "2026-12-14T00:56:10+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "V2EX"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "[问与答] 给老年人买手机，有推荐的吗？预算是 2500，品牌没限制（苹果不用推荐）Android 就可以",
+          "link": "https://www.v2ex.com/t/1264398",
+          "date": "2026-12-14T00:52:07+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "V2EX"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "[分享创造] 这样的复古收音机你喜欢吗？有没有一点小时候那种味道",
+          "link": "https://www.v2ex.com/t/1264397",
+          "date": "2026-12-14T00:51:49+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "V2EX"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "[问与答] 美国针对 HuggingFace 和 Github 的 KYC 提案，可能是灭顶之灾？",
+          "link": "https://www.v2ex.com/t/1264395",
+          "date": "2026-12-14T00:34:53+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "V2EX"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "MIT CADR Lisp Machine Emulator in the Browser",
+          "link": "https://stass.github.io/webcadr/",
+          "date": "2026-12-14T00:25:12+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
             "Hacker News"
           ],
-          "source_count": 2,
-          "observed_days": 4
+          "source_count": 1,
+          "observed_days": 1
         },
         {
-          "title": "Secure your repository in two minutes with gh secure",
-          "link": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
-          "date": "2026-12-08T20:06:26+00:00",
+          "title": "Why I Am Leaving Canonical",
+          "link": "https://vurt.org/articles/leaving-canonical/",
+          "date": "2026-12-13T23:31:19+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
           ],
           "sources": [
-            "GitHub Blog"
+            "Hacker News"
           ],
           "source_count": 1,
-          "observed_days": 5
+          "observed_days": 1
         },
         {
-          "title": "GitHub availability report: November 2026",
-          "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-          "date": "2026-12-10T01:36:41+00:00",
+          "title": "Native macOS on OnePlus Pad 2 Pro",
+          "link": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+          "date": "2026-12-13T21:00:41+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
           ],
           "sources": [
-            "GitHub Blog"
+            "Hacker News"
           ],
           "source_count": 1,
-          "observed_days": 4
+          "observed_days": 1
         },
         {
-          "title": "Creative coding from algoraves to quantum computing",
-          "link": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
-          "date": "2026-12-09T18:29:37+00:00",
+          "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+          "link": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+          "date": "2026-12-13T21:00:31+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
           ],
           "sources": [
-            "GitHub Blog"
+            "Hacker News"
           ],
           "source_count": 1,
-          "observed_days": 4
+          "observed_days": 1
         },
         {
-          "title": "12 years of the GitHub Security Bug Bounty program",
-          "link": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
-          "date": "2026-12-09T17:01:50+00:00",
+          "title": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
+          "link": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
+          "date": "2026-12-13T20:14:45+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
           ],
           "sources": [
-            "GitHub Blog"
+            "Hacker News"
           ],
           "source_count": 1,
-          "observed_days": 4
-        },
-        {
-          "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
-          "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
-          "date": "2026-12-10T23:55:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "阮一峰的网络日志"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "Update on the May 2026 GitHub security incident",
-          "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-          "date": "2026-12-10T22:01:44+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "GitHub Blog"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践",
-          "link": "https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html",
-          "date": "2026-12-10T19:45:42+00:00",
-          "date_is_observed": true,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "美团技术团队"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "Hundreds of papers report randomly generated numbers as data",
-          "link": "https://blacklight.science/posts/papers-report-rng-data",
-          "date": "2026-12-11T23:37:49+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Lobsters"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "jank is being renamed to ClojureNative",
-          "link": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-          "date": "2026-12-11T18:09:58+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Lobsters"
-          ],
-          "source_count": 1,
-          "observed_days": 2
+          "observed_days": 1
         }
       ],
       "科技": [
         {
-          "title": "老板的需求比战斗机还难追，珠海航展 AI 干活，我看飞机",
-          "link": "https://www.ifanr.com/1700537",
-          "date": "2026-12-11T10:00:14+00:00",
+          "title": "早报｜苹果明年新品曝光，智能眼镜、四曲面iPhone或将亮相/充电宝乘机新规拟收紧，仅有3C或不够/OiiOii推出视频模型「大众点评」",
+          "link": "https://www.ifanr.com/1700774",
+          "date": "2026-12-14T00:01:23+00:00",
           "date_is_observed": false,
           "categories": [
             "科技"
@@ -463,26 +305,12 @@
             "爱范儿"
           ],
           "source_count": 1,
-          "observed_days": 3
+          "observed_days": 1
         },
         {
-          "title": "Claude 之父卷入「窃书」丑闻，柯达却想给人类文明留份「底稿」",
-          "link": "https://www.ifanr.com/1700605",
-          "date": "2026-12-11T08:56:09+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "爱范儿"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
-          "link": "https://sspai.com/post/84834",
-          "date": "2026-12-11T07:00:36+00:00",
+          "title": "派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班",
+          "link": "https://sspai.com/post/120643",
+          "date": "2026-12-13T23:31:44+00:00",
           "date_is_observed": false,
           "categories": [
             "科技"
@@ -491,366 +319,70 @@
             "少数派"
           ],
           "source_count": 1,
-          "observed_days": 3
+          "observed_days": 1
         },
         {
-          "title": "AI 时代，孩子还需要培养阅读能力吗？",
-          "link": "https://sspai.com/post/118462",
-          "date": "2026-12-11T02:45:51+00:00",
+          "title": "Justice made more music for GTA VI than the rest of their albums combined",
+          "link": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+          "date": "2026-12-13T19:43:13+00:00",
           "date_is_observed": false,
           "categories": [
             "科技"
           ],
           "sources": [
-            "少数派"
+            "The Verge"
           ],
           "source_count": 1,
-          "observed_days": 3
+          "observed_days": 1
         },
         {
-          "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
-          "link": "https://sspai.com/post/120244",
-          "date": "2026-12-09T09:30:00+00:00",
+          "title": "My favorite albums of 2026",
+          "link": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
+          "date": "2026-12-13T18:13:48+00:00",
           "date_is_observed": false,
           "categories": [
             "科技"
           ],
           "sources": [
-            "少数派"
+            "The Verge"
           ],
           "source_count": 1,
-          "observed_days": 3
+          "observed_days": 1
         },
         {
-          "title": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
-          "link": "https://sspai.com/post/120224",
-          "date": "2026-12-09T07:00:00+00:00",
+          "title": "当遇到无法解决的问题时狗比猫更早寻求人类的帮助",
+          "link": "https://www.solidot.org/story?sid=86156",
+          "date": "2026-12-13T16:41:46+00:00",
           "date_is_observed": false,
           "categories": [
             "科技"
           ],
           "sources": [
-            "少数派"
+            "Solidot"
           ],
           "source_count": 1,
-          "observed_days": 3
+          "observed_days": 1
         },
         {
-          "title": "派评 | 近期值得关注的 App",
-          "link": "https://sspai.com/post/120157",
-          "date": "2026-12-07T10:13:44+00:00",
+          "title": "Boox’s Picco takes the tiny e-reader crown",
+          "link": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+          "date": "2026-12-13T16:08:41+00:00",
           "date_is_observed": false,
           "categories": [
             "科技"
           ],
           "sources": [
-            "少数派"
+            "The Verge"
           ],
           "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "这颗星球，总有一些生命让人念念不忘",
-          "link": "https://www.ifanr.com/1700729",
-          "date": "2026-12-12T04:08:33+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "爱范儿"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司",
-          "link": "https://www.ifanr.com/1700690",
-          "date": "2026-12-12T01:00:13+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "爱范儿"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7",
-          "link": "https://www.ifanr.com/1700660",
-          "date": "2026-12-11T23:35:25+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "爱范儿"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        }
-      ],
-      "科研": [
-        {
-          "title": "US lawmakers block controversial White House science overhaul",
-          "link": "https://www.nature.com/articles/d41586-026-04068-x",
-          "date": "2026-12-12T00:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "Nature"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "Earth may owe its existence to giant magnetic storms on dying stars",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
-          "date": "2026-12-11T11:19:31+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "ScienceDaily"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "How humpback whales beat the heat in tropical waters",
-          "link": "https://www.nature.com/articles/d41586-026-03995-z",
-          "date": "2026-12-11T00:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "Nature"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "Surge in delayed grant renewals at NIH linked to political screening",
-          "link": "https://www.nature.com/articles/d41586-026-04062-3",
-          "date": "2026-12-11T00:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "Nature"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "Briefing Chat: Live from the world’s biggest AI conference",
-          "link": "https://www.nature.com/articles/d41586-026-04071-2",
-          "date": "2026-12-11T00:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "Nature"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
-          "link": "https://www.nature.com/articles/s41586-026-11528-x",
-          "date": "2026-12-11T00:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "Nature"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "Modern cars emit less pollution, but their exhaust holds a toxic surprise",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
-          "date": "2026-12-10T13:30:51+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "ScienceDaily"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
-          "date": "2026-12-09T12:31:22+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "ScienceDaily"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "Popular salty snacks linked to 32% higher risk of chronic bowel disease",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261208005144.htm",
-          "date": "2026-12-09T12:10:03+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "ScienceDaily"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
-          "date": "2026-12-09T12:04:16+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "ScienceDaily"
-          ],
-          "source_count": 1,
-          "observed_days": 2
+          "observed_days": 1
         }
       ],
       "综合": [
         {
-          "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-          "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
-          "date": "2026-12-09T21:02:37+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-          "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
-          "date": "2026-12-09T09:49:37+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-          "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
-          "date": "2026-12-08T18:58:15+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "World on borrowed time with AI safety, Microsoft warns",
-          "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o",
-          "date": "2026-12-08T17:47:05+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-          "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
-          "date": "2026-12-08T01:09:29+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-          "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo",
-          "date": "2026-12-07T21:16:30+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-          "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero",
-          "date": "2026-12-07T10:47:52+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "Muse登陸台灣香港：AI代理能做什麼？風險怎麼防？",
-          "link": "https://www.bbc.com/zhongwen/articles/cq702yd3896yo/trad",
-          "date": "2026-12-11T10:07:58+00:00",
+          "title": "貝安德稱若普京透過影片參加G20峰會 他將提出公開譴責",
+          "link": "https://www.bbc.com/zhongwen/articles/cvde10d11lppo/trad",
+          "date": "2026-12-14T00:28:52+00:00",
           "date_is_observed": false,
           "categories": [
             "综合"
@@ -859,154 +391,56 @@
             "BBC 中文"
           ],
           "source_count": 1,
-          "observed_days": 3
+          "observed_days": 1
         },
         {
-          "title": "「在街上不要說中文」：東京推人落軌案後，在日華人夾在悲傷與敵意之間",
-          "link": "https://www.bbc.com/zhongwen/articles/cvy0e62kd857o/trad",
-          "date": "2026-12-11T09:01:26+00:00",
+          "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o",
+          "date": "2026-12-13T20:59:41+00:00",
           "date_is_observed": false,
           "categories": [
             "综合"
           ],
           "sources": [
-            "BBC 中文"
+            "BBC World"
           ],
           "source_count": 1,
-          "observed_days": 3
+          "observed_days": 1
         },
         {
-          "title": "中央經濟工作會議定調2027：就業躍升為最大關切",
-          "link": "https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad",
-          "date": "2026-12-11T07:30:32+00:00",
+          "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+          "link": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno",
+          "date": "2026-12-13T19:02:42+00:00",
           "date_is_observed": false,
           "categories": [
             "综合"
           ],
           "sources": [
-            "BBC 中文"
+            "BBC World"
           ],
           "source_count": 1,
-          "observed_days": 3
+          "observed_days": 1
+        },
+        {
+          "title": "TV actor Lee Majors dies aged 87",
+          "link": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o",
+          "date": "2026-12-13T16:43:12+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合"
+          ],
+          "sources": [
+            "BBC World"
+          ],
+          "source_count": 1,
+          "observed_days": 1
         }
       ],
       "财经": [
         {
-          "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-          "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
-          "date": "2026-12-09T21:02:37+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-          "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
-          "date": "2026-12-09T09:49:37+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-          "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
-          "date": "2026-12-08T18:58:15+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "World on borrowed time with AI safety, Microsoft warns",
-          "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o",
-          "date": "2026-12-08T17:47:05+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-          "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
-          "date": "2026-12-08T01:09:29+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-          "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo",
-          "date": "2026-12-07T21:16:30+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-          "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero",
-          "date": "2026-12-07T10:47:52+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "UK economy stalls in October but overall growth robust",
-          "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo",
-          "date": "2026-12-11T10:07:51+00:00",
+          "title": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
+          "link": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo",
+          "date": "2026-12-14T00:01:45+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
@@ -1015,12 +449,12 @@
             "BBC Business"
           ],
           "source_count": 1,
-          "observed_days": 3
+          "observed_days": 1
         },
         {
-          "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-          "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo",
-          "date": "2026-12-11T08:45:53+00:00",
+          "title": "Should India's bank customers be worried about their money?",
+          "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o",
+          "date": "2026-12-13T23:34:11+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
@@ -1029,12 +463,12 @@
             "BBC Business"
           ],
           "source_count": 1,
-          "observed_days": 3
+          "observed_days": 1
         },
         {
-          "title": "Senate passes funding bill, averting government shutdown with hours to spare",
-          "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-          "date": "2026-12-12T02:05:02+00:00",
+          "title": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
+          "link": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html",
+          "date": "2026-12-13T23:00:01+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
@@ -1043,15 +477,57 @@
             "CNBC"
           ],
           "source_count": 1,
-          "observed_days": 2
+          "observed_days": 1
+        },
+        {
+          "title": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
+          "link": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
+          "date": "2026-12-13T23:00:01+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "财经"
+          ],
+          "sources": [
+            "CNBC"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+          "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+          "date": "2026-12-13T22:47:31+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "财经"
+          ],
+          "sources": [
+            "CNBC"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
+          "link": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
+          "date": "2026-12-13T17:39:45+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "财经"
+          ],
+          "sources": [
+            "CNBC"
+          ],
+          "source_count": 1,
+          "observed_days": 1
         }
       ]
     }
   },
   "month": {
     "start": "2026-12-01T00:00:00+08:00",
-    "end": "2026-12-13T08:38:41+00:00",
-    "total": 1159,
+    "end": "2026-12-14T01:00:00+00:00",
+    "total": 1204,
     "items": [
       {
         "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
@@ -1211,6 +687,48 @@
     "by_category": {
       "AI": [
         {
+          "title": "Four not-quite-breakthroughs that will shape 2027",
+          "link": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+          "date": "2026-12-11T10:00:00+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "AI"
+          ],
+          "sources": [
+            "MIT Technology Review"
+          ],
+          "source_count": 1,
+          "observed_days": 4
+        },
+        {
+          "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+          "link": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+          "date": "2026-12-11T10:00:00+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "AI"
+          ],
+          "sources": [
+            "MIT Technology Review"
+          ],
+          "source_count": 1,
+          "observed_days": 4
+        },
+        {
+          "title": "The Download: An AI doomsday forecast and the end of gas stations",
+          "link": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+          "date": "2026-12-10T13:10:00+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "AI"
+          ],
+          "sources": [
+            "MIT Technology Review"
+          ],
+          "source_count": 1,
+          "observed_days": 4
+        },
+        {
           "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
           "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
           "date": "2026-12-04T13:10:00+00:00",
@@ -1267,9 +785,9 @@
           "observed_days": 4
         },
         {
-          "title": "Four not-quite-breakthroughs that will shape 2027",
-          "link": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
-          "date": "2026-12-11T10:00:00+00:00",
+          "title": "Why dim software factories are the way forward",
+          "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+          "date": "2026-12-11T18:23:07+00:00",
           "date_is_observed": false,
           "categories": [
             "AI"
@@ -1281,23 +799,9 @@
           "observed_days": 3
         },
         {
-          "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-          "link": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-          "date": "2026-12-11T10:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "MIT Technology Review"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "The Download: An AI doomsday forecast and the end of gas stations",
-          "link": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
-          "date": "2026-12-10T13:10:00+00:00",
+          "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+          "link": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+          "date": "2026-12-11T13:10:00+00:00",
           "date_is_observed": false,
           "categories": [
             "AI"
@@ -1312,34 +816,6 @@
           "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
           "link": "https://www.qbitai.com/2026/12/515552.html",
           "date": "2026-12-05T09:22:59+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "量子位"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
-          "link": "https://www.qbitai.com/2026/12/515539.html",
-          "date": "2026-12-05T09:19:34+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "量子位"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
-          "link": "https://www.qbitai.com/2026/12/515519.html",
-          "date": "2026-12-05T09:13:19+00:00",
           "date_is_observed": false,
           "categories": [
             "AI"
@@ -1469,7 +945,7 @@
             "阮一峰的网络日志"
           ],
           "source_count": 1,
-          "observed_days": 10
+          "observed_days": 11
         },
         {
           "title": "从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践",
@@ -1483,7 +959,7 @@
             "美团技术团队"
           ],
           "source_count": 1,
-          "observed_days": 10
+          "observed_days": 11
         },
         {
           "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
@@ -1514,6 +990,90 @@
           ],
           "source_count": 1,
           "observed_days": 4
+        },
+        {
+          "title": "这颗星球，总有一些生命让人念念不忘",
+          "link": "https://www.ifanr.com/1700729",
+          "date": "2026-12-12T04:08:33+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "爱范儿"
+          ],
+          "source_count": 1,
+          "observed_days": 3
+        },
+        {
+          "title": "早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司",
+          "link": "https://www.ifanr.com/1700690",
+          "date": "2026-12-12T01:00:13+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "爱范儿"
+          ],
+          "source_count": 1,
+          "observed_days": 3
+        },
+        {
+          "title": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7",
+          "link": "https://www.ifanr.com/1700660",
+          "date": "2026-12-11T23:35:25+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "爱范儿"
+          ],
+          "source_count": 1,
+          "observed_days": 3
+        },
+        {
+          "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+          "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+          "date": "2026-12-11T22:44:19+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "Ars Technica"
+          ],
+          "source_count": 1,
+          "observed_days": 3
+        },
+        {
+          "title": "Discord is ditching Electron for a new Rust-based client",
+          "link": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+          "date": "2026-12-11T22:24:07+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "Ars Technica"
+          ],
+          "source_count": 1,
+          "observed_days": 3
+        },
+        {
+          "title": "本周看什么 | 最近值得一看的 11 部作品",
+          "link": "https://sspai.com/post/120420",
+          "date": "2026-12-11T10:43:13+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "少数派"
+          ],
+          "source_count": 1,
+          "observed_days": 3
         },
         {
           "title": "老板的需求比战斗机还难追，珠海航展 AI 干活，我看飞机",
@@ -1547,90 +1107,6 @@
           "title": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
           "link": "https://sspai.com/post/84834",
           "date": "2026-12-11T07:00:36+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "少数派"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "AI 时代，孩子还需要培养阅读能力吗？",
-          "link": "https://sspai.com/post/118462",
-          "date": "2026-12-11T02:45:51+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "少数派"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
-          "link": "https://sspai.com/post/120244",
-          "date": "2026-12-09T09:30:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "少数派"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
-          "link": "https://sspai.com/post/120224",
-          "date": "2026-12-09T07:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "少数派"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "派评 | 近期值得关注的 App",
-          "link": "https://sspai.com/post/120157",
-          "date": "2026-12-07T10:13:44+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "少数派"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
-          "link": "https://sspai.com/prime/story/inside-release-notes-261205",
-          "date": "2026-12-05T09:01:11+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "少数派"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
-          "link": "https://sspai.com/post/120053",
-          "date": "2026-12-05T07:57:37+00:00",
           "date_is_observed": false,
           "categories": [
             "科技"
@@ -1686,6 +1162,76 @@
           "observed_days": 4
         },
         {
+          "title": "US lawmakers block controversial White House science overhaul",
+          "link": "https://www.nature.com/articles/d41586-026-04068-x",
+          "date": "2026-12-12T00:00:00+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科研"
+          ],
+          "sources": [
+            "Nature"
+          ],
+          "source_count": 1,
+          "observed_days": 3
+        },
+        {
+          "title": "How humpback whales beat the heat in tropical waters",
+          "link": "https://www.nature.com/articles/d41586-026-03995-z",
+          "date": "2026-12-11T00:00:00+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科研"
+          ],
+          "sources": [
+            "Nature"
+          ],
+          "source_count": 1,
+          "observed_days": 3
+        },
+        {
+          "title": "Surge in delayed grant renewals at NIH linked to political screening",
+          "link": "https://www.nature.com/articles/d41586-026-04062-3",
+          "date": "2026-12-11T00:00:00+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科研"
+          ],
+          "sources": [
+            "Nature"
+          ],
+          "source_count": 1,
+          "observed_days": 3
+        },
+        {
+          "title": "Briefing Chat: Live from the world’s biggest AI conference",
+          "link": "https://www.nature.com/articles/d41586-026-04071-2",
+          "date": "2026-12-11T00:00:00+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科研"
+          ],
+          "sources": [
+            "Nature"
+          ],
+          "source_count": 1,
+          "observed_days": 3
+        },
+        {
+          "title": "Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
+          "link": "https://www.nature.com/articles/s41586-026-11528-x",
+          "date": "2026-12-11T00:00:00+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科研"
+          ],
+          "sources": [
+            "Nature"
+          ],
+          "source_count": 1,
+          "observed_days": 3
+        },
+        {
           "title": "‘Exciting times’: stem-cell treatments for heart failure show promise",
           "link": "https://www.nature.com/articles/d41586-026-03930-2",
           "date": "2026-12-04T00:00:00+00:00",
@@ -1709,76 +1255,6 @@
           ],
           "sources": [
             "Nature"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
-          "link": "https://www.nature.com/articles/s41586-026-11503-6",
-          "date": "2026-12-04T00:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "Nature"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "This popular fermented food could help flush nanoplastics from your body",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261202040834.htm",
-          "date": "2026-12-03T10:34:09+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "ScienceDaily"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "Oxford scientists discover a material that breaks a fundamental rule of solar energy",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
-          "date": "2026-12-03T03:23:42+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "ScienceDaily"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "Popular artificial sweetener contains a chemical that can break apart human DNA",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261202040211.htm",
-          "date": "2026-12-02T09:02:11+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "ScienceDaily"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "New drug burns fat even on a diet packed with fat and sugar",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
-          "date": "2026-12-01T12:56:20+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "ScienceDaily"
           ],
           "source_count": 1,
           "observed_days": 3
