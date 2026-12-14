@@ -1,58 +1,70 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-13T15:01:32.865603+00:00",
-  "attempted_at": "2026-12-13T15:01:32.865603+00:00",
+  "updated": "2026-12-14T16:22:11.947192+00:00",
+  "attempted_at": "2026-12-14T16:22:11.947192+00:00",
   "sources": [
     {
       "journal_id": "frontiers",
       "status": "ok",
-      "last_success": "2026-12-13T15:01:32.865603+00:00",
+      "last_success": "2026-12-14T16:22:11.947192+00:00",
       "errors": []
     },
     {
       "journal_id": "isprs",
       "status": "ok",
-      "last_success": "2026-12-13T15:01:32.865603+00:00",
+      "last_success": "2026-12-14T16:22:11.947192+00:00",
       "errors": []
     },
     {
       "journal_id": "jfr",
       "status": "ok",
-      "last_success": "2026-12-13T15:01:32.865603+00:00",
+      "last_success": "2026-12-14T16:22:11.947192+00:00",
       "errors": []
     },
     {
       "journal_id": "ral",
       "status": "ok",
-      "last_success": "2026-12-13T15:01:32.865603+00:00",
+      "last_success": "2026-12-14T16:22:11.947192+00:00",
       "errors": []
     },
     {
       "journal_id": "ras",
       "status": "ok",
-      "last_success": "2026-12-13T15:01:32.865603+00:00",
+      "last_success": "2026-12-14T16:22:11.947192+00:00",
       "errors": []
     },
     {
       "journal_id": "remote-sensing",
       "status": "ok",
-      "last_success": "2026-12-13T15:01:32.865603+00:00",
+      "last_success": "2026-12-14T16:22:11.947192+00:00",
       "errors": []
     },
     {
       "journal_id": "scientific-reports",
       "status": "ok",
-      "last_success": "2026-12-13T15:01:32.865603+00:00",
+      "last_success": "2026-12-14T16:22:11.947192+00:00",
       "errors": []
     },
     {
       "journal_id": "tro",
       "status": "ok",
-      "last_success": "2026-12-13T15:01:32.865603+00:00",
+      "last_success": "2026-12-14T16:22:11.947192+00:00",
       "errors": []
     }
   ],
   "papers": [
+    {
+      "id": "10.3389/frobt.2026.2033499",
+      "title": "Morphology-aware model predictive path integral control for agricultural robot navigation",
+      "journal_id": "frontiers",
+      "published": "2026-12-14",
+      "topics": [
+        "navigation"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.3389/frobt.2026.2033499",
+      "source": "crossref"
+    },
     {
       "id": "10.1038/s41598-026-79882-4",
       "title": "MHASF: serialized tri-level synergistic attention for discriminative and robust point cloud learning",
@@ -2407,19 +2419,6 @@
       ],
       "kind": "期刊论文",
       "url": "https://doi.org/10.1002/rob.70282",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1002/rob.70263",
-      "title": "Research on Orchard Navigation Path Planning Based on 3D LiDAR SLAM Considering Terrain Roughness",
-      "journal_id": "jfr",
-      "published": "2026-06-16",
-      "topics": [
-        "point-cloud",
-        "navigation"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1002/rob.70263",
       "source": "crossref"
     }
   ]
