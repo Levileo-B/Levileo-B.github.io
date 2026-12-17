@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T17:59:39+00:00",
-  "updated": "2026-12-16T17:59:39+00:00",
+  "generated_at": "2026-12-17T00:10:07+00:00",
+  "updated": "2026-12-17T00:10:07+00:00",
   "timezone": "Asia/Singapore",
   "limit": 10,
   "week": {
     "start": "2026-12-14T00:00:00+08:00",
-    "end": "2026-12-16T17:59:39+00:00",
-    "total": 287,
+    "end": "2026-12-17T00:10:07+00:00",
+    "total": 322,
     "items": [
       {
         "title": "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物",
@@ -378,57 +378,57 @@
           "observed_days": 2
         },
         {
-          "title": "How to use evals to make GitHub Copilot more effective",
-          "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-          "date": "2026-12-16T17:31:44+00:00",
+          "title": "CU scientists discover first new land mammal from the US in 8 decades",
+          "link": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+          "date": "2026-12-16T23:45:36+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
           ],
           "sources": [
-            "GitHub Blog"
+            "Hacker News"
           ],
           "source_count": 1,
           "observed_days": 1
         },
         {
-          "title": "[Surge] Surge 再这么下去也要逐步变成 AI 泔水了",
-          "link": "https://www.v2ex.com/t/1265324",
-          "date": "2026-12-16T17:30:02+00:00",
+          "title": "I don't want your goddamn Claude output",
+          "link": "https://news.ycombinator.com/item?id=50927814",
+          "date": "2026-12-16T23:28:40+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+          "link": "https://wisdomtable.ai/",
+          "date": "2026-12-16T23:02:25+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "[Android] 用 GitHub Actions 构建 LineageOS 虚拟机镜像",
+          "link": "https://www.v2ex.com/t/1265327",
+          "date": "2026-12-16T22:48:27+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
           ],
           "sources": [
             "V2EX"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "I Believe Anthropic Is Not Trustworthy",
-          "link": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
-          "date": "2026-12-16T17:29:10+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Hacker News"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Statular (YC S23) Is Hiring a Founding Engineer",
-          "link": "https://www.workatastartup.com/jobs/130698",
-          "date": "2026-12-16T17:00:27+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Hacker News"
           ],
           "source_count": 1,
           "observed_days": 1
@@ -776,6 +776,20 @@
           "observed_days": 2
         },
         {
+          "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+          "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no",
+          "date": "2026-12-16T19:26:16+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合"
+          ],
+          "sources": [
+            "BBC World"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
           "title": "Florida couple charged after pet raccoon kills baby at nursery",
           "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo",
           "date": "2026-12-16T17:46:06+00:00",
@@ -790,7 +804,7 @@
           "observed_days": 1
         },
         {
-          "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+          "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
           "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
           "date": "2026-12-16T16:54:50+00:00",
           "date_is_observed": false,
@@ -804,7 +818,7 @@
           "observed_days": 1
         },
         {
-          "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+          "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
           "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
           "date": "2026-12-16T16:46:13+00:00",
           "date_is_observed": false,
@@ -844,20 +858,6 @@
           ],
           "source_count": 1,
           "observed_days": 1
-        },
-        {
-          "title": "G20峰會後美中關係走向何方？學者：不要抱有過多幻想",
-          "link": "https://www.bbc.com/zhongwen/articles/cr4gn1ye1y85o/trad",
-          "date": "2026-12-16T11:36:10+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合"
-          ],
-          "sources": [
-            "BBC 中文"
-          ],
-          "source_count": 1,
-          "observed_days": 1
         }
       ],
       "财经": [
@@ -890,51 +890,9 @@
           "observed_days": 2
         },
         {
-          "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-          "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-          "date": "2026-12-16T17:37:36+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "CNBC"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
-          "link": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
-          "date": "2026-12-16T17:30:02+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "CNBC"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-          "link": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
-          "date": "2026-12-16T16:39:42+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "CNBC"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Travelodge criticised for ending bookings for rough sleepers",
-          "link": "https://www.bbc.co.uk/news/articles/c91436106dleo",
-          "date": "2026-12-16T14:12:01+00:00",
+          "title": "Interest rate vote on knife-edge ahead of decision",
+          "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
+          "date": "2026-12-17T00:07:29+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
@@ -946,9 +904,9 @@
           "observed_days": 1
         },
         {
-          "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
-          "link": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
-          "date": "2026-12-16T12:44:33+00:00",
+          "title": "Senate passes bill banning Chinese automakers in U.S.",
+          "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+          "date": "2026-12-16T23:54:43+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
@@ -960,9 +918,51 @@
           "observed_days": 1
         },
         {
-          "title": "What is happening to UK prices?",
-          "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo",
-          "date": "2026-12-16T12:28:25+00:00",
+          "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
+          "link": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
+          "date": "2026-12-16T23:18:14+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "财经"
+          ],
+          "sources": [
+            "CNBC"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+          "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+          "date": "2026-12-16T23:10:02+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "财经"
+          ],
+          "sources": [
+            "CNBC"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
+          "link": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
+          "date": "2026-12-16T22:45:46+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "财经"
+          ],
+          "sources": [
+            "CNBC"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+          "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo",
+          "date": "2026-12-16T22:33:13+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
@@ -974,9 +974,9 @@
           "observed_days": 1
         },
         {
-          "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-          "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo",
-          "date": "2026-12-16T12:01:59+00:00",
+          "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+          "link": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o",
+          "date": "2026-12-16T22:31:12+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
@@ -988,9 +988,9 @@
           "observed_days": 1
         },
         {
-          "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-          "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
-          "date": "2026-12-16T09:11:30+00:00",
+          "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+          "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo",
+          "date": "2026-12-16T21:15:58+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
@@ -1006,8 +1006,8 @@
   },
   "month": {
     "start": "2026-12-01T00:00:00+08:00",
-    "end": "2026-12-16T17:59:39+00:00",
-    "total": 1467,
+    "end": "2026-12-17T00:10:07+00:00",
+    "total": 1502,
     "items": [
       {
         "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
