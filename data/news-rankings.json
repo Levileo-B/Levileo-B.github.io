@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T18:29:08+00:00",
-  "updated": "2026-12-17T18:29:08+00:00",
+  "generated_at": "2026-12-17T22:50:37+00:00",
+  "updated": "2026-12-17T22:50:37+00:00",
   "timezone": "Asia/Singapore",
   "limit": 10,
   "week": {
     "start": "2026-12-14T00:00:00+08:00",
-    "end": "2026-12-17T18:29:08+00:00",
-    "total": 429,
+    "end": "2026-12-17T22:50:37+00:00",
+    "total": 465,
     "items": [
       {
         "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
@@ -23,6 +23,37 @@
         ],
         "source_count": 2,
         "observed_days": 2
+      },
+      {
+        "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+        "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+        "date": "2026-12-17T21:20:29+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "综合",
+          "财经"
+        ],
+        "sources": [
+          "BBC Business",
+          "BBC World"
+        ],
+        "source_count": 2,
+        "observed_days": 1
+      },
+      {
+        "title": "Magnolia, a free post-quantum CA operated in Europe",
+        "link": "https://blog.magnolia-ca.eu/hello/",
+        "date": "2026-12-17T20:21:14+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发"
+        ],
+        "sources": [
+          "Hacker News",
+          "Lobsters"
+        ],
+        "source_count": 2,
+        "observed_days": 1
       },
       {
         "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
@@ -118,34 +149,6 @@
         ],
         "sources": [
           "爱范儿"
-        ],
-        "source_count": 1,
-        "observed_days": 2
-      },
-      {
-        "title": "为什么模型总在「大智」与「大傻」之间反复横跳？",
-        "link": "https://www.ifanr.com/1701882",
-        "date": "2026-12-17T12:21:05+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "科技"
-        ],
-        "sources": [
-          "爱范儿"
-        ],
-        "source_count": 1,
-        "observed_days": 2
-      },
-      {
-        "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
-        "date": "2026-12-17T12:15:25+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "科研"
-        ],
-        "sources": [
-          "ScienceDaily"
         ],
         "source_count": 1,
         "observed_days": 2
@@ -296,6 +299,21 @@
       ],
       "开发": [
         {
+          "title": "Magnolia, a free post-quantum CA operated in Europe",
+          "link": "https://blog.magnolia-ca.eu/hello/",
+          "date": "2026-12-17T20:21:14+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News",
+            "Lobsters"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
           "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
           "date": "2026-12-15T16:00:00+00:00",
@@ -411,20 +429,6 @@
           "title": "Go Contributions in the LLM Era",
           "link": "https://go.dev/blog/llm-era",
           "date": "2026-12-15T02:56:49+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Lobsters"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "No home",
-          "link": "https://ethanmarcotte.com/wrote/no-home/",
-          "date": "2026-12-14T13:24:54+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -738,6 +742,22 @@
           "observed_days": 2
         },
         {
+          "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+          "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+          "date": "2026-12-17T21:20:29+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
           "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o",
           "date": "2026-12-17T11:20:14+00:00",
@@ -848,20 +868,6 @@
           ],
           "source_count": 1,
           "observed_days": 2
-        },
-        {
-          "title": "Nvidia醜聞會否讓競爭對手得利？",
-          "link": "https://www.bbc.com/zhongwen/articles/cm0ev0gz9vvdo/trad",
-          "date": "2026-12-16T00:16:16+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合"
-          ],
-          "sources": [
-            "BBC 中文"
-          ],
-          "source_count": 1,
-          "observed_days": 2
         }
       ],
       "财经": [
@@ -880,6 +886,22 @@
           ],
           "source_count": 2,
           "observed_days": 2
+        },
+        {
+          "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+          "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+          "date": "2026-12-17T21:20:29+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
         },
         {
           "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
@@ -966,9 +988,9 @@
           "observed_days": 2
         },
         {
-          "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
-          "link": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
-          "date": "2026-12-17T18:01:52+00:00",
+          "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
+          "link": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
+          "date": "2026-12-17T22:36:17+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
@@ -980,23 +1002,9 @@
           "observed_days": 1
         },
         {
-          "title": "Nike is set to report earnings after the bell. Here's what to expect",
-          "link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-          "date": "2026-12-17T17:00:01+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "CNBC"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-          "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-          "date": "2026-12-17T16:27:31+00:00",
+          "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
+          "link": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
+          "date": "2026-12-17T22:08:18+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
@@ -1012,8 +1020,8 @@
   },
   "month": {
     "start": "2026-12-01T00:00:00+08:00",
-    "end": "2026-12-17T18:29:08+00:00",
-    "total": 1609,
+    "end": "2026-12-17T22:50:37+00:00",
+    "total": 1645,
     "items": [
       {
         "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
@@ -1138,9 +1146,9 @@
         "observed_days": 2
       },
       {
-        "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-        "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
-        "date": "2026-12-09T21:02:37+00:00",
+        "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+        "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+        "date": "2026-12-17T21:20:29+00:00",
         "date_is_observed": false,
         "categories": [
           "综合",
@@ -1154,17 +1162,16 @@
         "observed_days": 1
       },
       {
-        "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-        "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
-        "date": "2026-12-09T09:49:37+00:00",
+        "title": "Magnolia, a free post-quantum CA operated in Europe",
+        "link": "https://blog.magnolia-ca.eu/hello/",
+        "date": "2026-12-17T20:21:14+00:00",
         "date_is_observed": false,
         "categories": [
-          "综合",
-          "财经"
+          "开发"
         ],
         "sources": [
-          "BBC Business",
-          "BBC World"
+          "Hacker News",
+          "Lobsters"
         ],
         "source_count": 2,
         "observed_days": 1
@@ -1405,6 +1412,21 @@
           "observed_days": 2
         },
         {
+          "title": "Magnolia, a free post-quantum CA operated in Europe",
+          "link": "https://blog.magnolia-ca.eu/hello/",
+          "date": "2026-12-17T20:21:14+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News",
+            "Lobsters"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "ty 1.0: an extremely fast Python type checker and language server",
           "link": "https://astral.sh/blog/ty-1.0",
           "date": "2026-12-01T16:55:20+00:00",
@@ -1446,20 +1468,6 @@
           ],
           "source_count": 1,
           "observed_days": 15
-        },
-        {
-          "title": "GitHub availability report: November 2026",
-          "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-          "date": "2026-12-10T01:36:41+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "GitHub Blog"
-          ],
-          "source_count": 1,
-          "observed_days": 9
         }
       ],
       "科技": [
@@ -1780,6 +1788,22 @@
           "observed_days": 2
         },
         {
+          "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+          "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+          "date": "2026-12-17T21:20:29+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
           "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
           "date": "2026-12-09T21:02:37+00:00",
@@ -1879,22 +1903,6 @@
           "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
           "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero",
           "date": "2026-12-07T10:47:52+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-          "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
-          "date": "2026-12-04T07:16:32+00:00",
           "date_is_observed": false,
           "categories": [
             "综合",
@@ -1942,6 +1950,22 @@
           "observed_days": 2
         },
         {
+          "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+          "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+          "date": "2026-12-17T21:20:29+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
           "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
           "date": "2026-12-09T21:02:37+00:00",
@@ -2041,22 +2065,6 @@
           "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
           "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero",
           "date": "2026-12-07T10:47:52+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-          "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
-          "date": "2026-12-04T07:16:32+00:00",
           "date_is_observed": false,
           "categories": [
             "综合",
