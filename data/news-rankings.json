@@ -1,13 +1,44 @@
 {
-  "generated_at": "2026-12-18T09:42:26+00:00",
-  "updated": "2026-12-18T09:42:26+00:00",
+  "generated_at": "2026-12-18T16:18:31+00:00",
+  "updated": "2026-12-18T16:18:31+00:00",
   "timezone": "Asia/Singapore",
   "limit": 10,
   "week": {
     "start": "2026-12-14T00:00:00+08:00",
-    "end": "2026-12-18T09:42:26+00:00",
-    "total": 523,
+    "end": "2026-12-18T16:18:31+00:00",
+    "total": 573,
     "items": [
+      {
+        "title": "We have never seen this many cyber-attacks. This is why they're happening",
+        "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+        "date": "2026-12-18T00:32:48+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "综合",
+          "财经"
+        ],
+        "sources": [
+          "BBC Business",
+          "BBC World"
+        ],
+        "source_count": 2,
+        "observed_days": 2
+      },
+      {
+        "title": "Magnolia, a free post-quantum CA operated in Europe",
+        "link": "https://blog.magnolia-ca.eu/hello/",
+        "date": "2026-12-17T20:21:14+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发"
+        ],
+        "sources": [
+          "Hacker News",
+          "Lobsters"
+        ],
+        "source_count": 2,
+        "observed_days": 2
+      },
       {
         "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
         "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
@@ -23,22 +54,6 @@
         ],
         "source_count": 2,
         "observed_days": 2
-      },
-      {
-        "title": "We have never seen this many cyber-attacks. This is why they're happening",
-        "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
-        "date": "2026-12-18T00:32:48+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "综合",
-          "财经"
-        ],
-        "sources": [
-          "BBC Business",
-          "BBC World"
-        ],
-        "source_count": 2,
-        "observed_days": 1
       },
       {
         "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
@@ -57,24 +72,65 @@
         "observed_days": 1
       },
       {
-        "title": "Magnolia, a free post-quantum CA operated in Europe",
-        "link": "https://blog.magnolia-ca.eu/hello/",
-        "date": "2026-12-17T20:21:14+00:00",
+        "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+        "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+        "date": "2026-12-15T16:00:00+00:00",
         "date_is_observed": false,
         "categories": [
           "开发"
         ],
         "sources": [
-          "Hacker News",
-          "Lobsters"
+          "GitHub Blog"
         ],
-        "source_count": 2,
-        "observed_days": 1
+        "source_count": 1,
+        "observed_days": 4
       },
       {
-        "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-        "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-        "date": "2026-12-15T16:00:00+00:00",
+        "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+        "date": "2026-12-17T12:15:25+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "科研"
+        ],
+        "sources": [
+          "ScienceDaily"
+        ],
+        "source_count": 1,
+        "observed_days": 3
+      },
+      {
+        "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+        "date": "2026-12-17T11:43:09+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "科研"
+        ],
+        "sources": [
+          "ScienceDaily"
+        ],
+        "source_count": 1,
+        "observed_days": 3
+      },
+      {
+        "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+        "date": "2026-12-17T08:16:48+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "科研"
+        ],
+        "sources": [
+          "ScienceDaily"
+        ],
+        "source_count": 1,
+        "observed_days": 3
+      },
+      {
+        "title": "How to use evals to make GitHub Copilot more effective",
+        "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+        "date": "2026-12-16T17:31:44+00:00",
         "date_is_observed": false,
         "categories": [
           "开发"
@@ -98,62 +154,6 @@
         ],
         "source_count": 1,
         "observed_days": 3
-      },
-      {
-        "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
-        "link": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
-        "date": "2026-12-14T13:10:00+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "AI"
-        ],
-        "sources": [
-          "MIT Technology Review"
-        ],
-        "source_count": 1,
-        "observed_days": 3
-      },
-      {
-        "title": "5 things Stanford scientists say you’re getting wrong about protein",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261214013840.htm",
-        "date": "2026-12-14T10:31:34+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "科研"
-        ],
-        "sources": [
-          "ScienceDaily"
-        ],
-        "source_count": 1,
-        "observed_days": 3
-      },
-      {
-        "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-        "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-        "date": "2026-12-14T10:00:00+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "AI"
-        ],
-        "sources": [
-          "MIT Technology Review"
-        ],
-        "source_count": 1,
-        "observed_days": 3
-      },
-      {
-        "title": "Science Corp. is making a \"living\" brain implant",
-        "link": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
-        "date": "2026-12-17T13:00:01+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "科技"
-        ],
-        "sources": [
-          "Ars Technica"
-        ],
-        "source_count": 1,
-        "observed_days": 2
       }
     ],
     "by_category": {
@@ -185,6 +185,34 @@
           ],
           "source_count": 1,
           "observed_days": 3
+        },
+        {
+          "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+          "link": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+          "date": "2026-12-17T18:30:17+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "AI"
+          ],
+          "sources": [
+            "MIT Technology Review"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
+        {
+          "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+          "link": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+          "date": "2026-12-17T13:10:00+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "AI"
+          ],
+          "sources": [
+            "MIT Technology Review"
+          ],
+          "source_count": 1,
+          "observed_days": 2
         },
         {
           "title": "Why is the world so worried about China’s control of rare earths?",
@@ -269,34 +297,6 @@
           ],
           "source_count": 1,
           "observed_days": 2
-        },
-        {
-          "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
-          "link": "https://www.qbitai.com/2026/12/517538.html",
-          "date": "2026-12-16T09:43:28+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "量子位"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
-          "link": "https://www.qbitai.com/2026/12/517531.html",
-          "date": "2026-12-16T07:33:27+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "量子位"
-          ],
-          "source_count": 1,
-          "observed_days": 2
         }
       ],
       "开发": [
@@ -313,7 +313,7 @@
             "Lobsters"
           ],
           "source_count": 2,
-          "observed_days": 1
+          "observed_days": 2
         },
         {
           "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
@@ -327,7 +327,49 @@
             "GitHub Blog"
           ],
           "source_count": 1,
+          "observed_days": 4
+        },
+        {
+          "title": "How to use evals to make GitHub Copilot more effective",
+          "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+          "date": "2026-12-16T17:31:44+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "GitHub Blog"
+          ],
+          "source_count": 1,
           "observed_days": 3
+        },
+        {
+          "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
+          "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
+          "date": "2026-12-18T00:12:18+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "阮一峰的网络日志"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
+        {
+          "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+          "date": "2026-12-17T23:34:10+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "GitHub Blog"
+          ],
+          "source_count": 1,
+          "observed_days": 2
         },
         {
           "title": "The end of Anna's Archive",
@@ -386,51 +428,9 @@
           "observed_days": 2
         },
         {
-          "title": "How to use evals to make GitHub Copilot more effective",
-          "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-          "date": "2026-12-16T17:31:44+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "GitHub Blog"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
           "title": "MNT Research: AI Policy",
           "link": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
           "date": "2026-12-15T13:21:48+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Lobsters"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "The Apparent End Of The Road For Oracle VirtualBox",
-          "link": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
-          "date": "2026-12-15T04:13:52+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Lobsters"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "Go Contributions in the LLM Era",
-          "link": "https://go.dev/blog/llm-era",
-          "date": "2026-12-15T02:56:49+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -458,51 +458,9 @@
           "observed_days": 3
         },
         {
-          "title": "Science Corp. is making a \"living\" brain implant",
-          "link": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
-          "date": "2026-12-17T13:00:01+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "Ars Technica"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "XCD 1,7/65E 评测：从哈苏新一代「镜皇」，看到中画幅摄影的未来",
-          "link": "https://www.ifanr.com/1701692",
-          "date": "2026-12-17T12:21:36+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "爱范儿"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "为什么模型总在「大智」与「大傻」之间反复横跳？",
-          "link": "https://www.ifanr.com/1701882",
-          "date": "2026-12-17T12:21:05+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "爱范儿"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "Adobe 为其应用加入生成式 AI 关闭开关",
-          "link": "https://www.solidot.org/story?sid=86197",
-          "date": "2026-12-17T11:28:14+00:00",
+          "title": "Anthropic 提供 1 亿美元去验证 AI 生成的生物学猜想",
+          "link": "https://www.solidot.org/story?sid=86206",
+          "date": "2026-12-18T08:35:43+00:00",
           "date_is_observed": false,
           "categories": [
             "科技"
@@ -514,23 +472,9 @@
           "observed_days": 2
         },
         {
-          "title": "当一首 AI 神曲有了「真人版」…",
-          "link": "https://www.ifanr.com/1702267",
-          "date": "2026-12-17T10:29:01+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "爱范儿"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧",
-          "link": "https://sspai.com/post/99910",
-          "date": "2026-12-17T09:18:05+00:00",
+          "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设",
+          "link": "https://sspai.com/prime/story/inside-release-notes-261218",
+          "date": "2026-12-18T08:08:34+00:00",
           "date_is_observed": false,
           "categories": [
             "科技"
@@ -542,9 +486,9 @@
           "observed_days": 2
         },
         {
-          "title": "几乎没多少人吃了足够的水果",
-          "link": "https://www.solidot.org/story?sid=86196",
-          "date": "2026-12-17T09:05:45+00:00",
+          "title": "Windows 11 KB5135566 问题可能需要用户重新安装操作系统",
+          "link": "https://www.solidot.org/story?sid=86205",
+          "date": "2026-12-18T08:05:09+00:00",
           "date_is_observed": false,
           "categories": [
             "科技"
@@ -556,49 +500,91 @@
           "observed_days": 2
         },
         {
-          "title": "英国计划向每户家庭每年征收 150 英镑以资助 BBC",
-          "link": "https://www.solidot.org/story?sid=86195",
-          "date": "2026-12-17T08:46:55+00:00",
+          "title": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
+          "link": "https://sspai.com/post/119798",
+          "date": "2026-12-18T06:53:18+00:00",
           "date_is_observed": false,
           "categories": [
             "科技"
           ],
           "sources": [
-            "Solidot"
+            "少数派"
           ],
           "source_count": 1,
           "observed_days": 2
         },
         {
-          "title": "2.3 万年前埋在法国的女性携带了西伯利亚的 DNA",
-          "link": "https://www.solidot.org/story?sid=86194",
-          "date": "2026-12-17T08:14:10+00:00",
+          "title": "11月音乐精选：听这6张专辑，开启新的缘分",
+          "link": "https://sspai.com/post/120946",
+          "date": "2026-12-18T02:48:49+00:00",
           "date_is_observed": false,
           "categories": [
             "科技"
           ],
           "sources": [
-            "Solidot"
+            "少数派"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
+        {
+          "title": "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等",
+          "link": "https://sspai.com/post/120954",
+          "date": "2026-12-18T00:47:22+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "少数派"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
+        {
+          "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+          "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+          "date": "2026-12-17T21:45:45+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "Ars Technica"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
+        {
+          "title": "Celebrate the holidays with this nanoscale Christmas tree",
+          "link": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+          "date": "2026-12-17T20:51:14+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "Ars Technica"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
+        {
+          "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+          "link": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+          "date": "2026-12-17T19:51:27+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "Ars Technica"
           ],
           "source_count": 1,
           "observed_days": 2
         }
       ],
       "科研": [
-        {
-          "title": "5 things Stanford scientists say you’re getting wrong about protein",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261214013840.htm",
-          "date": "2026-12-14T10:31:34+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "ScienceDaily"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
         {
           "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
           "link": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
@@ -611,7 +597,7 @@
             "ScienceDaily"
           ],
           "source_count": 1,
-          "observed_days": 2
+          "observed_days": 3
         },
         {
           "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
@@ -625,7 +611,7 @@
             "ScienceDaily"
           ],
           "source_count": 1,
-          "observed_days": 2
+          "observed_days": 3
         },
         {
           "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
@@ -639,7 +625,21 @@
             "ScienceDaily"
           ],
           "source_count": 1,
-          "observed_days": 2
+          "observed_days": 3
+        },
+        {
+          "title": "5 things Stanford scientists say you’re getting wrong about protein",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261214013840.htm",
+          "date": "2026-12-14T10:31:34+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科研"
+          ],
+          "sources": [
+            "ScienceDaily"
+          ],
+          "source_count": 1,
+          "observed_days": 3
         },
         {
           "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
@@ -728,6 +728,22 @@
       ],
       "综合": [
         {
+          "title": "We have never seen this many cyber-attacks. This is why they're happening",
+          "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+          "date": "2026-12-18T00:32:48+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 2
+        },
+        {
           "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
           "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
           "date": "2026-12-17T12:29:05+00:00",
@@ -742,22 +758,6 @@
           ],
           "source_count": 2,
           "observed_days": 2
-        },
-        {
-          "title": "We have never seen this many cyber-attacks. This is why they're happening",
-          "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
-          "date": "2026-12-18T00:32:48+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
         },
         {
           "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
@@ -776,9 +776,9 @@
           "observed_days": 1
         },
         {
-          "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-          "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o",
-          "date": "2026-12-17T11:20:14+00:00",
+          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
+          "date": "2026-12-18T09:30:56+00:00",
           "date_is_observed": false,
           "categories": [
             "综合"
@@ -790,9 +790,37 @@
           "observed_days": 2
         },
         {
-          "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-          "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o",
-          "date": "2026-12-17T10:58:14+00:00",
+          "title": "美國人口成長率創有紀錄以來最低 遷出移民首次超過遷入",
+          "link": "https://www.bbc.com/zhongwen/articles/cm1wrrx3138go/trad",
+          "date": "2026-12-18T09:26:22+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合"
+          ],
+          "sources": [
+            "BBC 中文"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
+        {
+          "title": "美國兩黨罕見聯手推翻愛潑斯坦案否決 對特朗普意味著什麼？",
+          "link": "https://www.bbc.com/zhongwen/articles/ck9q8832wzpro/trad",
+          "date": "2026-12-18T08:45:45+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合"
+          ],
+          "sources": [
+            "BBC 中文"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
+        {
+          "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+          "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno",
+          "date": "2026-12-18T08:22:27+00:00",
           "date_is_observed": false,
           "categories": [
             "综合"
@@ -804,9 +832,9 @@
           "observed_days": 2
         },
         {
-          "title": "黃仁勳國會承認與更多外籍人士有過性關係 包含一台灣女性",
-          "link": "https://www.bbc.com/zhongwen/articles/cw0744k81vmgo/trad",
-          "date": "2026-12-17T06:51:36+00:00",
+          "title": "美國國會通過法案禁售中國汽車至2042年",
+          "link": "https://www.bbc.com/zhongwen/articles/cm2kllw0702eo/trad",
+          "date": "2026-12-18T07:24:24+00:00",
           "date_is_observed": false,
           "categories": [
             "综合"
@@ -818,9 +846,9 @@
           "observed_days": 2
         },
         {
-          "title": "「身體在說不」：減肥針如何改變聖誕節",
-          "link": "https://www.bbc.com/zhongwen/articles/ckge339501dvo/trad",
-          "date": "2026-12-17T06:43:14+00:00",
+          "title": "梁傑財出殯前夕 紐約法官下令釋放15歲女孩",
+          "link": "https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad",
+          "date": "2026-12-18T02:31:07+00:00",
           "date_is_observed": false,
           "categories": [
             "综合"
@@ -832,37 +860,9 @@
           "observed_days": 2
         },
         {
-          "title": "G20峰會後美中關係走向何方？學者：不要抱有過多幻想",
-          "link": "https://www.bbc.com/zhongwen/articles/cr4gn1ye1y85o/trad",
-          "date": "2026-12-16T11:36:10+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合"
-          ],
-          "sources": [
-            "BBC 中文"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點",
-          "link": "https://www.bbc.com/zhongwen/articles/cm5y1nvp0l9go/trad",
-          "date": "2026-12-16T06:17:12+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合"
-          ],
-          "sources": [
-            "BBC 中文"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "特朗普警告古巴「可能有事發生」，美國會發動入侵嗎？",
-          "link": "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad",
-          "date": "2026-12-16T06:00:13+00:00",
+          "title": "中國企業為何聘請非洲年輕人打電子遊戲「代跑刀」？",
+          "link": "https://www.bbc.com/zhongwen/articles/c5wy44x4lep0o/trad",
+          "date": "2026-12-18T01:21:24+00:00",
           "date_is_observed": false,
           "categories": [
             "综合"
@@ -876,6 +876,22 @@
       ],
       "财经": [
         {
+          "title": "We have never seen this many cyber-attacks. This is why they're happening",
+          "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+          "date": "2026-12-18T00:32:48+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 2
+        },
+        {
           "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
           "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
           "date": "2026-12-17T12:29:05+00:00",
@@ -892,22 +908,6 @@
           "observed_days": 2
         },
         {
-          "title": "We have never seen this many cyber-attacks. This is why they're happening",
-          "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
-          "date": "2026-12-18T00:32:48+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
           "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
           "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
           "date": "2026-12-17T21:20:29+00:00",
@@ -922,6 +922,48 @@
           ],
           "source_count": 2,
           "observed_days": 1
+        },
+        {
+          "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
+          "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o",
+          "date": "2026-12-18T09:26:43+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "财经"
+          ],
+          "sources": [
+            "BBC Business"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
+        {
+          "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+          "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo",
+          "date": "2026-12-18T08:12:12+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "财经"
+          ],
+          "sources": [
+            "BBC Business"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
+        {
+          "title": "Why some cyclists run red lights - and what could stop them",
+          "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o",
+          "date": "2026-12-18T00:01:55+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "财经"
+          ],
+          "sources": [
+            "BBC Business"
+          ],
+          "source_count": 1,
+          "observed_days": 2
         },
         {
           "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
@@ -978,56 +1020,14 @@
           ],
           "source_count": 1,
           "observed_days": 2
-        },
-        {
-          "title": "Government to propose £150 fee on all households to fund BBC",
-          "link": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o",
-          "date": "2026-12-16T05:59:53+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "BBC Business"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-          "link": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-          "date": "2026-12-16T04:13:32+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "CNBC"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "Grand Theft Auto VI release boosts UK retail sales",
-          "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o",
-          "date": "2026-12-18T09:26:43+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "BBC Business"
-          ],
-          "source_count": 1,
-          "observed_days": 1
         }
       ]
     }
   },
   "month": {
     "start": "2026-12-01T00:00:00+08:00",
-    "end": "2026-12-18T09:42:26+00:00",
-    "total": 1703,
+    "end": "2026-12-18T16:18:31+00:00",
+    "total": 1752,
     "items": [
       {
         "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
@@ -1043,6 +1043,37 @@
         ],
         "source_count": 2,
         "observed_days": 4
+      },
+      {
+        "title": "We have never seen this many cyber-attacks. This is why they're happening",
+        "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+        "date": "2026-12-18T00:32:48+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "综合",
+          "财经"
+        ],
+        "sources": [
+          "BBC Business",
+          "BBC World"
+        ],
+        "source_count": 2,
+        "observed_days": 2
+      },
+      {
+        "title": "Magnolia, a free post-quantum CA operated in Europe",
+        "link": "https://blog.magnolia-ca.eu/hello/",
+        "date": "2026-12-17T20:21:14+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发"
+        ],
+        "sources": [
+          "Hacker News",
+          "Lobsters"
+        ],
+        "source_count": 2,
+        "observed_days": 2
       },
       {
         "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
@@ -1150,38 +1181,6 @@
         ],
         "source_count": 2,
         "observed_days": 2
-      },
-      {
-        "title": "We have never seen this many cyber-attacks. This is why they're happening",
-        "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
-        "date": "2026-12-18T00:32:48+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "综合",
-          "财经"
-        ],
-        "sources": [
-          "BBC Business",
-          "BBC World"
-        ],
-        "source_count": 2,
-        "observed_days": 1
-      },
-      {
-        "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-        "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
-        "date": "2026-12-17T21:20:29+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "综合",
-          "财经"
-        ],
-        "sources": [
-          "BBC Business",
-          "BBC World"
-        ],
-        "source_count": 2,
-        "observed_days": 1
       }
     ],
     "by_category": {
@@ -1344,6 +1343,21 @@
           "observed_days": 4
         },
         {
+          "title": "Magnolia, a free post-quantum CA operated in Europe",
+          "link": "https://blog.magnolia-ca.eu/hello/",
+          "date": "2026-12-17T20:21:14+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News",
+            "Lobsters"
+          ],
+          "source_count": 2,
+          "observed_days": 2
+        },
+        {
           "title": "Minisign 2 is here",
           "link": "https://00f.net/2026/12/04/minisign2/",
           "date": "2026-12-05T21:49:17+00:00",
@@ -1419,21 +1433,6 @@
           "observed_days": 2
         },
         {
-          "title": "Magnolia, a free post-quantum CA operated in Europe",
-          "link": "https://blog.magnolia-ca.eu/hello/",
-          "date": "2026-12-17T20:21:14+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Hacker News",
-            "Lobsters"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
           "title": "ty 1.0: an extremely fast Python type checker and language server",
           "link": "https://astral.sh/blog/ty-1.0",
           "date": "2026-12-01T16:55:20+00:00",
@@ -1460,7 +1459,7 @@
             "阮一峰的网络日志"
           ],
           "source_count": 1,
-          "observed_days": 15
+          "observed_days": 16
         },
         {
           "title": "从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践",
@@ -1474,7 +1473,7 @@
             "美团技术团队"
           ],
           "source_count": 1,
-          "observed_days": 15
+          "observed_days": 16
         }
       ],
       "科技": [
@@ -1482,6 +1481,20 @@
           "title": "派评 | 近期值得关注的 App",
           "link": "https://sspai.com/post/120157",
           "date": "2026-12-07T10:13:44+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "少数派"
+          ],
+          "source_count": 1,
+          "observed_days": 4
+        },
+        {
+          "title": "本周看什么 | 最近值得一看的 9 部作品",
+          "link": "https://sspai.com/post/120038",
+          "date": "2026-12-04T10:39:05+00:00",
           "date_is_observed": false,
           "categories": [
             "科技"
@@ -1603,20 +1616,6 @@
           ],
           "source_count": 1,
           "observed_days": 3
-        },
-        {
-          "title": "老板的需求比战斗机还难追，珠海航展 AI 干活，我看飞机",
-          "link": "https://www.ifanr.com/1700537",
-          "date": "2026-12-11T10:00:14+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "爱范儿"
-          ],
-          "source_count": 1,
-          "observed_days": 3
         }
       ],
       "科研": [
@@ -1661,6 +1660,48 @@
           ],
           "source_count": 1,
           "observed_days": 4
+        },
+        {
+          "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+          "date": "2026-12-17T12:15:25+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科研"
+          ],
+          "sources": [
+            "ScienceDaily"
+          ],
+          "source_count": 1,
+          "observed_days": 3
+        },
+        {
+          "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+          "date": "2026-12-17T11:43:09+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科研"
+          ],
+          "sources": [
+            "ScienceDaily"
+          ],
+          "source_count": 1,
+          "observed_days": 3
+        },
+        {
+          "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+          "date": "2026-12-17T08:16:48+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科研"
+          ],
+          "sources": [
+            "ScienceDaily"
+          ],
+          "source_count": 1,
+          "observed_days": 3
         },
         {
           "title": "5 things Stanford scientists say you’re getting wrong about protein",
@@ -1717,51 +1758,25 @@
           ],
           "source_count": 1,
           "observed_days": 3
-        },
-        {
-          "title": "Briefing Chat: Live from the world’s biggest AI conference",
-          "link": "https://www.nature.com/articles/d41586-026-04071-2",
-          "date": "2026-12-11T00:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "Nature"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
-          "link": "https://www.nature.com/articles/s41586-026-11528-x",
-          "date": "2026-12-11T00:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "Nature"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "‘Exciting times’: stem-cell treatments for heart failure show promise",
-          "link": "https://www.nature.com/articles/d41586-026-03930-2",
-          "date": "2026-12-04T00:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "Nature"
-          ],
-          "source_count": 1,
-          "observed_days": 3
         }
       ],
       "综合": [
+        {
+          "title": "We have never seen this many cyber-attacks. This is why they're happening",
+          "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+          "date": "2026-12-18T00:32:48+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 2
+        },
         {
           "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
           "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
@@ -1793,22 +1808,6 @@
           ],
           "source_count": 2,
           "observed_days": 2
-        },
-        {
-          "title": "We have never seen this many cyber-attacks. This is why they're happening",
-          "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
-          "date": "2026-12-18T00:32:48+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
         },
         {
           "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
@@ -1925,6 +1924,22 @@
       ],
       "财经": [
         {
+          "title": "We have never seen this many cyber-attacks. This is why they're happening",
+          "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+          "date": "2026-12-18T00:32:48+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 2
+        },
+        {
           "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
           "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
           "date": "2026-12-17T12:29:05+00:00",
@@ -1955,22 +1970,6 @@
           ],
           "source_count": 2,
           "observed_days": 2
-        },
-        {
-          "title": "We have never seen this many cyber-attacks. This is why they're happening",
-          "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
-          "date": "2026-12-18T00:32:48+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
         },
         {
           "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
