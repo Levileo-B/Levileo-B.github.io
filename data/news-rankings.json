@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T02:23:38+00:00",
-  "updated": "2026-12-18T02:23:38+00:00",
+  "generated_at": "2026-12-18T09:42:26+00:00",
+  "updated": "2026-12-18T09:42:26+00:00",
   "timezone": "Asia/Singapore",
   "limit": 10,
   "week": {
     "start": "2026-12-14T00:00:00+08:00",
-    "end": "2026-12-18T02:23:38+00:00",
-    "total": 490,
+    "end": "2026-12-18T09:42:26+00:00",
+    "total": 523,
     "items": [
       {
         "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
@@ -23,6 +23,22 @@
         ],
         "source_count": 2,
         "observed_days": 2
+      },
+      {
+        "title": "We have never seen this many cyber-attacks. This is why they're happening",
+        "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+        "date": "2026-12-18T00:32:48+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "综合",
+          "财经"
+        ],
+        "sources": [
+          "BBC Business",
+          "BBC World"
+        ],
+        "source_count": 2,
+        "observed_days": 1
       },
       {
         "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
@@ -135,20 +151,6 @@
         ],
         "sources": [
           "Ars Technica"
-        ],
-        "source_count": 1,
-        "observed_days": 2
-      },
-      {
-        "title": "XCD 1,7/65E 评测：从哈苏新一代「镜皇」，看到中画幅摄影的未来",
-        "link": "https://www.ifanr.com/1701692",
-        "date": "2026-12-17T12:21:36+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "科技"
-        ],
-        "sources": [
-          "爱范儿"
         ],
         "source_count": 1,
         "observed_days": 2
@@ -742,6 +744,22 @@
           "observed_days": 2
         },
         {
+          "title": "We have never seen this many cyber-attacks. This is why they're happening",
+          "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+          "date": "2026-12-18T00:32:48+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
           "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
           "date": "2026-12-17T21:20:29+00:00",
@@ -854,20 +872,6 @@
           ],
           "source_count": 1,
           "observed_days": 2
-        },
-        {
-          "title": "唐寧街調查英國大使特朗普簡報如何外洩",
-          "link": "https://www.bbc.com/zhongwen/articles/cqlym31n3n1ko/trad",
-          "date": "2026-12-16T03:50:25+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合"
-          ],
-          "sources": [
-            "BBC 中文"
-          ],
-          "source_count": 1,
-          "observed_days": 2
         }
       ],
       "财经": [
@@ -886,6 +890,22 @@
           ],
           "source_count": 2,
           "observed_days": 2
+        },
+        {
+          "title": "We have never seen this many cyber-attacks. This is why they're happening",
+          "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+          "date": "2026-12-18T00:32:48+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
         },
         {
           "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
@@ -988,9 +1008,9 @@
           "observed_days": 2
         },
         {
-          "title": "Why some cyclists run red lights - and what could stop them",
-          "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o",
-          "date": "2026-12-18T00:01:55+00:00",
+          "title": "Grand Theft Auto VI release boosts UK retail sales",
+          "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o",
+          "date": "2026-12-18T09:26:43+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
@@ -1000,28 +1020,14 @@
           ],
           "source_count": 1,
           "observed_days": 1
-        },
-        {
-          "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
-          "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-          "date": "2026-12-18T00:00:10+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "CNBC"
-          ],
-          "source_count": 1,
-          "observed_days": 1
         }
       ]
     }
   },
   "month": {
     "start": "2026-12-01T00:00:00+08:00",
-    "end": "2026-12-18T02:23:38+00:00",
-    "total": 1670,
+    "end": "2026-12-18T09:42:26+00:00",
+    "total": 1703,
     "items": [
       {
         "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
@@ -1146,9 +1152,9 @@
         "observed_days": 2
       },
       {
-        "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-        "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
-        "date": "2026-12-17T21:20:29+00:00",
+        "title": "We have never seen this many cyber-attacks. This is why they're happening",
+        "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+        "date": "2026-12-18T00:32:48+00:00",
         "date_is_observed": false,
         "categories": [
           "综合",
@@ -1162,16 +1168,17 @@
         "observed_days": 1
       },
       {
-        "title": "Magnolia, a free post-quantum CA operated in Europe",
-        "link": "https://blog.magnolia-ca.eu/hello/",
-        "date": "2026-12-17T20:21:14+00:00",
+        "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+        "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+        "date": "2026-12-17T21:20:29+00:00",
         "date_is_observed": false,
         "categories": [
-          "开发"
+          "综合",
+          "财经"
         ],
         "sources": [
-          "Hacker News",
-          "Lobsters"
+          "BBC Business",
+          "BBC World"
         ],
         "source_count": 2,
         "observed_days": 1
@@ -1788,6 +1795,22 @@
           "observed_days": 2
         },
         {
+          "title": "We have never seen this many cyber-attacks. This is why they're happening",
+          "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+          "date": "2026-12-18T00:32:48+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
           "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
           "date": "2026-12-17T21:20:29+00:00",
@@ -1887,22 +1910,6 @@
           "title": "Nvidia shares fall further as Huang's affair delays financial filing",
           "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo",
           "date": "2026-12-07T21:16:30+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-          "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero",
-          "date": "2026-12-07T10:47:52+00:00",
           "date_is_observed": false,
           "categories": [
             "综合",
@@ -1950,6 +1957,22 @@
           "observed_days": 2
         },
         {
+          "title": "We have never seen this many cyber-attacks. This is why they're happening",
+          "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+          "date": "2026-12-18T00:32:48+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
           "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
           "date": "2026-12-17T21:20:29+00:00",
@@ -2049,22 +2072,6 @@
           "title": "Nvidia shares fall further as Huang's affair delays financial filing",
           "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo",
           "date": "2026-12-07T21:16:30+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-          "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero",
-          "date": "2026-12-07T10:47:52+00:00",
           "date_is_observed": false,
           "categories": [
             "综合",
