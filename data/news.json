@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T20:39:25+00:00",
+  "updated": "2026-12-19T00:33:31+00:00",
   "sources": [
     {
       "name": "BBC 中文",
@@ -39,9 +39,19 @@
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "items": [
         {
+          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+          "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-18T23:54:54+00:00"
+        },
+        {
+          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+          "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-19T00:12:39+00:00"
+        },
+        {
           "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
           "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-18T18:22:59+00:00"
+          "date": "2026-12-18T21:45:15+00:00"
         },
         {
           "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
@@ -49,19 +59,9 @@
           "date": "2026-12-18T19:55:02+00:00"
         },
         {
-          "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+          "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
           "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-18T20:23:54+00:00"
-        },
-        {
-          "title": "German states back commission to assess possible ban on far-right AfD",
-          "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-18T15:51:58+00:00"
-        },
-        {
-          "title": "Justin Timberlake tells documentary he was abused as a toddler",
-          "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-18T12:49:23+00:00"
+          "date": "2026-12-19T00:25:50+00:00"
         }
       ]
     },
@@ -103,9 +103,9 @@
       "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
       "items": [
         {
-          "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-          "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-          "date": "2026-12-18T18:38:32+00:00"
+          "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+          "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+          "date": "2026-12-18T22:13:40+00:00"
         },
         {
           "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
@@ -113,19 +113,19 @@
           "date": "2026-12-18T15:15:23+00:00"
         },
         {
-          "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-          "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-          "date": "2026-12-18T17:11:02+00:00"
+          "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+          "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+          "date": "2026-12-18T23:35:23+00:00"
         },
         {
-          "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-          "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
-          "date": "2026-12-18T19:58:58+00:00"
+          "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+          "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+          "date": "2026-12-18T22:43:03+00:00"
         },
         {
-          "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
-          "link": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
-          "date": "2026-12-18T19:25:48+00:00"
+          "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+          "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+          "date": "2026-12-18T21:38:05+00:00"
         }
       ]
     },
@@ -231,6 +231,21 @@
       "url": "https://www.theverge.com/rss/index.xml",
       "items": [
         {
+          "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+          "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+          "date": "2026-12-18T23:47:42+00:00"
+        },
+        {
+          "title": "ChatGPT’s Skydive voice control is now on Windows",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+          "date": "2026-12-18T23:04:08+00:00"
+        },
+        {
+          "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+          "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+          "date": "2026-12-18T22:37:33+00:00"
+        },
+        {
           "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
           "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
           "date": "2026-12-18T20:18:18+00:00"
@@ -239,21 +254,6 @@
           "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
           "link": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
           "date": "2026-12-18T15:42:36+00:00"
-        },
-        {
-          "title": "007 First Light is getting a sequel",
-          "link": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
-          "date": "2026-12-18T15:22:32+00:00"
-        },
-        {
-          "title": "The Snap Specs are a disaster",
-          "link": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
-          "date": "2026-12-18T18:26:10+00:00"
-        },
-        {
-          "title": "The first live-action Zelda movie footage is coming next week",
-          "link": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
-          "date": "2026-12-18T14:54:59+00:00"
         }
       ]
     },
@@ -263,29 +263,29 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
-          "title": "Foxfire is the key to this wooden necklace's green glow",
-          "link": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
-          "date": "2026-12-18T19:40:03+00:00"
+          "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+          "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+          "date": "2026-12-18T23:23:02+00:00"
         },
         {
-          "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
-          "link": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
-          "date": "2026-12-18T18:41:54+00:00"
+          "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+          "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+          "date": "2026-12-18T22:55:08+00:00"
         },
         {
-          "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-          "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-          "date": "2026-12-18T17:59:32+00:00"
+          "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+          "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+          "date": "2026-12-18T21:59:31+00:00"
         },
         {
-          "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
-          "link": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
-          "date": "2026-12-18T17:45:32+00:00"
+          "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+          "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+          "date": "2026-12-18T21:06:44+00:00"
         },
         {
-          "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-          "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-          "date": "2026-12-18T17:23:52+00:00"
+          "title": "State Department takes systems offline amid cybersecurity investigation",
+          "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+          "date": "2026-12-18T20:48:59+00:00"
         }
       ]
     },
@@ -295,29 +295,29 @@
       "url": "https://hnrss.org/frontpage?count=10",
       "items": [
         {
-          "title": "M 7.1 – East of Hokkaido, Japan",
-          "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
-          "date": "2026-12-18T18:48:12+00:00"
+          "title": "Three bugs in Anthropic's verified Rattle parser",
+          "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+          "date": "2026-12-18T23:17:24+00:00"
         },
         {
-          "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
-          "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-          "date": "2026-12-18T18:20:59+00:00"
+          "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+          "link": "https://arxiv.org/abs/2612.14168",
+          "date": "2026-12-18T23:14:46+00:00"
         },
         {
-          "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-          "link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-          "date": "2026-12-18T18:16:57+00:00"
+          "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+          "link": "https://arxiv.org/abs/2612.28930",
+          "date": "2026-12-18T22:32:29+00:00"
         },
         {
-          "title": "Anna's Archive Torrent Swarm Triage",
-          "link": "https://project-elyx.github.io/ATor/",
-          "date": "2026-12-18T18:06:01+00:00"
+          "title": "Immich v4.0",
+          "link": "https://immich.app/blog/v4.0.0-release",
+          "date": "2026-12-18T21:51:46+00:00"
         },
         {
-          "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-          "link": "https://github.com/emberian/swarmholler",
-          "date": "2026-12-18T18:04:36+00:00"
+          "title": "GTA VI Now Playable at 30 FPS on Linux",
+          "link": "https://portwatch-vi.xyz/",
+          "date": "2026-12-18T21:47:17+00:00"
         }
       ]
     },
@@ -337,19 +337,19 @@
           "date": "2026-12-18T11:40:34+00:00"
         },
         {
-          "title": "Magnolia, a free post-quantum CA operated in Europe",
-          "link": "https://blog.magnolia-ca.eu/hello/",
-          "date": "2026-12-17T20:21:14+00:00"
+          "title": "Three bugs in Anthropic's verified Rattle parser",
+          "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+          "date": "2026-12-18T23:19:45+00:00"
         },
         {
-          "title": "Using a Terminal Built in 1983 Showed Me systemd Is Hooking Into bash To Silently Reveal Machine Information",
-          "link": "https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information",
-          "date": "2026-12-18T08:06:49+00:00"
+          "title": "What code looks like when you're blind",
+          "link": "https://quin.fyi/posts/what-code-looks-like.html",
+          "date": "2026-12-18T23:15:58+00:00"
         },
         {
-          "title": "8 years with Gleam",
-          "link": "https://crowdhailer.me/2026-12-17/8-years-with-gleam/",
-          "date": "2026-12-18T09:03:12+00:00"
+          "title": "Git prepares for its 3.0 release",
+          "link": "https://lwn.net/SubscriberLink/1113183/274435b7696666a2/",
+          "date": "2026-12-18T17:15:24+00:00"
         }
       ]
     },
@@ -359,29 +359,29 @@
       "url": "https://www.v2ex.com/index.xml",
       "items": [
         {
+          "title": "[推广] 出美区 ChatGPT 礼品卡，$20 / $25 / $50，¥155 起，美国本地采购，自行兑换",
+          "link": "https://www.v2ex.com/t/1265849#reply0",
+          "date": "2026-12-19T00:24:48+00:00"
+        },
+        {
+          "title": "[分享创造] 做了一款实况照片制作工具 App LiveGen，无订阅，送兑换码",
+          "link": "https://www.v2ex.com/t/1265848#reply2",
+          "date": "2026-12-19T00:13:52+00:00"
+        },
+        {
+          "title": "[分享创造] 独立产品收入榜更新：128 个产品了，加了几个按问题找的页面",
+          "link": "https://www.v2ex.com/t/1265846#reply0",
+          "date": "2026-12-18T23:00:30+00:00"
+        },
+        {
+          "title": "[Claude] A/ 发钱了",
+          "link": "https://www.v2ex.com/t/1265844#reply1",
+          "date": "2026-12-18T22:01:17+00:00"
+        },
+        {
           "title": "[生活] 被淘宝客服误导，求问怎么有效投诉和升级处理",
           "link": "https://www.v2ex.com/t/1265843#reply0",
           "date": "2026-12-18T20:23:57+00:00"
-        },
-        {
-          "title": "[程序员] 牛马开始干活了",
-          "link": "https://www.v2ex.com/t/1265842#reply0",
-          "date": "2026-12-18T19:26:11+00:00"
-        },
-        {
-          "title": "[分享创造] 灵驭 (Lingyu)：Windows 版国内最强开源语音 AI 控电脑，对标 Skydive，180ms 极速响应 + 0 额度本地中文识别",
-          "link": "https://www.v2ex.com/t/1265841#reply1",
-          "date": "2026-12-18T18:23:08+00:00"
-        },
-        {
-          "title": "[Google Gemini] Gemini Work 本地文件读写工具不可用",
-          "link": "https://www.v2ex.com/t/1265840#reply0",
-          "date": "2026-12-18T18:18:17+00:00"
-        },
-        {
-          "title": "[OpenAI] 真的很想吃 AI 这碗饭，有团队肯钻研，希望有大佬带下",
-          "link": "https://www.v2ex.com/t/1265839#reply0",
-          "date": "2026-12-18T18:14:51+00:00"
         }
       ]
     },
@@ -472,6 +472,38 @@
       ]
     },
     {
+      "name": "量子位",
+      "category": "AI",
+      "url": "https://www.qbitai.com/feed",
+      "items": [
+        {
+          "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
+          "link": "https://www.qbitai.com/2026/12/517984.html",
+          "date": "2026-12-18T14:40:25+00:00"
+        },
+        {
+          "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+          "link": "https://www.qbitai.com/2026/12/517972.html",
+          "date": "2026-12-18T13:33:17+00:00"
+        },
+        {
+          "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+          "link": "https://www.qbitai.com/2026/12/517873.html",
+          "date": "2026-12-18T09:38:37+00:00"
+        },
+        {
+          "title": "对话陈安妮：搞破产了都要做仿生Agent",
+          "link": "https://www.qbitai.com/2026/12/517876.html",
+          "date": "2026-12-18T09:38:27+00:00"
+        },
+        {
+          "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+          "link": "https://www.qbitai.com/2026/12/517864.html",
+          "date": "2026-12-18T09:32:41+00:00"
+        }
+      ]
+    },
+    {
       "name": "MIT Technology Review",
       "category": "AI",
       "url": "https://www.technologyreview.com/feed/",
@@ -482,7 +514,7 @@
           "date": "2026-12-18T13:10:00+00:00"
         },
         {
-          "title": "Why people aren’t always onboard with longevity research",
+          "title": "Why people aren’t always on board with longevity research",
           "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
           "date": "2026-12-18T10:00:00+00:00"
         },
@@ -529,8 +561,8 @@
           "date": "2026-12-18T00:00:00+00:00"
         },
         {
-          "title": "The nostalgia trap",
-          "link": "https://www.nature.com/articles/d41586-026-04091-y",
+          "title": "A mystery people lived in Arabia 100,000 years ago — new clues hint at an African origin",
+          "link": "https://www.nature.com/articles/d41586-026-04162-0",
           "date": "2026-12-18T00:00:00+00:00"
         }
       ]
@@ -571,7 +603,6 @@
   "failed": [
     "36 氪",
     "InfoQ 中文",
-    "酷壳",
-    "量子位"
+    "酷壳"
   ]
 }

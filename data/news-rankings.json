@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T20:39:25+00:00",
-  "updated": "2026-12-18T20:39:25+00:00",
+  "generated_at": "2026-12-19T00:33:31+00:00",
+  "updated": "2026-12-19T00:33:31+00:00",
   "timezone": "Asia/Singapore",
   "limit": 10,
   "week": {
     "start": "2026-12-14T00:00:00+08:00",
-    "end": "2026-12-18T20:39:25+00:00",
-    "total": 597,
+    "end": "2026-12-19T00:33:31+00:00",
+    "total": 627,
     "items": [
       {
         "title": "We have never seen this many cyber-attacks. This is why they're happening",
@@ -54,6 +54,21 @@
         ],
         "source_count": 2,
         "observed_days": 2
+      },
+      {
+        "title": "Three bugs in Anthropic's verified Rattle parser",
+        "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+        "date": "2026-12-18T23:17:24+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发"
+        ],
+        "sources": [
+          "Hacker News",
+          "Lobsters"
+        ],
+        "source_count": 2,
+        "observed_days": 1
       },
       {
         "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
@@ -137,20 +152,6 @@
         ],
         "sources": [
           "GitHub Blog"
-        ],
-        "source_count": 1,
-        "observed_days": 3
-      },
-      {
-        "title": "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物",
-        "link": "https://sspai.com/post/120727",
-        "date": "2026-12-15T09:03:00+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "科技"
-        ],
-        "sources": [
-          "少数派"
         ],
         "source_count": 1,
         "observed_days": 3
@@ -316,6 +317,21 @@
           "observed_days": 2
         },
         {
+          "title": "Three bugs in Anthropic's verified Rattle parser",
+          "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+          "date": "2026-12-18T23:17:24+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News",
+            "Lobsters"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
           "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
           "date": "2026-12-15T16:00:00+00:00",
@@ -417,20 +433,6 @@
           "title": "Own Your Phone initiative",
           "link": "https://www.ownyourphone.org/",
           "date": "2026-12-16T19:08:26+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Lobsters"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "MNT Research: AI Policy",
-          "link": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
-          "date": "2026-12-15T13:21:48+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -1026,8 +1028,8 @@
   },
   "month": {
     "start": "2026-12-01T00:00:00+08:00",
-    "end": "2026-12-18T20:39:25+00:00",
-    "total": 1776,
+    "end": "2026-12-19T00:33:31+00:00",
+    "total": 1806,
     "items": [
       {
         "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
@@ -1433,6 +1435,21 @@
           "observed_days": 2
         },
         {
+          "title": "Three bugs in Anthropic's verified Rattle parser",
+          "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+          "date": "2026-12-18T23:17:24+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News",
+            "Lobsters"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "ty 1.0: an extremely fast Python type checker and language server",
           "link": "https://astral.sh/blog/ty-1.0",
           "date": "2026-12-01T16:55:20+00:00",
@@ -1457,20 +1474,6 @@
           ],
           "sources": [
             "阮一峰的网络日志"
-          ],
-          "source_count": 1,
-          "observed_days": 16
-        },
-        {
-          "title": "从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践",
-          "link": "https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html",
-          "date": "2026-12-03T18:14:48+00:00",
-          "date_is_observed": true,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "美团技术团队"
           ],
           "source_count": 1,
           "observed_days": 16
