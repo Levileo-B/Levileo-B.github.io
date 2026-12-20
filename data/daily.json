@@ -1,83 +1,111 @@
 {
-  "updated": "2026-12-19T21:24:12+00:00",
+  "updated": "2026-12-20T01:01:42+00:00",
   "leetcode": {
-    "date": "2026-12-19",
-    "id": "1961",
-    "title": "Check If String Is a Prefix of Array",
-    "titleEn": "Check If String Is a Prefix of Array",
-    "slug": "check-if-string-is-a-prefix-of-array",
-    "difficulty": "Easy",
+    "date": "2026-12-20",
+    "id": "2104",
+    "title": "Sum of Subarray Ranges",
+    "titleEn": "Sum of Subarray Ranges",
+    "slug": "sum-of-subarray-ranges",
+    "difficulty": "Medium",
     "tags": [
       "Array",
-      "Two Pointers",
-      "String"
+      "Stack",
+      "Monotonic Stack"
     ],
-    "link": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/",
+    "link": "https://leetcode.com/problems/sum-of-subarray-ranges/",
     "source": "https://leetcode.com"
   },
   "english": {
-    "title": "Martinique macaw",
-    "text": "The Martinique macaw or orange-bellied macaw is a hypothetical extinct species of macaw which may have lived on the Lesser Antillean island of Martinique, in the eastern Caribbean Sea. It was scientifically described by Walter Rothschild in 1905, based on a 1630s description of blue and orange-yellow macaws by Jacques Bouton. No other evidence of its existence is known, but it may have been depicted in a 1626 painting. Some writers have suggested that the birds observed were actually blue-and-yellow macaws. The red-tailed blue-and-yellow macaw, another species named by Rothschild in 1907 based on a 1658 account, may be identical to the Martinique macaw, if either ever existed.",
-    "words": 108,
-    "url": "https://en.wikipedia.org/wiki/Martinique_macaw",
-    "date": "2026-12-19",
+    "title": "In Memory of Theo Faiss",
+    "text": "In Memory of Theo Faiss is the name of two related 1921 reliefs by the English sculptor Edith Maryon. A close associate of Anthroposophical Society leader Rudolf Steiner, Maryon made the work to commemorate the seven-year-old Theo Faiss, who was killed by an overturned horse-drawn wagon in 1914. Faiss had been well liked by the community in Dornach, Switzerland—the centre of Steiner's spiritual movement and the place where the Society was building the Goetheanum, a structure designed by Steiner, as its headquarters. In the years afterwards, Steiner frequently invoked Faiss's death, terming it a voluntary sacrifice that enveloped the Goetheanum with a protective spiritual sheath.",
+    "words": 105,
+    "url": "https://en.wikipedia.org/wiki/In_Memory_of_Theo_Faiss",
+    "date": "2026-12-20",
     "source": "Wikipedia 每日精选条目",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "video": {
-    "title": "Home Movie: Prud'homme Collection: 000945",
-    "creator": "Prud'homme Family",
+    "title": "[Palestine - CN #3]",
+    "creator": "",
     "year": "",
-    "url": "https://archive.org/download/204372_Prudhomme_Collection_000945/204372_Prudhomme_Collection_000945_master.intros.mp4",
-    "page": "https://archive.org/details/204372_Prudhomme_Collection_000945",
-    "date": "2026-12-19",
+    "url": "https://archive.org/download/204258_Palestine_CN_3/204258_Palestine_CN_3_master.intros.mp4",
+    "page": "https://archive.org/details/204258_Palestine_CN_3",
+    "date": "2026-12-20",
     "source": "Internet Archive · Prelinger Archives",
     "license": "公有领域",
     "licenseUrl": "https://archive.org/details/prelinger"
   },
   "music": [
     {
-      "title": "n0lpcd10/04 - GDE - Sick Machine",
-      "artist": "GDE",
-      "url": "https://archive.org/download/n0lpcd1004-gde-sick_machine/01.witchcraft.mp3",
-      "page": "https://archive.org/details/n0lpcd1004-gde-sick_machine",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      "title": "The Autopsy Report Metal Radio Show No 512 - 27th January - 2nd February 2014",
+      "artist": "Gramie Dee",
+      "url": "https://archive.org/download/AR27Jan02Feb14/AR-27Jan-02Feb14.mp3",
+      "page": "https://archive.org/details/AR27Jan02Feb14",
+      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
     },
     {
-      "title": "Dance with Me-tonymy",
-      "artist": "Yukiga Futte Uresii",
-      "url": "https://archive.org/download/DancewithMetonymy/01_Quill_0116.mp3",
-      "page": "https://archive.org/details/DancewithMetonymy",
-      "license": "http://creativecommons.org/licenses/by/3.0/"
+      "title": "Tripoetry: More Than Meets The Soul (LP)",
+      "artist": "Funkonami",
+      "url": "https://archive.org/download/DWK265/Funkonami_-_01_-_The_Anthem_Intro.mp3",
+      "page": "https://archive.org/details/DWK265",
+      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
     },
     {
-      "title": "DTRASH133 - The Art Of Seppuku - Muuumieeen",
-      "artist": "The Art Of Seppuku",
-      "url": "https://archive.org/download/DTRASH133-TheArtOfSeppuku-Muuumieeen/dtrash133_01_from_the_grave_to_the_rave_vbr.mp3",
-      "page": "https://archive.org/details/DTRASH133-TheArtOfSeppuku-Muuumieeen",
+      "title": "Cinturon Negro-Back To Jane (mixtape)",
+      "artist": "",
+      "url": "https://archive.org/download/BackToJane/Back%20to%20Jane.mp3",
+      "page": "https://archive.org/details/BackToJane",
+      "license": "http://creativecommons.org/licenses/by-nc/3.0/"
+    },
+    {
+      "title": "n0lpcd0207",
+      "artist": "Thelmo Cristovam & Lavajato",
+      "url": "https://archive.org/download/n0lpcd0207/01.mp3",
+      "page": "https://archive.org/details/n0lpcd0207",
+      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
+    },
+    {
+      "title": "Skæra - Bylta Engill [ockult001]",
+      "artist": "Skæra",
+      "url": "https://archive.org/download/ockult001/01_75b.mp3",
+      "page": "https://archive.org/details/ockult001",
+      "license": "http://creativecommons.org/licenses/by-nd-nc/1.0/"
+    },
+    {
+      "title": "A.Vorodeyev-Nanoday EP-[nchr003]",
+      "artist": "Alex Vorodeyev",
+      "url": "https://archive.org/download/nchr003avNND/01clearance.mp3",
+      "page": "https://archive.org/details/nchr003avNND",
+      "license": "http://creativecommons.org/licenses/by-nc-sa/2.5/"
+    },
+    {
+      "title": "The Autopsy Report Metal Radio Show No 731 - 12th - 18th March 2018",
+      "artist": "Gramie Dee",
+      "url": "https://archive.org/download/AR1218March18/AR-12-18March18.mp3",
+      "page": "https://archive.org/details/AR1218March18",
+      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
+    },
+    {
+      "title": "Bonsoir - In Formation",
+      "artist": "Ian Hudson",
+      "url": "https://archive.org/download/Bonsoir-InFormation/Bonsoir%20-%20In%20Formation%20-%2001%20Too%20Comfortable.mp3",
+      "page": "https://archive.org/details/Bonsoir-InFormation",
+      "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "title": "Block Fort - Block Fort EP",
+      "artist": "Block Fort",
+      "url": "https://archive.org/download/BlockFort-BlockFortEP/01%20-%20Quit%20Your%20Job%20Pt%202.mp3",
+      "page": "https://archive.org/details/BlockFort-BlockFortEP",
       "license": "Creative Commons"
     },
     {
-      "title": "the disgusting organic theme or the proliferation of incarnation",
-      "artist": "mr&mrsBrian",
-      "url": "https://archive.org/download/headphonica.hpcd005b/mrandmrsBrian__The_Disgusting_Organic_Theme_Or_...__01.mp3",
-      "page": "https://archive.org/details/headphonica.hpcd005b",
-      "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
-    },
-    {
-      "title": "Nuclear Winter",
-      "artist": "Gamardah Fungus",
-      "url": "https://archive.org/download/nchr010/01_-_Gamardah_Fungus_-_Big_Finger_Labyrinth.mp3",
-      "page": "https://archive.org/details/nchr010",
-      "license": "http://creativecommons.org/licenses/by/3.0/"
-    },
-    {
-      "title": "hc176",
-      "artist": "BrokenChannel",
-      "url": "https://archive.org/download/hc176/hc176_01_White_Gowns_by_BrokenChannel.mp3",
-      "page": "https://archive.org/details/hc176",
-      "license": "Creative Commons"
+      "title": "Take It Like A Woman",
+      "artist": "Bruno Ferrari",
+      "url": "https://archive.org/download/CANDY10/03JeanGabinLiquidStrangerremix_vbr.mp3",
+      "page": "https://archive.org/details/CANDY10",
+      "license": "http://creativecommons.org/licenses/by-nc-nd/2.5/"
     },
     {
       "title": "[45E-046RSS-2016] [mikra] - Satellites On Orbit",
@@ -87,39 +115,11 @@
       "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
     },
     {
-      "title": "AAR00107",
-      "artist": "Neoadjuvant Chemotherapy",
-      "url": "https://archive.org/download/AAR00107/1Wwwyepart1.mp3",
-      "page": "https://archive.org/details/AAR00107",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
-    },
-    {
-      "title": "brt_nick",
-      "artist": "rdkpl",
-      "url": "https://archive.org/download/20k379/01-230307_05.mp3",
-      "page": "https://archive.org/details/20k379",
-      "license": "Creative Commons"
-    },
-    {
-      "title": "hertzcanary_-_whÂµ_do_birds_sing_so_gaÂµ-(20k323)-2011",
-      "artist": "hertzcanary",
-      "url": "https://archive.org/download/hertzcanary_-_wh_do_birds_sing_so_ga-20k323-2011/01-hertzcanary_-_ukulele_intro.mp3",
-      "page": "https://archive.org/details/hertzcanary_-_wh_do_birds_sing_so_ga-20k323-2011",
-      "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
-    },
-    {
       "title": "n0lpcd08/05 - Fecalove Vs. Horror Media - Dedicated to Bald Women",
       "artist": "Fecalove Vs. Horror Media",
       "url": "https://archive.org/download/n0lpcd0805/aktionist_kumi.mp3",
       "page": "https://archive.org/details/n0lpcd0805",
       "license": "http://creativecommons.org/licenses/by-nc-nd/2.5/"
-    },
-    {
-      "title": "DTRASH56 - Hansel - Subatomic Particles EP",
-      "artist": "Hansel",
-      "url": "https://archive.org/download/DTRASH56-Hansel-SubatomicParticlesEP/dtrash56_01_t.a.g.r..mp3",
-      "page": "https://archive.org/details/DTRASH56-Hansel-SubatomicParticlesEP",
-      "license": "http://creativecommons.org/licenses/by-nc/2.5/ca/"
     }
   ]
 }

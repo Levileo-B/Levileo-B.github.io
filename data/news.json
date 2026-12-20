@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:24:12+00:00",
+  "updated": "2026-12-20T01:01:42+00:00",
   "sources": [
     {
       "name": "BBC 中文",
@@ -243,7 +243,7 @@
         {
           "title": "The year AI got better, and the backlash got worse",
           "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-          "date": "2026-12-19T05:56:32+00:00"
+          "date": "2026-12-20T00:06:08+00:00"
         },
         {
           "title": "Of course AI can’t make GTA VI",
@@ -263,6 +263,11 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+          "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+          "date": "2026-12-19T21:46:30+00:00"
+        },
+        {
           "title": "Trump aims to cement lax methane rules for oil and gas",
           "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
           "date": "2026-12-19T12:15:32+00:00"
@@ -281,43 +286,6 @@
           "title": "Mom sues Google, says Gemini urged teen daughter to run away",
           "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
           "date": "2026-12-18T21:59:31+00:00"
-        },
-        {
-          "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-          "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-          "date": "2026-12-18T21:06:44+00:00"
-        }
-      ]
-    },
-    {
-      "name": "Hacker News",
-      "category": "开发",
-      "url": "https://hnrss.org/frontpage?count=10",
-      "items": [
-        {
-          "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
-          "link": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
-          "date": "2026-12-19T19:26:41+00:00"
-        },
-        {
-          "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-          "link": "https://news.ycombinator.com/item?id=50968901",
-          "date": "2026-12-19T19:18:21+00:00"
-        },
-        {
-          "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
-          "link": "https://news.ycombinator.com/item?id=50968353",
-          "date": "2026-12-19T18:29:30+00:00"
-        },
-        {
-          "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
-          "link": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
-          "date": "2026-12-19T18:23:30+00:00"
-        },
-        {
-          "title": "Brilliant computer chip Diné weaving",
-          "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-          "date": "2026-12-19T17:58:06+00:00"
         }
       ]
     },
@@ -330,6 +298,11 @@
           "title": "What code looks like when you're blind",
           "link": "https://quin.fyi/posts/what-code-looks-like.html",
           "date": "2026-12-18T23:15:58+00:00"
+        },
+        {
+          "title": "Are we over Electron yet?",
+          "link": "https://areweoverelectronyet.com",
+          "date": "2026-12-19T17:56:52+00:00"
         },
         {
           "title": "Three bugs in Anthropic's verified Rattle parser",
@@ -345,11 +318,6 @@
           "title": "The irony behind Anna's Archive shutdown",
           "link": "https://carette.xyz/posts/money_vs_justice/",
           "date": "2026-12-18T13:50:31+00:00"
-        },
-        {
-          "title": "Are we over Electron yet?",
-          "link": "https://areweoverelectronyet.com",
-          "date": "2026-12-19T17:56:52+00:00"
         }
       ]
     },
@@ -359,29 +327,29 @@
       "url": "https://www.v2ex.com/index.xml",
       "items": [
         {
+          "title": "[Steam] Steam 冬季特卖开始了，大家有什么推荐的游戏吗",
+          "link": "https://www.v2ex.com/t/1265998#reply0",
+          "date": "2026-12-20T00:13:14+00:00"
+        },
+        {
+          "title": "[分享创造] 开源 FilmLab · 光谱胶片暗房（Web App）",
+          "link": "https://www.v2ex.com/t/1265997#reply3",
+          "date": "2026-12-20T00:00:35+00:00"
+        },
+        {
+          "title": "[分享创造] [鸿蒙] 做了一个 0.53MB 的超慢跑节拍器，离线无广告不注册",
+          "link": "https://www.v2ex.com/t/1265996#reply0",
+          "date": "2026-12-19T23:35:35+00:00"
+        },
+        {
+          "title": "[程序员] 有没有 comment 灵活方便点的工具，求推荐",
+          "link": "https://www.v2ex.com/t/1265995#reply1",
+          "date": "2026-12-19T22:34:27+00:00"
+        },
+        {
           "title": "[推广] 分享一个多模型 API 聚合平台 CometAPI，附优缺点（含 AFF，介意勿点）",
           "link": "https://www.v2ex.com/t/1265994#reply0",
           "date": "2026-12-19T20:25:20+00:00"
-        },
-        {
-          "title": "[分享创造] 文件快递柜 FileCodeBox：端到端加密，取件码即密钥，服务器只存密文｜Docker 一键部署",
-          "link": "https://www.v2ex.com/t/1265993#reply0",
-          "date": "2026-12-19T19:06:38+00:00"
-        },
-        {
-          "title": "[Java] 在线 Java 反编译器，纯浏览器端运行",
-          "link": "https://www.v2ex.com/t/1265992#reply1",
-          "date": "2026-12-19T17:56:57+00:00"
-        },
-        {
-          "title": "[分享创造] 分享一个我做的 Herdr 插件，方便在多台机器上同时管理大量 Agent",
-          "link": "https://www.v2ex.com/t/1265991#reply0",
-          "date": "2026-12-19T17:32:17+00:00"
-        },
-        {
-          "title": "[分享创造] 开源了 Stow 的 Rust 同步引擎，聊聊为什么自己写了离线合并逻辑",
-          "link": "https://www.v2ex.com/t/1265990#reply0",
-          "date": "2026-12-19T17:28:57+00:00"
         }
       ]
     },
@@ -602,6 +570,7 @@
   ],
   "failed": [
     "36 氪",
+    "Hacker News",
     "InfoQ 中文",
     "酷壳"
   ]
