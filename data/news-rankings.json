@@ -1,59 +1,17 @@
 {
-  "generated_at": "2026-12-20T18:28:14+00:00",
-  "updated": "2026-12-20T18:28:14+00:00",
+  "generated_at": "2026-12-20T22:28:04+00:00",
+  "updated": "2026-12-20T22:28:04+00:00",
   "timezone": "Asia/Singapore",
   "limit": 10,
   "week": {
     "start": "2026-12-21T00:00:00+08:00",
-    "end": "2026-12-20T18:28:14+00:00",
-    "total": 13,
+    "end": "2026-12-20T22:28:04+00:00",
+    "total": 26,
     "items": [
       {
-        "title": "Anthropic to block Claude from being used to pretrain new AI models",
-        "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-        "date": "2026-12-20T18:19:02+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "财经"
-        ],
-        "sources": [
-          "CNBC"
-        ],
-        "source_count": 1,
-        "observed_days": 1
-      },
-      {
-        "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
-        "link": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
-        "date": "2026-12-20T18:18:29+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "财经"
-        ],
-        "sources": [
-          "CNBC"
-        ],
-        "source_count": 1,
-        "observed_days": 1
-      },
-      {
-        "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-        "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
-        "date": "2026-12-20T17:57:08+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "综合"
-        ],
-        "sources": [
-          "BBC World"
-        ],
-        "source_count": 1,
-        "observed_days": 1
-      },
-      {
-        "title": "[推广] 智友社回馈 V 站新老客户，抽送第 18 波 10 个智友社的 Grok Plus 稳定特殊渠道月卡独享成品号 1",
-        "link": "https://www.v2ex.com/t/1266131",
-        "date": "2026-12-20T17:46:01+00:00",
+        "title": "[分享创造] 使用 rust 开发的极致压缩解压软件（HyperZip）",
+        "link": "https://www.v2ex.com/t/1266138",
+        "date": "2026-12-20T22:24:55+00:00",
         "date_is_observed": false,
         "categories": [
           "开发"
@@ -65,23 +23,9 @@
         "observed_days": 1
       },
       {
-        "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
-        "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-        "date": "2026-12-20T17:39:54+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "财经"
-        ],
-        "sources": [
-          "CNBC"
-        ],
-        "source_count": 1,
-        "observed_days": 1
-      },
-      {
-        "title": "[Local LLM] cohere 是新的 sota ASR 模型",
-        "link": "https://www.v2ex.com/t/1266130",
-        "date": "2026-12-20T17:36:44+00:00",
+        "title": "[推广] [产品自荐] XClaude 独享 VPS ¥238/月起，支持 Magpie 代理（Proxy）、网页版和桌面端，另有 Mac mini 租用",
+        "link": "https://www.v2ex.com/t/1266137",
+        "date": "2026-12-20T21:38:20+00:00",
         "date_is_observed": false,
         "categories": [
           "开发"
@@ -93,9 +37,79 @@
         "observed_days": 1
       },
       {
-        "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
-        "link": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
-        "date": "2026-12-20T17:35:58+00:00",
+        "title": "SpaceX aborts test flight of Starship, largest rocket ever flown",
+        "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+        "date": "2026-12-20T21:30:01+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "财经"
+        ],
+        "sources": [
+          "CNBC"
+        ],
+        "source_count": 1,
+        "observed_days": 1
+      },
+      {
+        "title": "[Google] 打算从 Claude Code 主力换回 Antigravity CLI 了",
+        "link": "https://www.v2ex.com/t/1266136",
+        "date": "2026-12-20T21:26:38+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发"
+        ],
+        "sources": [
+          "V2EX"
+        ],
+        "source_count": 1,
+        "observed_days": 1
+      },
+      {
+        "title": "We have protobuf at home",
+        "link": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/",
+        "date": "2026-12-20T21:15:44+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发"
+        ],
+        "sources": [
+          "Lobsters"
+        ],
+        "source_count": 1,
+        "observed_days": 1
+      },
+      {
+        "title": "[分享创造] Unscreen 关停后，我做了一个免包月、免费无水印的在线 AI 视频去背景工具（支持透明 WebM / ProRes 4444）",
+        "link": "https://www.v2ex.com/t/1266135",
+        "date": "2026-12-20T21:10:13+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发"
+        ],
+        "sources": [
+          "V2EX"
+        ],
+        "source_count": 1,
+        "observed_days": 1
+      },
+      {
+        "title": "[推广] [产品自荐] XClaude 圣诞特价：Claude Code 独享 VPS 套餐 ¥238/月起，12 月 26 日截止",
+        "link": "https://www.v2ex.com/t/1266134",
+        "date": "2026-12-20T21:07:37+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发"
+        ],
+        "sources": [
+          "V2EX"
+        ],
+        "source_count": 1,
+        "observed_days": 1
+      },
+      {
+        "title": "An Unneccessary Number of Alphas",
+        "link": "https://thejpster.org.uk/blog/blog-2026-12-16/",
+        "date": "2026-12-20T21:04:16+00:00",
         "date_is_observed": false,
         "categories": [
           "开发"
@@ -107,37 +121,23 @@
         "observed_days": 1
       },
       {
-        "title": "[分享创造] 做了一个基于减色颜料混合的调色刀配色小游戏：Paint Matching Game",
-        "link": "https://www.v2ex.com/t/1266129",
-        "date": "2026-12-20T17:23:46+00:00",
+        "title": "Iskierka – programming language for synthetic data generation",
+        "link": "https://github.com/wojfil/iskierka",
+        "date": "2026-12-20T20:53:11+00:00",
         "date_is_observed": false,
         "categories": [
           "开发"
         ],
         "sources": [
-          "V2EX"
+          "Hacker News"
         ],
         "source_count": 1,
         "observed_days": 1
       },
       {
-        "title": "[分享发现] Greentty —— 为多 Agent 打造的轻快、高颜值 herdr-core 客户端",
-        "link": "https://www.v2ex.com/t/1266128",
-        "date": "2026-12-20T17:22:52+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "开发"
-        ],
-        "sources": [
-          "V2EX"
-        ],
-        "source_count": 1,
-        "observed_days": 1
-      },
-      {
-        "title": "Moral Deskilling: How AI Weakens the People Who Decide",
-        "link": "https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide",
-        "date": "2026-12-20T17:13:32+00:00",
+        "title": "My Thoughts on the Rust Rewrite of Postgres",
+        "link": "https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres",
+        "date": "2026-12-20T20:12:35+00:00",
         "date_is_observed": false,
         "categories": [
           "开发"
@@ -152,9 +152,9 @@
     "by_category": {
       "开发": [
         {
-          "title": "[推广] 智友社回馈 V 站新老客户，抽送第 18 波 10 个智友社的 Grok Plus 稳定特殊渠道月卡独享成品号 1",
-          "link": "https://www.v2ex.com/t/1266131",
-          "date": "2026-12-20T17:46:01+00:00",
+          "title": "[分享创造] 使用 rust 开发的极致压缩解压软件（HyperZip）",
+          "link": "https://www.v2ex.com/t/1266138",
+          "date": "2026-12-20T22:24:55+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -166,9 +166,9 @@
           "observed_days": 1
         },
         {
-          "title": "[Local LLM] cohere 是新的 sota ASR 模型",
-          "link": "https://www.v2ex.com/t/1266130",
-          "date": "2026-12-20T17:36:44+00:00",
+          "title": "[推广] [产品自荐] XClaude 独享 VPS ¥238/月起，支持 Magpie 代理（Proxy）、网页版和桌面端，另有 Mac mini 租用",
+          "link": "https://www.v2ex.com/t/1266137",
+          "date": "2026-12-20T21:38:20+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -180,9 +180,65 @@
           "observed_days": 1
         },
         {
-          "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
-          "link": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
-          "date": "2026-12-20T17:35:58+00:00",
+          "title": "[Google] 打算从 Claude Code 主力换回 Antigravity CLI 了",
+          "link": "https://www.v2ex.com/t/1266136",
+          "date": "2026-12-20T21:26:38+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "V2EX"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "We have protobuf at home",
+          "link": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/",
+          "date": "2026-12-20T21:15:44+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Lobsters"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "[分享创造] Unscreen 关停后，我做了一个免包月、免费无水印的在线 AI 视频去背景工具（支持透明 WebM / ProRes 4444）",
+          "link": "https://www.v2ex.com/t/1266135",
+          "date": "2026-12-20T21:10:13+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "V2EX"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "[推广] [产品自荐] XClaude 圣诞特价：Claude Code 独享 VPS 套餐 ¥238/月起，12 月 26 日截止",
+          "link": "https://www.v2ex.com/t/1266134",
+          "date": "2026-12-20T21:07:37+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "V2EX"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "An Unneccessary Number of Alphas",
+          "link": "https://thejpster.org.uk/blog/blog-2026-12-16/",
+          "date": "2026-12-20T21:04:16+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -194,37 +250,9 @@
           "observed_days": 1
         },
         {
-          "title": "[分享创造] 做了一个基于减色颜料混合的调色刀配色小游戏：Paint Matching Game",
-          "link": "https://www.v2ex.com/t/1266129",
-          "date": "2026-12-20T17:23:46+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "V2EX"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "[分享发现] Greentty —— 为多 Agent 打造的轻快、高颜值 herdr-core 客户端",
-          "link": "https://www.v2ex.com/t/1266128",
-          "date": "2026-12-20T17:22:52+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "V2EX"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Moral Deskilling: How AI Weakens the People Who Decide",
-          "link": "https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide",
-          "date": "2026-12-20T17:13:32+00:00",
+          "title": "Iskierka – programming language for synthetic data generation",
+          "link": "https://github.com/wojfil/iskierka",
+          "date": "2026-12-20T20:53:11+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -236,9 +264,9 @@
           "observed_days": 1
         },
         {
-          "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
-          "link": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
-          "date": "2026-12-20T16:57:50+00:00",
+          "title": "My Thoughts on the Rust Rewrite of Postgres",
+          "link": "https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres",
+          "date": "2026-12-20T20:12:35+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -250,23 +278,9 @@
           "observed_days": 1
         },
         {
-          "title": "[分享创造] 做了一个剪辑视频的网站",
-          "link": "https://www.v2ex.com/t/1266127",
-          "date": "2026-12-20T16:47:06+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "V2EX"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "It's already too late",
-          "link": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-          "date": "2026-12-20T16:41:00+00:00",
+          "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+          "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+          "date": "2026-12-20T19:52:05+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -296,6 +310,20 @@
       ],
       "财经": [
         {
+          "title": "SpaceX aborts test flight of Starship, largest rocket ever flown",
+          "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+          "date": "2026-12-20T21:30:01+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "财经"
+          ],
+          "sources": [
+            "CNBC"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
           "title": "Anthropic to block Claude from being used to pretrain new AI models",
           "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
           "date": "2026-12-20T18:19:02+00:00",
@@ -324,7 +352,7 @@
           "observed_days": 1
         },
         {
-          "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+          "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
           "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
           "date": "2026-12-20T17:39:54+00:00",
           "date_is_observed": false,
@@ -342,8 +370,8 @@
   },
   "month": {
     "start": "2026-12-01T00:00:00+08:00",
-    "end": "2026-12-20T18:28:14+00:00",
-    "total": 1951,
+    "end": "2026-12-20T22:28:04+00:00",
+    "total": 1969,
     "items": [
       {
         "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",

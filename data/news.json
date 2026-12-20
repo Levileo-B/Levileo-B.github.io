@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T18:28:14+00:00",
+  "updated": "2026-12-20T22:28:04+00:00",
   "sources": [
     {
       "name": "BBC 中文",
@@ -46,7 +46,7 @@
         {
           "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
           "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-20T15:50:30+00:00"
+          "date": "2026-12-20T22:19:15+00:00"
         },
         {
           "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
@@ -103,14 +103,19 @@
       "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
       "items": [
         {
-          "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+          "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
           "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-          "date": "2026-12-20T17:39:54+00:00"
+          "date": "2026-12-20T20:06:14+00:00"
         },
         {
           "title": "Anthropic to block Claude from being used to pretrain new AI models",
           "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-          "date": "2026-12-20T18:19:02+00:00"
+          "date": "2026-12-20T19:30:58+00:00"
+        },
+        {
+          "title": "SpaceX aborts test flight of Starship, largest rocket ever flown",
+          "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+          "date": "2026-12-20T21:30:01+00:00"
         },
         {
           "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
@@ -121,11 +126,6 @@
           "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
           "link": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
           "date": "2026-12-20T13:26:34+00:00"
-        },
-        {
-          "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
-          "link": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
-          "date": "2026-12-20T12:45:45+00:00"
         }
       ]
     },
@@ -295,29 +295,29 @@
       "url": "https://hnrss.org/frontpage?count=10",
       "items": [
         {
-          "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
-          "link": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
-          "date": "2026-12-20T17:35:58+00:00"
+          "title": "An Unneccessary Number of Alphas",
+          "link": "https://thejpster.org.uk/blog/blog-2026-12-16/",
+          "date": "2026-12-20T21:04:16+00:00"
         },
         {
-          "title": "Moral Deskilling: How AI Weakens the People Who Decide",
-          "link": "https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide",
-          "date": "2026-12-20T17:13:32+00:00"
+          "title": "Iskierka – programming language for synthetic data generation",
+          "link": "https://github.com/wojfil/iskierka",
+          "date": "2026-12-20T20:53:11+00:00"
         },
         {
-          "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
-          "link": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
-          "date": "2026-12-20T16:57:50+00:00"
+          "title": "My Thoughts on the Rust Rewrite of Postgres",
+          "link": "https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres",
+          "date": "2026-12-20T20:12:35+00:00"
         },
         {
-          "title": "It's already too late",
-          "link": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-          "date": "2026-12-20T16:41:00+00:00"
+          "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+          "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+          "date": "2026-12-20T19:52:05+00:00"
         },
         {
-          "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-          "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-          "date": "2026-12-20T15:23:44+00:00"
+          "title": "3FS: High Performance Distributed Filesystem",
+          "link": "https://github.com/deepseek-ai/3fs",
+          "date": "2026-12-20T18:22:56+00:00"
         }
       ]
     },
@@ -342,14 +342,14 @@
           "date": "2026-12-20T15:41:11+00:00"
         },
         {
-          "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
-          "link": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
-          "date": "2026-12-20T05:42:33+00:00"
+          "title": "A 17 year old macOS bug",
+          "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+          "date": "2026-12-20T17:59:44+00:00"
         },
         {
-          "title": "Are we over Electron yet?",
-          "link": "https://areweoverelectronyet.com",
-          "date": "2026-12-19T17:56:52+00:00"
+          "title": "We have protobuf at home",
+          "link": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/",
+          "date": "2026-12-20T21:15:44+00:00"
         }
       ]
     },
@@ -359,29 +359,29 @@
       "url": "https://www.v2ex.com/index.xml",
       "items": [
         {
-          "title": "[推广] 智友社回馈 V 站新老客户，抽送第 18 波 10 个智友社的 Grok Plus 稳定特殊渠道月卡独享成品号 1",
-          "link": "https://www.v2ex.com/t/1266131#reply0",
-          "date": "2026-12-20T17:46:01+00:00"
+          "title": "[分享创造] 使用 rust 开发的极致压缩解压软件（HyperZip）",
+          "link": "https://www.v2ex.com/t/1266138#reply0",
+          "date": "2026-12-20T22:24:55+00:00"
         },
         {
-          "title": "[Local LLM] cohere 是新的 sota ASR 模型",
-          "link": "https://www.v2ex.com/t/1266130#reply5",
-          "date": "2026-12-20T17:36:44+00:00"
+          "title": "[推广] [产品自荐] XClaude 独享 VPS ¥238/月起，支持 Magpie 代理（Proxy）、网页版和桌面端，另有 Mac mini 租用",
+          "link": "https://www.v2ex.com/t/1266137#reply0",
+          "date": "2026-12-20T21:38:20+00:00"
         },
         {
-          "title": "[分享创造] 做了一个基于减色颜料混合的调色刀配色小游戏：Paint Matching Game",
-          "link": "https://www.v2ex.com/t/1266129#reply0",
-          "date": "2026-12-20T17:23:46+00:00"
+          "title": "[Google] 打算从 Claude Code 主力换回 Antigravity CLI 了",
+          "link": "https://www.v2ex.com/t/1266136#reply0",
+          "date": "2026-12-20T21:26:38+00:00"
         },
         {
-          "title": "[分享发现] Greentty —— 为多 Agent 打造的轻快、高颜值 herdr-core 客户端",
-          "link": "https://www.v2ex.com/t/1266128#reply0",
-          "date": "2026-12-20T17:22:52+00:00"
+          "title": "[分享创造] Unscreen 关停后，我做了一个免包月、免费无水印的在线 AI 视频去背景工具（支持透明 WebM / ProRes 4444）",
+          "link": "https://www.v2ex.com/t/1266135#reply0",
+          "date": "2026-12-20T21:10:13+00:00"
         },
         {
-          "title": "[分享创造] 做了一个剪辑视频的网站",
-          "link": "https://www.v2ex.com/t/1266127#reply2",
-          "date": "2026-12-20T16:47:06+00:00"
+          "title": "[推广] [产品自荐] XClaude 圣诞特价：Claude Code 独享 VPS 套餐 ¥238/月起，12 月 26 日截止",
+          "link": "https://www.v2ex.com/t/1266134#reply0",
+          "date": "2026-12-20T21:07:37+00:00"
         }
       ]
     },
@@ -477,29 +477,29 @@
       "url": "https://www.qbitai.com/feed",
       "items": [
         {
-          "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
-          "link": "https://www.qbitai.com/2026/12/518011.html",
-          "date": "2026-12-19T15:59:08+00:00"
+          "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+          "link": "https://www.qbitai.com/2026/12/518200.html",
+          "date": "2026-12-20T13:21:15+00:00"
         },
         {
-          "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
-          "link": "https://www.qbitai.com/2026/12/518009.html",
-          "date": "2026-12-19T15:56:44+00:00"
+          "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+          "link": "https://www.qbitai.com/2026/12/518186.html",
+          "date": "2026-12-20T13:10:09+00:00"
         },
         {
-          "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
-          "link": "https://www.qbitai.com/2026/12/517999.html",
-          "date": "2026-12-19T07:39:59+00:00"
+          "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+          "link": "https://www.qbitai.com/2026/12/518072.html",
+          "date": "2026-12-20T12:53:41+00:00"
         },
         {
-          "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
-          "link": "https://www.qbitai.com/2026/12/517993.html",
-          "date": "2026-12-19T00:48:24+00:00"
+          "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+          "link": "https://www.qbitai.com/2026/12/518024.html",
+          "date": "2026-12-20T12:47:42+00:00"
         },
         {
-          "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
-          "link": "https://www.qbitai.com/2026/12/517995.html",
-          "date": "2026-12-19T00:44:48+00:00"
+          "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+          "link": "https://www.qbitai.com/2026/12/518027.html",
+          "date": "2026-12-20T09:23:58+00:00"
         }
       ]
     },
