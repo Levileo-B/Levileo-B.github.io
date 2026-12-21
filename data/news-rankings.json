@@ -1,13 +1,28 @@
 {
-  "generated_at": "2026-12-21T02:12:20+00:00",
-  "updated": "2026-12-21T02:12:20+00:00",
+  "generated_at": "2026-12-21T09:00:03+00:00",
+  "updated": "2026-12-21T09:00:03+00:00",
   "timezone": "Asia/Singapore",
   "limit": 10,
   "week": {
     "start": "2026-12-21T00:00:00+08:00",
-    "end": "2026-12-21T02:12:20+00:00",
-    "total": 42,
+    "end": "2026-12-21T09:00:03+00:00",
+    "total": 68,
     "items": [
+      {
+        "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
+        "link": "https://words.filippo.io/yubikey-agent-pqc/",
+        "date": "2026-12-21T01:56:05+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发"
+        ],
+        "sources": [
+          "Hacker News",
+          "Lobsters"
+        ],
+        "source_count": 2,
+        "observed_days": 1
+      },
       {
         "title": "Anthropic to block Claude from being used to pretrain new AI models",
         "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
@@ -25,9 +40,9 @@
         "observed_days": 1
       },
       {
-        "title": "[分享发现] PIN 码是不是 Windows 上最脑残的设计",
-        "link": "https://www.v2ex.com/t/1266191",
-        "date": "2026-12-21T02:11:25+00:00",
+        "title": "[分享创造] 用 Go 写了一个配置中心「大菠萝 Dbollo」，单二进制，能从 Apollo 一键迁移",
+        "link": "https://www.v2ex.com/t/1266378",
+        "date": "2026-12-21T08:59:23+00:00",
         "date_is_observed": false,
         "categories": [
           "开发"
@@ -39,9 +54,9 @@
         "observed_days": 1
       },
       {
-        "title": "[分享创造] 独立开发了一个本地免费工作台「班底 Bandy」：把 Codex / Claude Code 等 20+ CLI 拉进一个项目群，做审修闭环和 Worktree 并行赛马",
-        "link": "https://www.v2ex.com/t/1266190",
-        "date": "2026-12-21T02:10:17+00:00",
+        "title": "[Claude] claude 最近怎么了？连注册一年多的免费账号都跳验证门户了？",
+        "link": "https://www.v2ex.com/t/1266377",
+        "date": "2026-12-21T08:58:56+00:00",
         "date_is_observed": false,
         "categories": [
           "开发"
@@ -53,9 +68,9 @@
         "observed_days": 1
       },
       {
-        "title": "[生活] 各位的头发量和头发色还好吗？",
-        "link": "https://www.v2ex.com/t/1266189",
-        "date": "2026-12-21T02:09:44+00:00",
+        "title": "[推广] 阿里云国际版 24 美元轻量服务器选购攻略 支持 24 小时自助开户充值续费",
+        "link": "https://www.v2ex.com/t/1266375",
+        "date": "2026-12-21T08:53:49+00:00",
         "date_is_observed": false,
         "categories": [
           "开发"
@@ -67,23 +82,9 @@
         "observed_days": 1
       },
       {
-        "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-        "date": "2026-12-21T02:08:49+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "科技"
-        ],
-        "sources": [
-          "The Verge"
-        ],
-        "source_count": 1,
-        "observed_days": 1
-      },
-      {
-        "title": "[分享发现] 支付宝红包又来了,xdm 快薅!",
-        "link": "https://www.v2ex.com/t/1266188",
-        "date": "2026-12-21T02:08:23+00:00",
+        "title": "[分享发现] AI 高速发展，身边却没有任何变化的感觉很奇妙",
+        "link": "https://www.v2ex.com/t/1266374",
+        "date": "2026-12-21T08:52:33+00:00",
         "date_is_observed": false,
         "categories": [
           "开发"
@@ -95,9 +96,9 @@
         "observed_days": 1
       },
       {
-        "title": "[分享创造] 终于把一直想做东西做出来了！SuperNGP。能够管理多个 NGINX 的面板。",
-        "link": "https://www.v2ex.com/t/1266187",
-        "date": "2026-12-21T02:07:56+00:00",
+        "title": "[OpenAI] 你们现在敢让 AI 操作电脑，自己去洗澡吗？",
+        "link": "https://www.v2ex.com/t/1266373",
+        "date": "2026-12-21T08:52:08+00:00",
         "date_is_observed": false,
         "categories": [
           "开发"
@@ -109,9 +110,9 @@
         "observed_days": 1
       },
       {
-        "title": "Nvidia customer Megaspeed could face further action in Singapore",
-        "link": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
-        "date": "2026-12-21T02:02:34+00:00",
+        "title": "Treasury yields hold steady as holiday-shortened week begins",
+        "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+        "date": "2026-12-21T08:41:15+00:00",
         "date_is_observed": false,
         "categories": [
           "财经"
@@ -123,9 +124,9 @@
         "observed_days": 1
       },
       {
-        "title": "vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」",
-        "link": "https://www.ifanr.com/1702793",
-        "date": "2026-12-21T01:43:41+00:00",
+        "title": "5000 万新手机将装上「二手内存」，但你先别慌",
+        "link": "https://www.ifanr.com/1702947",
+        "date": "2026-12-21T07:32:00+00:00",
         "date_is_observed": false,
         "categories": [
           "科技"
@@ -137,9 +138,9 @@
         "observed_days": 1
       },
       {
-        "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-        "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-        "date": "2026-12-21T01:35:58+00:00",
+        "title": "War, upsets and upheaval: Defining geopolitical moments of 2026",
+        "link": "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
+        "date": "2026-12-21T07:22:50+00:00",
         "date_is_observed": false,
         "categories": [
           "财经"
@@ -153,6 +154,21 @@
     ],
     "by_category": {
       "开发": [
+        {
+          "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
+          "link": "https://words.filippo.io/yubikey-agent-pqc/",
+          "date": "2026-12-21T01:56:05+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News",
+            "Lobsters"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
         {
           "title": "Anthropic to block Claude from being used to pretrain new AI models",
           "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
@@ -170,6 +186,104 @@
           "observed_days": 1
         },
         {
+          "title": "[分享创造] 用 Go 写了一个配置中心「大菠萝 Dbollo」，单二进制，能从 Apollo 一键迁移",
+          "link": "https://www.v2ex.com/t/1266378",
+          "date": "2026-12-21T08:59:23+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "V2EX"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "[Claude] claude 最近怎么了？连注册一年多的免费账号都跳验证门户了？",
+          "link": "https://www.v2ex.com/t/1266377",
+          "date": "2026-12-21T08:58:56+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "V2EX"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "[推广] 阿里云国际版 24 美元轻量服务器选购攻略 支持 24 小时自助开户充值续费",
+          "link": "https://www.v2ex.com/t/1266375",
+          "date": "2026-12-21T08:53:49+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "V2EX"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "[分享发现] AI 高速发展，身边却没有任何变化的感觉很奇妙",
+          "link": "https://www.v2ex.com/t/1266374",
+          "date": "2026-12-21T08:52:33+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "V2EX"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "[OpenAI] 你们现在敢让 AI 操作电脑，自己去洗澡吗？",
+          "link": "https://www.v2ex.com/t/1266373",
+          "date": "2026-12-21T08:52:08+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "V2EX"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+          "link": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+          "date": "2026-12-21T03:14:44+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "MIT IAP 2027",
+          "link": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
+          "date": "2026-12-21T02:36:01+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
           "title": "[分享发现] PIN 码是不是 Windows 上最脑残的设计",
           "link": "https://www.v2ex.com/t/1266191",
           "date": "2026-12-21T02:11:25+00:00",
@@ -182,121 +296,65 @@
           ],
           "source_count": 1,
           "observed_days": 1
-        },
-        {
-          "title": "[分享创造] 独立开发了一个本地免费工作台「班底 Bandy」：把 Codex / Claude Code 等 20+ CLI 拉进一个项目群，做审修闭环和 Worktree 并行赛马",
-          "link": "https://www.v2ex.com/t/1266190",
-          "date": "2026-12-21T02:10:17+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "V2EX"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "[生活] 各位的头发量和头发色还好吗？",
-          "link": "https://www.v2ex.com/t/1266189",
-          "date": "2026-12-21T02:09:44+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "V2EX"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "[分享发现] 支付宝红包又来了,xdm 快薅!",
-          "link": "https://www.v2ex.com/t/1266188",
-          "date": "2026-12-21T02:08:23+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "V2EX"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "[分享创造] 终于把一直想做东西做出来了！SuperNGP。能够管理多个 NGINX 的面板。",
-          "link": "https://www.v2ex.com/t/1266187",
-          "date": "2026-12-21T02:07:56+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "V2EX"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Anthropic's developer backlash has officially broken a GitHub record",
-          "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
-          "date": "2026-12-21T00:50:08+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Hacker News"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-          "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-          "date": "2026-12-21T00:41:17+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Hacker News"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
-          "link": "https://news.ycombinator.com/item?id=50983558",
-          "date": "2026-12-21T00:30:04+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Hacker News"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-          "link": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
-          "date": "2026-12-21T00:22:16+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Hacker News"
-          ],
-          "source_count": 1,
-          "observed_days": 1
         }
       ],
       "科技": [
+        {
+          "title": "5000 万新手机将装上「二手内存」，但你先别慌",
+          "link": "https://www.ifanr.com/1702947",
+          "date": "2026-12-21T07:32:00+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "爱范儿"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
+          "link": "https://sspai.com/post/120733",
+          "date": "2026-12-21T06:57:33+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "少数派"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "一起盘算盘算，2026 到底哪家盘划算？",
+          "link": "https://sspai.com/post/121117",
+          "date": "2026-12-21T03:30:00+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "少数派"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "全球最大影子图书馆倒下了，互联网「大海贼时代」正在落幕",
+          "link": "https://www.ifanr.com/1702827",
+          "date": "2026-12-21T03:12:03+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "爱范儿"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
         {
           "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
@@ -356,6 +414,76 @@
       ],
       "综合": [
         {
+          "title": "朝鮮領導人金正恩翻新住所意味了什麼？",
+          "link": "https://www.bbc.com/zhongwen/articles/crz99w1e0qpgo/trad",
+          "date": "2026-12-21T07:14:27+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合"
+          ],
+          "sources": [
+            "BBC 中文"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "Four Seasons singer Frankie Valli has died aged 92",
+          "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
+          "date": "2026-12-21T05:35:00+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合"
+          ],
+          "sources": [
+            "BBC World"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "European investigators to help Serbia establish cause of deadly explosion",
+          "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
+          "date": "2026-12-21T05:14:59+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合"
+          ],
+          "sources": [
+            "BBC World"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "在人工智能時代，還能公平地評核學生嗎？",
+          "link": "https://www.bbc.com/zhongwen/articles/c6744j0029n3o/trad",
+          "date": "2026-12-21T04:49:45+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合"
+          ],
+          "sources": [
+            "BBC 中文"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+          "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo",
+          "date": "2026-12-21T02:48:47+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合"
+          ],
+          "sources": [
+            "BBC World"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
           "title": "我讓AI替我打電話，發現了什麼？",
           "link": "https://www.bbc.com/zhongwen/articles/c6m223ykzmn7o/trad",
           "date": "2026-12-21T00:20:43+00:00",
@@ -365,6 +493,20 @@
           ],
           "sources": [
             "BBC 中文"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+          "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo",
+          "date": "2026-12-21T00:12:22+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合"
+          ],
+          "sources": [
+            "BBC World"
           ],
           "source_count": 1,
           "observed_days": 1
@@ -402,6 +544,76 @@
           "observed_days": 1
         },
         {
+          "title": "Treasury yields hold steady as holiday-shortened week begins",
+          "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+          "date": "2026-12-21T08:41:15+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "财经"
+          ],
+          "sources": [
+            "CNBC"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "War, upsets and upheaval: Defining geopolitical moments of 2026",
+          "link": "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
+          "date": "2026-12-21T07:22:50+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "财经"
+          ],
+          "sources": [
+            "CNBC"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "Investors are betting on a bond bounce in 2027. Here's why",
+          "link": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
+          "date": "2026-12-21T06:00:01+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "财经"
+          ],
+          "sources": [
+            "CNBC"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "Controversial park homes fee could be scrapped",
+          "link": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo",
+          "date": "2026-12-21T05:59:06+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "财经"
+          ],
+          "sources": [
+            "BBC Business"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+          "link": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+          "date": "2026-12-21T05:04:04+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "财经"
+          ],
+          "sources": [
+            "CNBC"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
           "title": "Nvidia customer Megaspeed could face further action in Singapore",
           "link": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
           "date": "2026-12-21T02:02:34+00:00",
@@ -430,37 +642,23 @@
           "observed_days": 1
         },
         {
+          "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+          "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo",
+          "date": "2026-12-21T00:43:14+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "财经"
+          ],
+          "sources": [
+            "BBC Business"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
           "title": "SpaceX aborts Starship test flight due to fuel leak",
           "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
           "date": "2026-12-20T21:30:01+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "CNBC"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
-          "link": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
-          "date": "2026-12-20T18:18:29+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "CNBC"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-          "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-          "date": "2026-12-20T17:39:54+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
@@ -476,8 +674,8 @@
   },
   "month": {
     "start": "2026-12-01T00:00:00+08:00",
-    "end": "2026-12-21T02:12:20+00:00",
-    "total": 1985,
+    "end": "2026-12-21T09:00:03+00:00",
+    "total": 2011,
     "items": [
       {
         "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
@@ -898,6 +1096,21 @@
           "observed_days": 2
         },
         {
+          "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
+          "link": "https://words.filippo.io/yubikey-agent-pqc/",
+          "date": "2026-12-21T01:56:05+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News",
+            "Lobsters"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "Anthropic to block Claude from being used to pretrain new AI models",
           "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
           "date": "2026-12-20T18:19:02+00:00",
@@ -909,21 +1122,6 @@
           "sources": [
             "CNBC",
             "Hacker News"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "ty 1.0: an extremely fast Python type checker and language server",
-          "link": "https://astral.sh/blog/ty-1.0",
-          "date": "2026-12-01T16:55:20+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Hacker News",
-            "Lobsters"
           ],
           "source_count": 2,
           "observed_days": 1
