@@ -1,17 +1,33 @@
 {
-  "generated_at": "2026-12-20T22:28:04+00:00",
-  "updated": "2026-12-20T22:28:04+00:00",
+  "generated_at": "2026-12-21T02:12:20+00:00",
+  "updated": "2026-12-21T02:12:20+00:00",
   "timezone": "Asia/Singapore",
   "limit": 10,
   "week": {
     "start": "2026-12-21T00:00:00+08:00",
-    "end": "2026-12-20T22:28:04+00:00",
-    "total": 26,
+    "end": "2026-12-21T02:12:20+00:00",
+    "total": 42,
     "items": [
       {
-        "title": "[分享创造] 使用 rust 开发的极致压缩解压软件（HyperZip）",
-        "link": "https://www.v2ex.com/t/1266138",
-        "date": "2026-12-20T22:24:55+00:00",
+        "title": "Anthropic to block Claude from being used to pretrain new AI models",
+        "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+        "date": "2026-12-20T18:19:02+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发",
+          "财经"
+        ],
+        "sources": [
+          "CNBC",
+          "Hacker News"
+        ],
+        "source_count": 2,
+        "observed_days": 1
+      },
+      {
+        "title": "[分享发现] PIN 码是不是 Windows 上最脑残的设计",
+        "link": "https://www.v2ex.com/t/1266191",
+        "date": "2026-12-21T02:11:25+00:00",
         "date_is_observed": false,
         "categories": [
           "开发"
@@ -23,9 +39,9 @@
         "observed_days": 1
       },
       {
-        "title": "[推广] [产品自荐] XClaude 独享 VPS ¥238/月起，支持 Magpie 代理（Proxy）、网页版和桌面端，另有 Mac mini 租用",
-        "link": "https://www.v2ex.com/t/1266137",
-        "date": "2026-12-20T21:38:20+00:00",
+        "title": "[分享创造] 独立开发了一个本地免费工作台「班底 Bandy」：把 Codex / Claude Code 等 20+ CLI 拉进一个项目群，做审修闭环和 Worktree 并行赛马",
+        "link": "https://www.v2ex.com/t/1266190",
+        "date": "2026-12-21T02:10:17+00:00",
         "date_is_observed": false,
         "categories": [
           "开发"
@@ -37,9 +53,65 @@
         "observed_days": 1
       },
       {
-        "title": "SpaceX aborts test flight of Starship, largest rocket ever flown",
-        "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-        "date": "2026-12-20T21:30:01+00:00",
+        "title": "[生活] 各位的头发量和头发色还好吗？",
+        "link": "https://www.v2ex.com/t/1266189",
+        "date": "2026-12-21T02:09:44+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发"
+        ],
+        "sources": [
+          "V2EX"
+        ],
+        "source_count": 1,
+        "observed_days": 1
+      },
+      {
+        "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+        "date": "2026-12-21T02:08:49+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "科技"
+        ],
+        "sources": [
+          "The Verge"
+        ],
+        "source_count": 1,
+        "observed_days": 1
+      },
+      {
+        "title": "[分享发现] 支付宝红包又来了,xdm 快薅!",
+        "link": "https://www.v2ex.com/t/1266188",
+        "date": "2026-12-21T02:08:23+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发"
+        ],
+        "sources": [
+          "V2EX"
+        ],
+        "source_count": 1,
+        "observed_days": 1
+      },
+      {
+        "title": "[分享创造] 终于把一直想做东西做出来了！SuperNGP。能够管理多个 NGINX 的面板。",
+        "link": "https://www.v2ex.com/t/1266187",
+        "date": "2026-12-21T02:07:56+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发"
+        ],
+        "sources": [
+          "V2EX"
+        ],
+        "source_count": 1,
+        "observed_days": 1
+      },
+      {
+        "title": "Nvidia customer Megaspeed could face further action in Singapore",
+        "link": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+        "date": "2026-12-21T02:02:34+00:00",
         "date_is_observed": false,
         "categories": [
           "财经"
@@ -51,99 +123,29 @@
         "observed_days": 1
       },
       {
-        "title": "[Google] 打算从 Claude Code 主力换回 Antigravity CLI 了",
-        "link": "https://www.v2ex.com/t/1266136",
-        "date": "2026-12-20T21:26:38+00:00",
+        "title": "vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」",
+        "link": "https://www.ifanr.com/1702793",
+        "date": "2026-12-21T01:43:41+00:00",
         "date_is_observed": false,
         "categories": [
-          "开发"
+          "科技"
         ],
         "sources": [
-          "V2EX"
+          "爱范儿"
         ],
         "source_count": 1,
         "observed_days": 1
       },
       {
-        "title": "We have protobuf at home",
-        "link": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/",
-        "date": "2026-12-20T21:15:44+00:00",
+        "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+        "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+        "date": "2026-12-21T01:35:58+00:00",
         "date_is_observed": false,
         "categories": [
-          "开发"
+          "财经"
         ],
         "sources": [
-          "Lobsters"
-        ],
-        "source_count": 1,
-        "observed_days": 1
-      },
-      {
-        "title": "[分享创造] Unscreen 关停后，我做了一个免包月、免费无水印的在线 AI 视频去背景工具（支持透明 WebM / ProRes 4444）",
-        "link": "https://www.v2ex.com/t/1266135",
-        "date": "2026-12-20T21:10:13+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "开发"
-        ],
-        "sources": [
-          "V2EX"
-        ],
-        "source_count": 1,
-        "observed_days": 1
-      },
-      {
-        "title": "[推广] [产品自荐] XClaude 圣诞特价：Claude Code 独享 VPS 套餐 ¥238/月起，12 月 26 日截止",
-        "link": "https://www.v2ex.com/t/1266134",
-        "date": "2026-12-20T21:07:37+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "开发"
-        ],
-        "sources": [
-          "V2EX"
-        ],
-        "source_count": 1,
-        "observed_days": 1
-      },
-      {
-        "title": "An Unneccessary Number of Alphas",
-        "link": "https://thejpster.org.uk/blog/blog-2026-12-16/",
-        "date": "2026-12-20T21:04:16+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "开发"
-        ],
-        "sources": [
-          "Hacker News"
-        ],
-        "source_count": 1,
-        "observed_days": 1
-      },
-      {
-        "title": "Iskierka – programming language for synthetic data generation",
-        "link": "https://github.com/wojfil/iskierka",
-        "date": "2026-12-20T20:53:11+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "开发"
-        ],
-        "sources": [
-          "Hacker News"
-        ],
-        "source_count": 1,
-        "observed_days": 1
-      },
-      {
-        "title": "My Thoughts on the Rust Rewrite of Postgres",
-        "link": "https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres",
-        "date": "2026-12-20T20:12:35+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "开发"
-        ],
-        "sources": [
-          "Hacker News"
+          "CNBC"
         ],
         "source_count": 1,
         "observed_days": 1
@@ -152,9 +154,25 @@
     "by_category": {
       "开发": [
         {
-          "title": "[分享创造] 使用 rust 开发的极致压缩解压软件（HyperZip）",
-          "link": "https://www.v2ex.com/t/1266138",
-          "date": "2026-12-20T22:24:55+00:00",
+          "title": "Anthropic to block Claude from being used to pretrain new AI models",
+          "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+          "date": "2026-12-20T18:19:02+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发",
+            "财经"
+          ],
+          "sources": [
+            "CNBC",
+            "Hacker News"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
+          "title": "[分享发现] PIN 码是不是 Windows 上最脑残的设计",
+          "link": "https://www.v2ex.com/t/1266191",
+          "date": "2026-12-21T02:11:25+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -166,9 +184,9 @@
           "observed_days": 1
         },
         {
-          "title": "[推广] [产品自荐] XClaude 独享 VPS ¥238/月起，支持 Magpie 代理（Proxy）、网页版和桌面端，另有 Mac mini 租用",
-          "link": "https://www.v2ex.com/t/1266137",
-          "date": "2026-12-20T21:38:20+00:00",
+          "title": "[分享创造] 独立开发了一个本地免费工作台「班底 Bandy」：把 Codex / Claude Code 等 20+ CLI 拉进一个项目群，做审修闭环和 Worktree 并行赛马",
+          "link": "https://www.v2ex.com/t/1266190",
+          "date": "2026-12-21T02:10:17+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -180,9 +198,9 @@
           "observed_days": 1
         },
         {
-          "title": "[Google] 打算从 Claude Code 主力换回 Antigravity CLI 了",
-          "link": "https://www.v2ex.com/t/1266136",
-          "date": "2026-12-20T21:26:38+00:00",
+          "title": "[生活] 各位的头发量和头发色还好吗？",
+          "link": "https://www.v2ex.com/t/1266189",
+          "date": "2026-12-21T02:09:44+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -194,23 +212,9 @@
           "observed_days": 1
         },
         {
-          "title": "We have protobuf at home",
-          "link": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/",
-          "date": "2026-12-20T21:15:44+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Lobsters"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "[分享创造] Unscreen 关停后，我做了一个免包月、免费无水印的在线 AI 视频去背景工具（支持透明 WebM / ProRes 4444）",
-          "link": "https://www.v2ex.com/t/1266135",
-          "date": "2026-12-20T21:10:13+00:00",
+          "title": "[分享发现] 支付宝红包又来了,xdm 快薅!",
+          "link": "https://www.v2ex.com/t/1266188",
+          "date": "2026-12-21T02:08:23+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -222,9 +226,9 @@
           "observed_days": 1
         },
         {
-          "title": "[推广] [产品自荐] XClaude 圣诞特价：Claude Code 独享 VPS 套餐 ¥238/月起，12 月 26 日截止",
-          "link": "https://www.v2ex.com/t/1266134",
-          "date": "2026-12-20T21:07:37+00:00",
+          "title": "[分享创造] 终于把一直想做东西做出来了！SuperNGP。能够管理多个 NGINX 的面板。",
+          "link": "https://www.v2ex.com/t/1266187",
+          "date": "2026-12-21T02:07:56+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -236,9 +240,9 @@
           "observed_days": 1
         },
         {
-          "title": "An Unneccessary Number of Alphas",
-          "link": "https://thejpster.org.uk/blog/blog-2026-12-16/",
-          "date": "2026-12-20T21:04:16+00:00",
+          "title": "Anthropic's developer backlash has officially broken a GitHub record",
+          "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
+          "date": "2026-12-21T00:50:08+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -250,9 +254,9 @@
           "observed_days": 1
         },
         {
-          "title": "Iskierka – programming language for synthetic data generation",
-          "link": "https://github.com/wojfil/iskierka",
-          "date": "2026-12-20T20:53:11+00:00",
+          "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+          "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+          "date": "2026-12-21T00:41:17+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -264,9 +268,9 @@
           "observed_days": 1
         },
         {
-          "title": "My Thoughts on the Rust Rewrite of Postgres",
-          "link": "https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres",
-          "date": "2026-12-20T20:12:35+00:00",
+          "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+          "link": "https://news.ycombinator.com/item?id=50983558",
+          "date": "2026-12-21T00:30:04+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -278,9 +282,9 @@
           "observed_days": 1
         },
         {
-          "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
-          "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-          "date": "2026-12-20T19:52:05+00:00",
+          "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+          "link": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+          "date": "2026-12-21T00:22:16+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -292,7 +296,79 @@
           "observed_days": 1
         }
       ],
+      "科技": [
+        {
+          "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+          "date": "2026-12-21T02:08:49+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "The Verge"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」",
+          "link": "https://www.ifanr.com/1702793",
+          "date": "2026-12-21T01:43:41+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "爱范儿"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "早报｜Claude将拦截大模型预训练研究/OpenAI宣称证出千禧年难题/《沙丘3》取消中国首映礼",
+          "link": "https://www.ifanr.com/1702764",
+          "date": "2026-12-21T00:39:48+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "爱范儿"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
+          "link": "https://sspai.com/post/121121",
+          "date": "2026-12-20T23:11:40+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "少数派"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        }
+      ],
       "综合": [
+        {
+          "title": "我讓AI替我打電話，發現了什麼？",
+          "link": "https://www.bbc.com/zhongwen/articles/c6m223ykzmn7o/trad",
+          "date": "2026-12-21T00:20:43+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合"
+          ],
+          "sources": [
+            "BBC 中文"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
         {
           "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
           "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
@@ -310,9 +386,25 @@
       ],
       "财经": [
         {
-          "title": "SpaceX aborts test flight of Starship, largest rocket ever flown",
-          "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-          "date": "2026-12-20T21:30:01+00:00",
+          "title": "Anthropic to block Claude from being used to pretrain new AI models",
+          "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+          "date": "2026-12-20T18:19:02+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发",
+            "财经"
+          ],
+          "sources": [
+            "CNBC",
+            "Hacker News"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
+          "title": "Nvidia customer Megaspeed could face further action in Singapore",
+          "link": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+          "date": "2026-12-21T02:02:34+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
@@ -324,9 +416,23 @@
           "observed_days": 1
         },
         {
-          "title": "Anthropic to block Claude from being used to pretrain new AI models",
-          "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-          "date": "2026-12-20T18:19:02+00:00",
+          "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+          "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+          "date": "2026-12-21T01:35:58+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "财经"
+          ],
+          "sources": [
+            "CNBC"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "SpaceX aborts Starship test flight due to fuel leak",
+          "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+          "date": "2026-12-20T21:30:01+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
@@ -370,8 +476,8 @@
   },
   "month": {
     "start": "2026-12-01T00:00:00+08:00",
-    "end": "2026-12-20T22:28:04+00:00",
-    "total": 1969,
+    "end": "2026-12-21T02:12:20+00:00",
+    "total": 1985,
     "items": [
       {
         "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
@@ -792,6 +898,22 @@
           "observed_days": 2
         },
         {
+          "title": "Anthropic to block Claude from being used to pretrain new AI models",
+          "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+          "date": "2026-12-20T18:19:02+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发",
+            "财经"
+          ],
+          "sources": [
+            "CNBC",
+            "Hacker News"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "ty 1.0: an extremely fast Python type checker and language server",
           "link": "https://astral.sh/blog/ty-1.0",
           "date": "2026-12-01T16:55:20+00:00",
@@ -805,20 +927,6 @@
           ],
           "source_count": 2,
           "observed_days": 1
-        },
-        {
-          "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
-          "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
-          "date": "2026-12-04T00:08:05+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "阮一峰的网络日志"
-          ],
-          "source_count": 1,
-          "observed_days": 18
         }
       ],
       "科技": [
@@ -1317,6 +1425,22 @@
           "observed_days": 2
         },
         {
+          "title": "Anthropic to block Claude from being used to pretrain new AI models",
+          "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+          "date": "2026-12-20T18:19:02+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发",
+            "财经"
+          ],
+          "sources": [
+            "CNBC",
+            "Hacker News"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
           "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
           "date": "2026-12-17T21:20:29+00:00",
@@ -1400,22 +1524,6 @@
           "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
           "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
           "date": "2026-12-08T01:09:29+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-          "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo",
-          "date": "2026-12-07T21:16:30+00:00",
           "date_is_observed": false,
           "categories": [
             "综合",

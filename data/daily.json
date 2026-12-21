@@ -1,125 +1,124 @@
 {
-  "updated": "2026-12-20T22:28:04+00:00",
+  "updated": "2026-12-21T02:12:20+00:00",
   "leetcode": {
-    "date": "2026-12-20",
-    "id": "2104",
-    "title": "Sum of Subarray Ranges",
-    "titleEn": "Sum of Subarray Ranges",
-    "slug": "sum-of-subarray-ranges",
-    "difficulty": "Medium",
+    "date": "2026-12-21",
+    "id": "2060",
+    "title": "Check if an Original String Exists Given Two Encoded Strings",
+    "titleEn": "Check if an Original String Exists Given Two Encoded Strings",
+    "slug": "check-if-an-original-string-exists-given-two-encoded-strings",
+    "difficulty": "Hard",
     "tags": [
-      "Array",
-      "Stack",
-      "Monotonic Stack"
+      "String",
+      "Dynamic Programming"
     ],
-    "link": "https://leetcode.com/problems/sum-of-subarray-ranges/",
+    "link": "https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/",
     "source": "https://leetcode.com"
   },
   "english": {
-    "title": "In Memory of Theo Faiss",
-    "text": "In Memory of Theo Faiss is the name of two related 1921 reliefs by the English sculptor Edith Maryon. A close associate of Anthroposophical Society leader Rudolf Steiner, Maryon made the work to commemorate the seven-year-old Theo Faiss, who was killed by an overturned horse-drawn wagon in 1914. Faiss had been well liked by the community in Dornach, Switzerland—the centre of Steiner's spiritual movement and the place where the Society was building the Goetheanum, a structure designed by Steiner, as its headquarters. In the years afterwards, Steiner frequently invoked Faiss's death, terming it a voluntary sacrifice that enveloped the Goetheanum with a protective spiritual sheath.",
-    "words": 105,
-    "url": "https://en.wikipedia.org/wiki/In_Memory_of_Theo_Faiss",
-    "date": "2026-12-20",
+    "title": "Fredonian Rebellion",
+    "text": "The Fredonian Rebellion or Texan revolt of 1826 was the first attempt by Texans to secede from Mexico. The settlers, led by empresario Haden Edwards, declared independence from Mexican Texas and created the Republic of Fredonia near Nacogdoches. The short-lived republic encompassed the land the Mexican government had granted to Edwards in 1825 and included areas that had been previously settled. Edwards's actions soon alienated the established residents, and the increasing hostilities between them and settlers recruited by Edwards led Víctor Blanco of the Mexican government to revoke Edwards's contract.",
+    "words": 90,
+    "url": "https://en.wikipedia.org/wiki/Fredonian_Rebellion",
+    "date": "2026-12-21",
     "source": "Wikipedia 每日精选条目",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "video": {
-    "title": "Home Movie: 004701",
-    "creator": "",
+    "title": "Home Movie: Charles Edward Smith Collection: 000465",
+    "creator": "Charles Edward Smith",
     "year": "",
-    "url": "https://archive.org/download/201957_Home_Movie_004701/201957_Home_Movie_004701_master.intros.mp4",
-    "page": "https://archive.org/details/201957_Home_Movie_004701",
-    "date": "2026-12-20",
+    "url": "https://archive.org/download/204915_Smith_Collection_000465/204915_Smith_Collection_000465_master.intros.mp4",
+    "page": "https://archive.org/details/204915_Smith_Collection_000465",
+    "date": "2026-12-21",
     "source": "Internet Archive · Prelinger Archives",
     "license": "公有领域",
     "licenseUrl": "https://archive.org/details/prelinger"
   },
   "music": [
     {
-      "title": "phd in lovebeats",
-      "artist": "dr.groovemaker",
-      "url": "https://archive.org/download/pertin-nce_037/1-bananantyne-street.mp3",
-      "page": "https://archive.org/details/pertin-nce_037",
-      "license": "Creative Commons"
+      "title": "Give and Take",
+      "artist": "Down Team Up",
+      "url": "https://archive.org/download/Give_and_Take/01_april_to_august.mp3",
+      "page": "https://archive.org/details/Give_and_Take",
+      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/us/"
     },
     {
-      "title": "[MZ010] Radiomaniac: Syndrome",
-      "artist": "Radiomaniac",
-      "url": "https://archive.org/download/mz010_Radiomaniac/01_Endorphin.mp3",
-      "page": "https://archive.org/details/mz010_Radiomaniac",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
-    },
-    {
-      "title": "[nws.bpm0122] wunderground",
-      "artist": "mb3",
-      "url": "https://archive.org/download/nws.bpm0122/01%20Xupacabras%20en%20el%20Metro.mp3",
-      "page": "https://archive.org/details/nws.bpm0122",
-      "license": "Creative Commons"
-    },
-    {
-      "title": "Boy In Trouble - B.I.T. [onmp004]",
-      "artist": "Boy In Trouble",
-      "url": "https://archive.org/download/onmp004/1_BoyInTrouble_-_Visions.mp3",
-      "page": "https://archive.org/details/onmp004",
-      "license": "http://creativecommons.org/licenses/by-nc/3.0/"
-    },
-    {
-      "title": "[ORE051] MASCARAE - Traspasar La Noche",
-      "artist": "MASCARAE",
-      "url": "https://archive.org/download/ore051Mascarae-TraspasarLaNoche/Verona.mp3",
-      "page": "https://archive.org/details/ore051Mascarae-TraspasarLaNoche",
-      "license": "http://creativecommons.org/licenses/by-sa/3.0/"
-    },
-    {
-      "title": "[nws0212] netwaves 06.20: some oldies prt. 3",
-      "artist": "netwaves",
-      "url": "https://archive.org/download/nws212/01Window.mp3",
-      "page": "https://archive.org/details/nws212",
-      "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
-    },
-    {
-      "title": "nx2011-06",
-      "artist": "Miquel Parera Jaques",
-      "url": "https://archive.org/download/nx2011-06/nx2011-06_01.mp3",
-      "page": "https://archive.org/details/nx2011-06",
-      "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
-    },
-    {
-      "title": "Max Mashup-Some Like It Hot [onmp073]",
-      "artist": "Max Mashup",
-      "url": "https://archive.org/download/onmp073/1WhiteTrash.mp3",
-      "page": "https://archive.org/details/onmp073",
-      "license": "http://creativecommons.org/licenses/by-nc/3.0/"
-    },
-    {
-      "title": "[nws0273] netwaves 07.40: e-tronical stuff",
-      "artist": "netwaves",
-      "url": "https://archive.org/download/nws273/01%20Cockroach%20Races.mp3",
-      "page": "https://archive.org/details/nws273",
+      "title": "Hanetration - Torn Heat EP [2012]",
+      "artist": "Hanetration",
+      "url": "https://archive.org/download/Hanetration-TornHeatEp2012/Hanetration-TornHeatEp-01Jurassic.mp3",
+      "page": "https://archive.org/details/Hanetration-TornHeatEp2012",
       "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
     },
     {
-      "title": "Waking Life EP [mstk007]",
-      "artist": "Crypton",
-      "url": "https://archive.org/download/mstk007/a-Crypton_-_Sweet_Threat.mp3",
-      "page": "https://archive.org/details/mstk007",
-      "license": "http://creativecommons.org/licenses/by-nc-sa/2.5/"
+      "title": "Fantastic Swimmers Feat. Philip Palmer - Concerto Grosso #7",
+      "artist": "",
+      "url": "https://archive.org/download/HAZE388/FANTASTIC%20SWIMMERS%20feat.%20Philip%20Palmer%20-%20Part%201.mp3",
+      "page": "https://archive.org/details/HAZE388",
+      "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
     },
     {
-      "title": "[nws0503] netwaves 16.01: fallin' leaves",
-      "artist": "netwaves",
-      "url": "https://archive.org/download/nws0503/01%20Akimirka.mp3",
-      "page": "https://archive.org/details/nws0503",
-      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      "title": "Genre Party",
+      "artist": "Charles Rice Goff III",
+      "url": "https://archive.org/download/GenreParty/01AUniverseAlone.mp3",
+      "page": "https://archive.org/details/GenreParty",
+      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
     },
     {
-      "title": "[nws.bpm0049] fear of fake music",
-      "artist": "mb3",
-      "url": "https://archive.org/download/nws.bpm049/01%20a%20place%20i%20found%20and%20i%20forgot.mp3",
-      "page": "https://archive.org/details/nws.bpm049",
-      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      "title": "La boite tombe - AYATO, MESCALIBUR, KECAP TUYUL [hak218]",
+      "artist": "Ayato, Mescalibur, Kecap Tuyul",
+      "url": "https://archive.org/download/HAK218/1-crasseDeTympan.mp3",
+      "page": "https://archive.org/details/HAK218",
+      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
+    },
+    {
+      "title": "Tape Loop Improvisations: Volume Six, July 4th, 1987",
+      "artist": "Herd Of The Ether Space",
+      "url": "https://archive.org/download/HOTESTapeLoopImprovisationsVol6/01SnakefingerRip_vbr.mp3",
+      "page": "https://archive.org/details/HOTESTapeLoopImprovisationsVol6",
+      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
+    },
+    {
+      "title": "GOD0078 - V/A - Dedicated to Marrisa Marchant",
+      "artist": "K5k & Squee",
+      "url": "https://archive.org/download/GOD78/k5k.mp3",
+      "page": "https://archive.org/details/GOD78",
+      "license": "Creative Commons"
+    },
+    {
+      "title": "Geng Fruity Loops - Merdeka Tanah Airku 2010",
+      "artist": "",
+      "url": "https://archive.org/download/GengFruityLoops-MerdekaTanahAirku2010/SIDE_A_01%20-%20Taruma%20-%20Mengheningkan%20Cipta%20-%20T.%20Prawit.mp3",
+      "page": "https://archive.org/details/GengFruityLoops-MerdekaTanahAirku2010",
+      "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
+    },
+    {
+      "title": "Hell Garbage / Scrotum Elf - \"Split\"",
+      "artist": "Hell Garbage/Scrotum Elf",
+      "url": "https://archive.org/download/HellGarbageScrotumElf-split/01_hellGarbage-MorningGatorade.mp3",
+      "page": "https://archive.org/details/HellGarbageScrotumElf-split",
+      "license": "Creative Commons"
+    },
+    {
+      "title": "Happy Fokin People",
+      "artist": "Flying baba 747",
+      "url": "https://archive.org/download/HappyFokinpeople/0101.mp3",
+      "page": "https://archive.org/details/HappyFokinpeople",
+      "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
+    },
+    {
+      "title": "Quais du Polar [hak175]",
+      "artist": "Kid Parrot , Sarah Monn",
+      "url": "https://archive.org/download/HAK175/2308.mp3",
+      "page": "https://archive.org/details/HAK175",
+      "license": "http://creativecommons.org/licenses/by-nc-nd/2.0/fr/"
+    },
+    {
+      "title": "SKULL3 [hak119]",
+      "artist": "Denis Mac Carty, Anton Mobin",
+      "url": "https://archive.org/download/HAK119/2646.mp3",
+      "page": "https://archive.org/details/HAK119",
+      "license": "http://creativecommons.org/licenses/by-nc/2.0/fr/"
     }
   ]
 }
