@@ -1,58 +1,72 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-20T07:05:59.664107+00:00",
-  "attempted_at": "2026-12-20T07:05:59.664107+00:00",
+  "updated": "2026-12-21T07:54:19.336605+00:00",
+  "attempted_at": "2026-12-21T07:54:19.336605+00:00",
   "sources": [
     {
       "journal_id": "frontiers",
       "status": "ok",
-      "last_success": "2026-12-20T07:05:59.664107+00:00",
+      "last_success": "2026-12-21T07:54:19.336605+00:00",
       "errors": []
     },
     {
       "journal_id": "isprs",
       "status": "ok",
-      "last_success": "2026-12-20T07:05:59.664107+00:00",
+      "last_success": "2026-12-21T07:54:19.336605+00:00",
       "errors": []
     },
     {
       "journal_id": "jfr",
       "status": "ok",
-      "last_success": "2026-12-20T07:05:59.664107+00:00",
+      "last_success": "2026-12-21T07:54:19.336605+00:00",
       "errors": []
     },
     {
       "journal_id": "ral",
       "status": "ok",
-      "last_success": "2026-12-20T07:05:59.664107+00:00",
+      "last_success": "2026-12-21T07:54:19.336605+00:00",
       "errors": []
     },
     {
       "journal_id": "ras",
       "status": "ok",
-      "last_success": "2026-12-20T07:05:59.664107+00:00",
+      "last_success": "2026-12-21T07:54:19.336605+00:00",
       "errors": []
     },
     {
       "journal_id": "remote-sensing",
       "status": "ok",
-      "last_success": "2026-12-20T07:05:59.664107+00:00",
+      "last_success": "2026-12-21T07:54:19.336605+00:00",
       "errors": []
     },
     {
       "journal_id": "scientific-reports",
       "status": "ok",
-      "last_success": "2026-12-20T07:05:59.664107+00:00",
+      "last_success": "2026-12-21T07:54:19.336605+00:00",
       "errors": []
     },
     {
       "journal_id": "tro",
-      "status": "ok",
-      "last_success": "2026-12-20T07:05:59.664107+00:00",
-      "errors": []
+      "status": "partial",
+      "last_success": "2026-12-21T07:54:19.336605+00:00",
+      "errors": [
+        "avoidance: HTTPError 429"
+      ]
     }
   ],
   "papers": [
+    {
+      "id": "10.3390/rs18244416",
+      "title": "DSSF-Net: Dual-Stream Spatial–Spectral Feature Fusion Network for Hyperspectral LiDAR Point Cloud Classification",
+      "journal_id": "remote-sensing",
+      "published": "2026-12-19",
+      "topics": [
+        "point-cloud"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.3390/rs18244416",
+      "source": "crossref"
+    },
     {
       "id": "10.3390/rs18244393",
       "title": "Center-Enhanced Dual-View Collaborative Fusion Network for Hyperspectral and LiDAR Data Classification",
@@ -1304,18 +1318,6 @@
       ],
       "kind": "期刊论文",
       "url": "https://doi.org/10.3389/frobt.2026.1929636",
-      "source": "crossref"
-    },
-    {
-      "id": "10.3390/rs18223862",
-      "title": "Exploring Drivers of Structural Variability in Norway Spruce Stands Using Airborne LiDAR",
-      "journal_id": "remote-sensing",
-      "published": "2026-11-10",
-      "topics": [
-        "point-cloud"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.3390/rs18223862",
       "source": "crossref"
     },
     {
