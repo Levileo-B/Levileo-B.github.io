@@ -1,57 +1,61 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-21T07:54:19.336605+00:00",
-  "attempted_at": "2026-12-21T07:54:19.336605+00:00",
+  "updated": "2026-12-22T07:57:13.648643+00:00",
+  "attempted_at": "2026-12-22T07:57:13.648643+00:00",
   "sources": [
     {
       "journal_id": "frontiers",
       "status": "ok",
-      "last_success": "2026-12-21T07:54:19.336605+00:00",
+      "last_success": "2026-12-22T07:57:13.648643+00:00",
       "errors": []
     },
     {
       "journal_id": "isprs",
-      "status": "ok",
+      "status": "error",
       "last_success": "2026-12-21T07:54:19.336605+00:00",
-      "errors": []
+      "errors": [
+        "point-cloud: TimeoutError"
+      ]
     },
     {
       "journal_id": "jfr",
       "status": "ok",
-      "last_success": "2026-12-21T07:54:19.336605+00:00",
+      "last_success": "2026-12-22T07:57:13.648643+00:00",
       "errors": []
     },
     {
       "journal_id": "ral",
-      "status": "ok",
-      "last_success": "2026-12-21T07:54:19.336605+00:00",
-      "errors": []
+      "status": "partial",
+      "last_success": "2026-12-22T07:57:13.648643+00:00",
+      "errors": [
+        "navigation: TimeoutError"
+      ]
     },
     {
       "journal_id": "ras",
-      "status": "ok",
-      "last_success": "2026-12-21T07:54:19.336605+00:00",
-      "errors": []
+      "status": "partial",
+      "last_success": "2026-12-22T07:57:13.648643+00:00",
+      "errors": [
+        "avoidance: HTTPError 429"
+      ]
     },
     {
       "journal_id": "remote-sensing",
       "status": "ok",
-      "last_success": "2026-12-21T07:54:19.336605+00:00",
+      "last_success": "2026-12-22T07:57:13.648643+00:00",
       "errors": []
     },
     {
       "journal_id": "scientific-reports",
       "status": "ok",
-      "last_success": "2026-12-21T07:54:19.336605+00:00",
+      "last_success": "2026-12-22T07:57:13.648643+00:00",
       "errors": []
     },
     {
       "journal_id": "tro",
-      "status": "partial",
-      "last_success": "2026-12-21T07:54:19.336605+00:00",
-      "errors": [
-        "avoidance: HTTPError 429"
-      ]
+      "status": "ok",
+      "last_success": "2026-12-22T07:57:13.648643+00:00",
+      "errors": []
     }
   ],
   "papers": [
@@ -609,6 +613,18 @@
       ],
       "kind": "期刊论文",
       "url": "https://doi.org/10.1109/lra.2026.3741776",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1016/j.robot.2026.105905",
+      "title": "Crowd-Aware Robot Navigation in Narrow Corridors via Deep Reinforcement Learning with Enhanced Human–Obstacle Interaction Modeling",
+      "journal_id": "ras",
+      "published": "2026-12",
+      "topics": [
+        "navigation"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1016/j.robot.2026.105905",
       "source": "crossref"
     },
     {
@@ -1679,18 +1695,6 @@
       ],
       "kind": "期刊论文",
       "url": "https://doi.org/10.1016/j.robot.2026.105636",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1016/j.robot.2026.105635",
-      "title": "Resilient path planning for multi-UAV information collection within sensor networks",
-      "journal_id": "ras",
-      "published": "2026-11",
-      "topics": [
-        "avoidance"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1016/j.robot.2026.105635",
       "source": "crossref"
     },
     {
