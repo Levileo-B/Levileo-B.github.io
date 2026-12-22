@@ -1,110 +1,105 @@
 {
-  "updated": "2026-12-21T19:03:28+00:00",
+  "updated": "2026-12-22T01:29:43+00:00",
   "leetcode": {
-    "date": "2026-12-21",
-    "id": "2060",
-    "title": "Check if an Original String Exists Given Two Encoded Strings",
-    "titleEn": "Check if an Original String Exists Given Two Encoded Strings",
-    "slug": "check-if-an-original-string-exists-given-two-encoded-strings",
-    "difficulty": "Hard",
+    "date": "2026-12-22",
+    "id": "3545",
+    "title": "Minimum Deletions for At Most K Distinct Characters",
+    "titleEn": "Minimum Deletions for At Most K Distinct Characters",
+    "slug": "minimum-deletions-for-at-most-k-distinct-characters",
+    "difficulty": "Easy",
     "tags": [
+      "Hash Table",
       "String",
-      "Dynamic Programming"
+      "Greedy",
+      "Sorting"
     ],
-    "link": "https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/",
+    "link": "https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/",
     "source": "https://leetcode.com"
   },
   "english": {
-    "title": "Fredonian Rebellion",
-    "text": "The Fredonian Rebellion or Texan revolt of 1826 was the first attempt by Anglo-American settlers in Texas to secede from Mexico. The settlers, led by empresario Haden Edwards, declared independence from Mexican Texas and created the Republic of Fredonia near Nacogdoches. The short-lived republic encompassed the land the Mexican government had granted to Edwards in 1825 and included areas that had been previously settled. Edwards's actions soon alienated the established residents, and the increasing hostilities between them and settlers recruited by Edwards led Víctor Blanco of the Mexican government to revoke Edwards's contract.",
-    "words": 93,
-    "url": "https://en.wikipedia.org/wiki/Fredonian_Rebellion",
-    "date": "2026-12-21",
+    "title": "Title (song)",
+    "text": "\"Title\" is a song by American singer-songwriter Meghan Trainor from her 2014 debut extended play of the same name. She wrote the track with its producer, Kevin Kadish. Epic Records considered it for release as Trainor's second single but eventually decided on \"Lips Are Movin\" (2014). The song is in a doo-wop style with Caribbean influences. Lyrically, Trainor demands that her partner define their relationship more clearly and call her his girlfriend.",
+    "words": 72,
+    "url": "https://en.wikipedia.org/wiki/Title_(song)",
+    "date": "2026-12-22",
     "source": "Wikipedia 每日精选条目",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "video": {
-    "title": "[Television Public Service Announcements and Program Promos]",
-    "creator": "",
+    "title": "Schools to the South",
+    "creator": "Bryan (Julien)",
     "year": "",
-    "url": "https://archive.org/download/6213_Television_Public_Service_Announcements_and_Program_Promos_01_29_31_05/6213_Television_Public_Service_Announcements_and_Program_Promos_01_29_31_05.m4v",
-    "page": "https://archive.org/details/6213_Television_Public_Service_Announcements_and_Program_Promos_01_29_31_05",
-    "date": "2026-12-21",
+    "url": "https://archive.org/download/0372_Schools_to_the_South_03_25_07_20/0372_Schools_to_the_South_03_25_07_20.m4v",
+    "page": "https://archive.org/details/0372_Schools_to_the_South_03_25_07_20",
+    "date": "2026-12-22",
     "source": "Internet Archive · Prelinger Archives",
     "license": "公有领域",
     "licenseUrl": "https://archive.org/details/prelinger"
   },
   "music": [
     {
-      "title": "[TAN326] senselessness - SCHZ",
-      "artist": "Mad God",
-      "url": "https://archive.org/download/TAN326/SCHZ.mp3",
-      "page": "https://archive.org/details/TAN326",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+      "title": "WMRI - Sound Archives 2003-2006: CD10 - WMRemIx [USC-WR-1201.0001]",
+      "artist": "WMRI",
+      "url": "https://archive.org/download/wmri-sound-archives-2003-2006-wmremix/01.afterRaintechnoMix.mp3",
+      "page": "https://archive.org/details/wmri-sound-archives-2003-2006-wmremix",
+      "license": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
-      "title": "[TAN339] Nihilistic Delusion - Witchcraft",
-      "artist": "Mad God",
-      "url": "https://archive.org/download/TAN339/1.%20Witchcraft%20%28Part%201%29.mp3",
-      "page": "https://archive.org/details/TAN339",
+      "title": "Alkor - Describe Your Nature EP [kahvi189]",
+      "artist": "rubicante",
+      "url": "https://archive.org/download/kahvi189_Alkor_Describe_your_Nature_EP/kahvi189a_alkor-nothing_will_ever_be_yellow.mp3",
+      "page": "https://archive.org/details/kahvi189_Alkor_Describe_your_Nature_EP",
       "license": "http://creativecommons.org/licenses/by-nd/3.0/"
     },
     {
-      "title": "Tape Safe Anthology Vol.8",
+      "title": "DKR.058/v2.0 65 Millions Years Ago",
+      "artist": "La Machine de la Mort",
+      "url": "https://archive.org/download/65-millions-years-ago_202611/01%20-%20The%20G.W.Ent.%20Opening.mp3",
+      "page": "https://archive.org/details/65-millions-years-ago_202611",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "title": "The Dogs Side A",
+      "artist": "Brain",
+      "url": "https://archive.org/download/TheDogsSideA/01OrnamentsOrnaments.mp3",
+      "page": "https://archive.org/details/TheDogsSideA",
+      "license": "http://creativecommons.org/licenses/by-nc/3.0/"
+    },
+    {
+      "title": "WMRI - Moon Events [USC-WR-1208.0084]",
+      "artist": "WMRI",
+      "url": "https://archive.org/download/wmri-moon-events/01.Images%20of%20Light%20and%20Dark.mp3",
+      "page": "https://archive.org/details/wmri-moon-events",
+      "license": "http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "title": "Brian Science - Plastic Prison EP [USR-018]",
+      "artist": "Brian Science",
+      "url": "https://archive.org/download/USR-018/1_Crt_Pop.mp3",
+      "page": "https://archive.org/details/USR-018",
+      "license": "http://creativecommons.org/licenses/by/2.5/"
+    },
+    {
+      "title": "Meat Force - Teenage Barfbag",
       "artist": "",
-      "url": "https://archive.org/download/TapeSafeAnthologyVol.8/01SideFrame.mp3",
-      "page": "https://archive.org/details/TapeSafeAnthologyVol.8",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
-    },
-    {
-      "title": "The Wounded Meadow - Celestial Silence EP",
-      "artist": "Johan Levin, Daniel Nilsson, Fredrik Rydberg, Lars TÃ¤ngmark",
-      "url": "https://archive.org/download/TheWoundedMeadow-CelestialSilenceEp_493/TheWoundedMeadow-CelestialSilenceEp-01-CelestialSilence.mp3",
-      "page": "https://archive.org/details/TheWoundedMeadow-CelestialSilenceEp_493",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/2.5/se/"
-    },
-    {
-      "title": "[TFN096] GAAD - Shit Factory",
-      "artist": "GAAD",
-      "url": "https://archive.org/download/TFN096/01Gaad-ShitForBreakfast.mp3",
-      "page": "https://archive.org/details/TFN096",
-      "license": "http://creativecommons.org/licenses/by-sa/3.0/us/"
-    },
-    {
-      "title": "Street Risen Wire",
-      "artist": "Rezo Glonti",
-      "url": "https://archive.org/download/StreetRisenWire/atdl067_rezo_glonti_01.mp3",
-      "page": "https://archive.org/details/StreetRisenWire",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/pl/"
-    },
-    {
-      "title": "[TAN334] Failure - NGC 2024",
-      "artist": "A",
-      "url": "https://archive.org/download/TAN334_2/Untitled.mp3",
-      "page": "https://archive.org/details/TAN334_2",
+      "url": "https://archive.org/download/TeenageBarfbag/Teenage%20Barfbag.mp3",
+      "page": "https://archive.org/details/TeenageBarfbag",
       "license": "Creative Commons"
     },
     {
-      "title": "VA - Living Objects",
+      "title": "The Xmas E.P. (BKT003)",
+      "artist": "Big Kitten and Rukimon",
+      "url": "https://archive.org/download/TheXmasE.p/01XmasParty_BigKitten.mp3",
+      "page": "https://archive.org/details/TheXmasE.p",
+      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
+    },
+    {
+      "title": "Símio Superior - Como na Rádio [tube033]",
       "artist": "",
-      "url": "https://archive.org/download/VA-Living_Objects/01-Aka%20bondage%20-%20Etude%20pour%20Cocuphone%20op.%204.5.mp3",
-      "page": "https://archive.org/details/VA-Living_Objects",
-      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
-    },
-    {
-      "title": "(UT 7) Gang Stalker - Opportunity Knocks",
-      "artist": "Gang Stalker",
-      "url": "https://archive.org/download/UT7_Opportunity_Knocks/01%20Opportunity.mp3",
-      "page": "https://archive.org/details/UT7_Opportunity_Knocks",
-      "license": "http://creativecommons.org/licenses/by/4.0/"
-    },
-    {
-      "title": "The Homeless XMas Parade",
-      "artist": "Gypsy",
-      "url": "https://archive.org/download/TheHomelessXMasParade/EverDecreasingCirclesOfHope.mp3",
-      "page": "https://archive.org/details/TheHomelessXMasParade",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+      "url": "https://archive.org/download/tube033/tube033-01-simio_superior_-_2.mp3",
+      "page": "https://archive.org/details/tube033",
+      "license": "Creative Commons"
     },
     {
       "title": "TFR20 - My Friend the Dead Tree - Agateophobia",
@@ -114,11 +109,18 @@
       "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
     },
     {
-      "title": "The past present and future of staalplaat",
-      "artist": "Radio On",
-      "url": "https://archive.org/download/ThePastPresentAndFutureOfStaalplaat/001-staalplaatInterview.mp3",
-      "page": "https://archive.org/details/ThePastPresentAndFutureOfStaalplaat",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/nl/"
+      "title": "Radio Show - Morality",
+      "artist": "Salon Bruit",
+      "url": "https://archive.org/download/SalonBruitSuperSonicRadioShow_07.09.11_amoebazoid__joke/2011-09-06_bootlab.mp3",
+      "page": "https://archive.org/details/SalonBruitSuperSonicRadioShow_07.09.11_amoebazoid__joke",
+      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
+    },
+    {
+      "title": "The Outer Channel - Ep 4001 - Concerning Video Games",
+      "artist": "",
+      "url": "https://archive.org/download/TheOuterChannel-Ep4001-ConcerningVideoGames/04-TheOuterChannel-Ep4001-ConcerningVideoGames.mp3",
+      "page": "https://archive.org/details/TheOuterChannel-Ep4001-ConcerningVideoGames",
+      "license": "Creative Commons"
     }
   ]
 }
