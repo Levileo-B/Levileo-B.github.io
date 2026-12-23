@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T22:01:45+00:00",
-  "updated": "2026-12-22T22:01:45+00:00",
+  "generated_at": "2026-12-23T02:26:54+00:00",
+  "updated": "2026-12-23T02:26:54+00:00",
   "timezone": "Asia/Singapore",
   "limit": 10,
   "week": {
     "start": "2026-12-21T00:00:00+08:00",
-    "end": "2026-12-22T22:01:45+00:00",
-    "total": 286,
+    "end": "2026-12-23T02:26:54+00:00",
+    "total": 313,
     "items": [
       {
         "title": "China and EU criticise US move to restrict AI chip exports",
@@ -201,6 +201,34 @@
           "observed_days": 2
         },
         {
+          "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+          "link": "https://www.qbitai.com/2026/12/518900.html",
+          "date": "2026-12-23T00:07:51+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "AI"
+          ],
+          "sources": [
+            "量子位"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
+          "link": "https://www.qbitai.com/2026/12/518892.html",
+          "date": "2026-12-22T23:38:47+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "AI"
+          ],
+          "sources": [
+            "量子位"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
           "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
           "link": "https://www.qbitai.com/2026/12/518871.html",
           "date": "2026-12-22T14:06:26+00:00",
@@ -266,34 +294,6 @@
           ],
           "sources": [
             "MIT Technology Review"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "MIT Technology Review’s most popular stories of 2026",
-          "link": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
-          "date": "2026-12-22T10:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "MIT Technology Review"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "腾势Z9S预售，迪迪虾也要上车了",
-          "link": "https://www.qbitai.com/2026/12/518830.html",
-          "date": "2026-12-22T09:50:34+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "量子位"
           ],
           "source_count": 1,
           "observed_days": 1
@@ -402,43 +402,43 @@
           "observed_days": 2
         },
         {
-          "title": "The NSF wants to fast-track PhDs",
-          "link": "https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12",
-          "date": "2026-12-22T21:34:35+00:00",
+          "title": "[推广] 「我享云」机场代理，国内专线性价机场，免费试用",
+          "link": "https://www.v2ex.com/t/1266859",
+          "date": "2026-12-23T02:25:02+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
           ],
           "sources": [
-            "Hacker News"
+            "V2EX"
           ],
           "source_count": 1,
           "observed_days": 1
         },
         {
-          "title": "Making AI represent knowledge more accurately using less space",
-          "link": "https://arxiv.org/abs/2612.32595",
-          "date": "2026-12-22T21:20:14+00:00",
+          "title": "[推广] [HyperAPI 中转站]的老友们来领鸡蛋了，评论留 ID，送$15 体验额度",
+          "link": "https://www.v2ex.com/t/1266858",
+          "date": "2026-12-23T02:22:33+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
           ],
           "sources": [
-            "Hacker News"
+            "V2EX"
           ],
           "source_count": 1,
           "observed_days": 1
         },
         {
-          "title": "BookedOS: Community Driven Android E-Ink Experience",
-          "link": "https://bookedos.dev/",
-          "date": "2026-12-22T21:10:59+00:00",
+          "title": "[问与答] 今年你换手机了吗？",
+          "link": "https://www.v2ex.com/t/1266857",
+          "date": "2026-12-23T02:20:25+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
           ],
           "sources": [
-            "Hacker News"
+            "V2EX"
           ],
           "source_count": 1,
           "observed_days": 1
@@ -1026,8 +1026,8 @@
   },
   "month": {
     "start": "2026-12-01T00:00:00+08:00",
-    "end": "2026-12-22T22:01:45+00:00",
-    "total": 2229,
+    "end": "2026-12-23T02:26:54+00:00",
+    "total": 2256,
     "items": [
       {
         "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
