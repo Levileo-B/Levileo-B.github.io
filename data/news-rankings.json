@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T17:23:42+00:00",
-  "updated": "2026-12-23T17:23:42+00:00",
+  "generated_at": "2026-12-23T23:02:18+00:00",
+  "updated": "2026-12-23T23:02:18+00:00",
   "timezone": "Asia/Singapore",
   "limit": 10,
   "week": {
     "start": "2026-12-21T00:00:00+08:00",
-    "end": "2026-12-23T17:23:42+00:00",
-    "total": 404,
+    "end": "2026-12-23T23:02:18+00:00",
+    "total": 433,
     "items": [
       {
         "title": "China and EU criticise US move to restrict AI chip exports",
@@ -38,6 +38,21 @@
         ],
         "source_count": 2,
         "observed_days": 2
+      },
+      {
+        "title": "The Shellvetica Font Operating System",
+        "link": "https://eieio.games/shellvetica/",
+        "date": "2026-12-23T17:13:48+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发"
+        ],
+        "sources": [
+          "Hacker News",
+          "Lobsters"
+        ],
+        "source_count": 2,
+        "observed_days": 1
       },
       {
         "title": "Anthropic's internal AI agents could cheat safety controls, report says",
@@ -142,20 +157,6 @@
         ],
         "source_count": 1,
         "observed_days": 3
-      },
-      {
-        "title": "This astrophysicist’s techniques could reveal the very first stars",
-        "link": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
-        "date": "2026-12-23T10:00:00+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "AI"
-        ],
-        "sources": [
-          "MIT Technology Review"
-        ],
-        "source_count": 1,
-        "observed_days": 2
       }
     ],
     "by_category": {
@@ -318,6 +319,21 @@
           "observed_days": 2
         },
         {
+          "title": "The Shellvetica Font Operating System",
+          "link": "https://eieio.games/shellvetica/",
+          "date": "2026-12-23T17:13:48+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News",
+            "Lobsters"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "Anthropic to block Claude from being used to pretrain new AI models",
           "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
           "date": "2026-12-20T18:19:02+00:00",
@@ -421,20 +437,6 @@
           "title": "The Death of Flash",
           "link": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/",
           "date": "2026-12-21T23:11:01+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Lobsters"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "We have protobuf at home",
-          "link": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/",
-          "date": "2026-12-20T21:15:44+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -660,6 +662,34 @@
           "observed_days": 2
         },
         {
+          "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
+          "date": "2026-12-23T17:09:57+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科研"
+          ],
+          "sources": [
+            "ScienceDaily"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
+          "date": "2026-12-23T11:51:31+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科研"
+          ],
+          "sources": [
+            "ScienceDaily"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
           "title": "Ancient teeth in southern China are from an unresolved hominin lineage",
           "link": "https://www.nature.com/articles/d41586-026-03609-8",
           "date": "2026-12-23T00:00:00+00:00",
@@ -690,34 +720,6 @@
         {
           "title": "Robotic telesurgery brings surgical expertise across continents",
           "link": "https://www.nature.com/articles/d41586-026-03946-8",
-          "date": "2026-12-23T00:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "Nature"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
-          "link": "https://www.nature.com/articles/d41586-026-04157-x",
-          "date": "2026-12-23T00:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "Nature"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Defective human somitogenesis in the absence of <i>HOX</i> genes",
-          "link": "https://www.nature.com/articles/s41586-026-11564-7",
           "date": "2026-12-23T00:00:00+00:00",
           "date_is_observed": false,
           "categories": [
@@ -1032,8 +1034,8 @@
   },
   "month": {
     "start": "2026-12-01T00:00:00+08:00",
-    "end": "2026-12-23T17:23:42+00:00",
-    "total": 2347,
+    "end": "2026-12-23T23:02:18+00:00",
+    "total": 2376,
     "items": [
       {
         "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
@@ -1470,17 +1472,16 @@
           "observed_days": 2
         },
         {
-          "title": "Anthropic to block Claude from being used to pretrain new AI models",
-          "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-          "date": "2026-12-20T18:19:02+00:00",
+          "title": "The Shellvetica Font Operating System",
+          "link": "https://eieio.games/shellvetica/",
+          "date": "2026-12-23T17:13:48+00:00",
           "date_is_observed": false,
           "categories": [
-            "开发",
-            "财经"
+            "开发"
           ],
           "sources": [
-            "CNBC",
-            "Hacker News"
+            "Hacker News",
+            "Lobsters"
           ],
           "source_count": 2,
           "observed_days": 1
