@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T18:49:09+00:00",
-  "updated": "2026-12-24T18:49:09+00:00",
+  "generated_at": "2026-12-24T23:29:48+00:00",
+  "updated": "2026-12-24T23:29:48+00:00",
   "timezone": "Asia/Singapore",
   "limit": 10,
   "week": {
     "start": "2026-12-21T00:00:00+08:00",
-    "end": "2026-12-24T18:49:09+00:00",
-    "total": 529,
+    "end": "2026-12-24T23:29:48+00:00",
+    "total": 544,
     "items": [
       {
         "title": "US and China agree to extend trade truce by six months",
@@ -69,6 +69,22 @@
         ],
         "source_count": 2,
         "observed_days": 2
+      },
+      {
+        "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+        "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
+        "date": "2026-12-24T19:16:27+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "综合",
+          "财经"
+        ],
+        "sources": [
+          "BBC Business",
+          "BBC World"
+        ],
+        "source_count": 2,
+        "observed_days": 1
       },
       {
         "title": "Sale of Meta smart glasses banned in Netherlands",
@@ -137,22 +153,6 @@
         "title": "Anthropic's internal AI agents could cheat safety controls, report says",
         "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
         "date": "2026-12-23T12:36:17+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "综合",
-          "财经"
-        ],
-        "sources": [
-          "BBC Business",
-          "BBC World"
-        ],
-        "source_count": 2,
-        "observed_days": 1
-      },
-      {
-        "title": "China vows measures against US laws to restrict AI chip exports",
-        "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
-        "date": "2026-12-21T15:54:41+00:00",
         "date_is_observed": false,
         "categories": [
           "综合",
@@ -778,6 +778,22 @@
           "observed_days": 2
         },
         {
+          "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+          "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
+          "date": "2026-12-24T19:16:27+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "Sale of Meta smart glasses banned in Netherlands",
           "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
           "date": "2026-12-24T16:40:54+00:00",
@@ -882,20 +898,6 @@
           ],
           "source_count": 1,
           "observed_days": 2
-        },
-        {
-          "title": "新加坡快速公路爆追截 警察擊斃巴士司機",
-          "link": "https://www.bbc.com/zhongwen/articles/cmwyyx38r314o/trad",
-          "date": "2026-12-24T06:00:28+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合"
-          ],
-          "sources": [
-            "BBC 中文"
-          ],
-          "source_count": 1,
-          "observed_days": 2
         }
       ],
       "财经": [
@@ -930,6 +932,22 @@
           ],
           "source_count": 2,
           "observed_days": 2
+        },
+        {
+          "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+          "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
+          "date": "2026-12-24T19:16:27+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
         },
         {
           "title": "Sale of Meta smart glasses banned in Netherlands",
@@ -1038,28 +1056,14 @@
           ],
           "source_count": 1,
           "observed_days": 2
-        },
-        {
-          "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-          "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-          "date": "2026-12-23T22:19:53+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "CNBC"
-          ],
-          "source_count": 1,
-          "observed_days": 2
         }
       ]
     }
   },
   "month": {
     "start": "2026-12-01T00:00:00+08:00",
-    "end": "2026-12-24T18:49:09+00:00",
-    "total": 2472,
+    "end": "2026-12-24T23:29:48+00:00",
+    "total": 2487,
     "items": [
       {
         "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
@@ -1879,6 +1883,22 @@
           "observed_days": 2
         },
         {
+          "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+          "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
+          "date": "2026-12-24T19:16:27+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "Sale of Meta smart glasses banned in Netherlands",
           "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
           "date": "2026-12-24T16:40:54+00:00",
@@ -1930,22 +1950,6 @@
           "title": "China vows measures against US laws to restrict AI chip exports",
           "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
           "date": "2026-12-21T15:54:41+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-          "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
-          "date": "2026-12-17T21:20:29+00:00",
           "date_is_observed": false,
           "categories": [
             "综合",
@@ -2041,6 +2045,22 @@
           "observed_days": 2
         },
         {
+          "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+          "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
+          "date": "2026-12-24T19:16:27+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "Sale of Meta smart glasses banned in Netherlands",
           "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
           "date": "2026-12-24T16:40:54+00:00",
@@ -2100,22 +2120,6 @@
           "sources": [
             "BBC Business",
             "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "Anthropic to block Claude from being used to pretrain new AI models",
-          "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-          "date": "2026-12-20T18:19:02+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发",
-            "财经"
-          ],
-          "sources": [
-            "CNBC",
-            "Hacker News"
           ],
           "source_count": 2,
           "observed_days": 1
