@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T03:20:26+00:00",
-  "updated": "2026-12-24T03:20:26+00:00",
+  "generated_at": "2026-12-24T11:33:55+00:00",
+  "updated": "2026-12-24T11:33:55+00:00",
   "timezone": "Asia/Singapore",
   "limit": 10,
   "week": {
     "start": "2026-12-21T00:00:00+08:00",
-    "end": "2026-12-24T03:20:26+00:00",
-    "total": 454,
+    "end": "2026-12-24T11:33:55+00:00",
+    "total": 493,
     "items": [
       {
         "title": "China and EU criticise US move to restrict AI chip exports",
@@ -40,6 +40,22 @@
         "observed_days": 2
       },
       {
+        "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+        "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo",
+        "date": "2026-12-24T03:20:17+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "综合",
+          "财经"
+        ],
+        "sources": [
+          "BBC Business",
+          "BBC World"
+        ],
+        "source_count": 2,
+        "observed_days": 1
+      },
+      {
         "title": "US and China agree to extend trade truce by six months",
         "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
         "date": "2026-12-24T00:39:29+00:00",
@@ -51,6 +67,22 @@
         "sources": [
           "BBC Business",
           "BBC World"
+        ],
+        "source_count": 2,
+        "observed_days": 1
+      },
+      {
+        "title": "Hundreds of papers include randomly generated data (follow-up)",
+        "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+        "date": "2026-12-23T17:50:51+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发",
+          "科技"
+        ],
+        "sources": [
+          "Ars Technica",
+          "Lobsters"
         ],
         "source_count": 2,
         "observed_days": 1
@@ -128,34 +160,6 @@
         ],
         "sources": [
           "GitHub Blog"
-        ],
-        "source_count": 1,
-        "observed_days": 3
-      },
-      {
-        "title": "These are the Copilot skills GitHub employees use every day",
-        "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
-        "date": "2026-12-21T16:00:00+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "开发"
-        ],
-        "sources": [
-          "GitHub Blog"
-        ],
-        "source_count": 1,
-        "observed_days": 3
-      },
-      {
-        "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-        "date": "2026-12-21T08:45:11+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "科研"
-        ],
-        "sources": [
-          "ScienceDaily"
         ],
         "source_count": 1,
         "observed_days": 3
@@ -262,9 +266,9 @@
           "observed_days": 2
         },
         {
-          "title": "The problem with crop-based jet fuel",
-          "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
-          "date": "2026-12-23T17:00:00+00:00",
+          "title": "AI is giving people an extreme case of future shock",
+          "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+          "date": "2026-12-24T10:00:00+00:00",
           "date_is_observed": false,
           "categories": [
             "AI"
@@ -276,29 +280,29 @@
           "observed_days": 1
         },
         {
-          "title": "See the data behind our investigation of deaths at the border",
-          "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-          "date": "2026-12-23T17:00:00+00:00",
+          "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+          "link": "https://www.qbitai.com/2026/12/519324.html",
+          "date": "2026-12-24T09:46:28+00:00",
           "date_is_observed": false,
           "categories": [
             "AI"
           ],
           "sources": [
-            "MIT Technology Review"
+            "量子位"
           ],
           "source_count": 1,
           "observed_days": 1
         },
         {
-          "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-          "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-          "date": "2026-12-23T17:00:00+00:00",
+          "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+          "link": "https://www.qbitai.com/2026/12/519301.html",
+          "date": "2026-12-24T09:07:01+00:00",
           "date_is_observed": false,
           "categories": [
             "AI"
           ],
           "sources": [
-            "MIT Technology Review"
+            "量子位"
           ],
           "source_count": 1,
           "observed_days": 1
@@ -319,6 +323,22 @@
           ],
           "source_count": 2,
           "observed_days": 2
+        },
+        {
+          "title": "Hundreds of papers include randomly generated data (follow-up)",
+          "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+          "date": "2026-12-23T17:50:51+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发",
+            "科技"
+          ],
+          "sources": [
+            "Ars Technica",
+            "Lobsters"
+          ],
+          "source_count": 2,
+          "observed_days": 1
         },
         {
           "title": "The Shellvetica Font Operating System",
@@ -434,23 +454,25 @@
           ],
           "source_count": 1,
           "observed_days": 2
-        },
-        {
-          "title": "The Death of Flash",
-          "link": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/",
-          "date": "2026-12-21T23:11:01+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Lobsters"
-          ],
-          "source_count": 1,
-          "observed_days": 2
         }
       ],
       "科技": [
+        {
+          "title": "Hundreds of papers include randomly generated data (follow-up)",
+          "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+          "date": "2026-12-23T17:50:51+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发",
+            "科技"
+          ],
+          "sources": [
+            "Ars Technica",
+            "Lobsters"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
         {
           "title": "法官裁决索尼无需向 PS5 买家退还关税",
           "link": "https://www.solidot.org/story?sid=86239",
@@ -567,20 +589,6 @@
           "title": "派早报：《塞尔达传说》真人电影预告公布等",
           "link": "https://sspai.com/post/121293",
           "date": "2026-12-23T00:18:43+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "少数派"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
-          "link": "https://sspai.com/post/121233",
-          "date": "2026-12-22T09:03:00+00:00",
           "date_is_observed": false,
           "categories": [
             "科技"
@@ -752,6 +760,22 @@
           "observed_days": 2
         },
         {
+          "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+          "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo",
+          "date": "2026-12-24T03:20:17+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "US and China agree to extend trade truce by six months",
           "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
           "date": "2026-12-24T00:39:29+00:00",
@@ -868,20 +892,6 @@
           ],
           "source_count": 1,
           "observed_days": 2
-        },
-        {
-          "title": "黎智英住院消息傳出後 英國要求中國放人",
-          "link": "https://www.bbc.com/zhongwen/articles/cmrll8166ez2o/trad",
-          "date": "2026-12-23T04:53:27+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合"
-          ],
-          "sources": [
-            "BBC 中文"
-          ],
-          "source_count": 1,
-          "observed_days": 2
         }
       ],
       "财经": [
@@ -900,6 +910,22 @@
           ],
           "source_count": 2,
           "observed_days": 2
+        },
+        {
+          "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+          "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo",
+          "date": "2026-12-24T03:20:17+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
         },
         {
           "title": "US and China agree to extend trade truce by six months",
@@ -1020,28 +1046,14 @@
           ],
           "source_count": 1,
           "observed_days": 2
-        },
-        {
-          "title": "UK government borrows less than expected in November",
-          "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o",
-          "date": "2026-12-22T08:12:50+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "BBC Business"
-          ],
-          "source_count": 1,
-          "observed_days": 2
         }
       ]
     }
   },
   "month": {
     "start": "2026-12-01T00:00:00+08:00",
-    "end": "2026-12-24T03:20:26+00:00",
-    "total": 2397,
+    "end": "2026-12-24T11:33:55+00:00",
+    "total": 2436,
     "items": [
       {
         "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
@@ -1478,15 +1490,16 @@
           "observed_days": 2
         },
         {
-          "title": "The Shellvetica Font Operating System",
-          "link": "https://eieio.games/shellvetica/",
-          "date": "2026-12-23T17:13:48+00:00",
+          "title": "Hundreds of papers include randomly generated data (follow-up)",
+          "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+          "date": "2026-12-23T17:50:51+00:00",
           "date_is_observed": false,
           "categories": [
-            "开发"
+            "开发",
+            "科技"
           ],
           "sources": [
-            "Hacker News",
+            "Ars Technica",
             "Lobsters"
           ],
           "source_count": 2,
@@ -1494,6 +1507,22 @@
         }
       ],
       "科技": [
+        {
+          "title": "Hundreds of papers include randomly generated data (follow-up)",
+          "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+          "date": "2026-12-23T17:50:51+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发",
+            "科技"
+          ],
+          "sources": [
+            "Ars Technica",
+            "Lobsters"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
         {
           "title": "派评 | 近期值得关注的 App",
           "link": "https://sspai.com/post/120157",
@@ -1610,20 +1639,6 @@
           "title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
           "link": "https://www.ifanr.com/1702719",
           "date": "2026-12-19T01:49:53+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "爱范儿"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线",
-          "link": "https://www.ifanr.com/1702691",
-          "date": "2026-12-19T00:50:02+00:00",
           "date_is_observed": false,
           "categories": [
             "科技"
@@ -1843,6 +1858,22 @@
           "observed_days": 2
         },
         {
+          "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+          "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo",
+          "date": "2026-12-24T03:20:17+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "US and China agree to extend trade truce by six months",
           "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
           "date": "2026-12-24T00:39:29+00:00",
@@ -1910,22 +1941,6 @@
           "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
           "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
           "date": "2026-12-09T21:02:37+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-          "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
-          "date": "2026-12-09T09:49:37+00:00",
           "date_is_observed": false,
           "categories": [
             "综合",
@@ -2005,6 +2020,22 @@
           "observed_days": 2
         },
         {
+          "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+          "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo",
+          "date": "2026-12-24T03:20:17+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "US and China agree to extend trade truce by six months",
           "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
           "date": "2026-12-24T00:39:29+00:00",
@@ -2072,22 +2103,6 @@
           "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
           "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
           "date": "2026-12-17T21:20:29+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-          "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
-          "date": "2026-12-09T21:02:37+00:00",
           "date_is_observed": false,
           "categories": [
             "综合",
