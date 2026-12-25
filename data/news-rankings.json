@@ -1,17 +1,49 @@
 {
-  "generated_at": "2026-12-25T13:55:13+00:00",
-  "updated": "2026-12-25T13:55:13+00:00",
+  "generated_at": "2026-12-25T19:53:35+00:00",
+  "updated": "2026-12-25T19:53:35+00:00",
   "timezone": "Asia/Singapore",
   "limit": 10,
   "week": {
     "start": "2026-12-21T00:00:00+08:00",
-    "end": "2026-12-25T13:55:13+00:00",
-    "total": 605,
+    "end": "2026-12-25T19:53:35+00:00",
+    "total": 624,
     "items": [
       {
         "title": "US and China agree to extend trade truce by six months",
         "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
         "date": "2026-12-24T00:39:29+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "综合",
+          "财经"
+        ],
+        "sources": [
+          "BBC Business",
+          "BBC World"
+        ],
+        "source_count": 2,
+        "observed_days": 3
+      },
+      {
+        "title": "Demand for cash jumps in Canada after cyber-attack warning",
+        "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
+        "date": "2026-12-24T19:16:27+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "综合",
+          "财经"
+        ],
+        "sources": [
+          "BBC Business",
+          "BBC World"
+        ],
+        "source_count": 2,
+        "observed_days": 2
+      },
+      {
+        "title": "Sale of Meta smart glasses banned in Netherlands",
+        "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+        "date": "2026-12-24T16:40:54+00:00",
         "date_is_observed": false,
         "categories": [
           "综合",
@@ -69,38 +101,6 @@
         ],
         "source_count": 2,
         "observed_days": 2
-      },
-      {
-        "title": "Demand for cash jumps in Canada after cyber-attack warning",
-        "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
-        "date": "2026-12-24T19:16:27+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "综合",
-          "财经"
-        ],
-        "sources": [
-          "BBC Business",
-          "BBC World"
-        ],
-        "source_count": 2,
-        "observed_days": 1
-      },
-      {
-        "title": "Sale of Meta smart glasses banned in Netherlands",
-        "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
-        "date": "2026-12-24T16:40:54+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "综合",
-          "财经"
-        ],
-        "sources": [
-          "BBC Business",
-          "BBC World"
-        ],
-        "source_count": 2,
-        "observed_days": 1
       },
       {
         "title": "Announcing Rust 1.101.0",
@@ -180,63 +180,7 @@
             "MIT Technology Review"
           ],
           "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
-          "link": "https://www.qbitai.com/2026/12/519324.html",
-          "date": "2026-12-24T09:46:28+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "量子位"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
-          "link": "https://www.qbitai.com/2026/12/519301.html",
-          "date": "2026-12-24T09:07:01+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "量子位"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
-          "link": "https://www.qbitai.com/2026/12/519293.html",
-          "date": "2026-12-24T08:09:12+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "量子位"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "Claude Code之父自曝已告别命令行",
-          "link": "https://www.qbitai.com/2026/12/519147.html",
-          "date": "2026-12-24T07:39:15+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "量子位"
-          ],
-          "source_count": 1,
-          "observed_days": 2
+          "observed_days": 3
         },
         {
           "title": "The problem with crop-based jet fuel",
@@ -250,7 +194,7 @@
             "MIT Technology Review"
           ],
           "source_count": 1,
-          "observed_days": 2
+          "observed_days": 3
         },
         {
           "title": "See the data behind our investigation of deaths at the border",
@@ -264,7 +208,7 @@
             "MIT Technology Review"
           ],
           "source_count": 1,
-          "observed_days": 2
+          "observed_days": 3
         },
         {
           "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
@@ -278,12 +222,12 @@
             "MIT Technology Review"
           ],
           "source_count": 1,
-          "observed_days": 2
+          "observed_days": 3
         },
         {
-          "title": "The Download: Science’s existential AI crisis and the right to know",
-          "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-          "date": "2026-12-23T13:10:00+00:00",
+          "title": "Tiny trackers are unlocking the lives of insects",
+          "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+          "date": "2026-12-25T10:00:00+00:00",
           "date_is_observed": false,
           "categories": [
             "AI"
@@ -295,15 +239,71 @@
           "observed_days": 2
         },
         {
-          "title": "This astrophysicist’s techniques could reveal the very first stars",
-          "link": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
-          "date": "2026-12-23T10:00:00+00:00",
+          "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+          "link": "https://www.qbitai.com/2026/12/519501.html",
+          "date": "2026-12-25T07:33:54+00:00",
           "date_is_observed": false,
           "categories": [
             "AI"
           ],
           "sources": [
-            "MIT Technology Review"
+            "量子位"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
+        {
+          "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+          "link": "https://www.qbitai.com/2026/12/519486.html",
+          "date": "2026-12-25T07:27:55+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "AI"
+          ],
+          "sources": [
+            "量子位"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
+        {
+          "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
+          "link": "https://www.qbitai.com/2026/12/519467.html",
+          "date": "2026-12-25T07:24:56+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "AI"
+          ],
+          "sources": [
+            "量子位"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
+        {
+          "title": "罕见，马斯克刚收购了一家德国公司",
+          "link": "https://www.qbitai.com/2026/12/519455.html",
+          "date": "2026-12-25T06:46:15+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "AI"
+          ],
+          "sources": [
+            "量子位"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
+        {
+          "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+          "link": "https://www.qbitai.com/2026/12/519436.html",
+          "date": "2026-12-25T06:04:38+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "AI"
+          ],
+          "sources": [
+            "量子位"
           ],
           "source_count": 1,
           "observed_days": 2
@@ -399,7 +399,7 @@
             "GitHub Blog"
           ],
           "source_count": 1,
-          "observed_days": 4
+          "observed_days": 5
         },
         {
           "title": "These are the Copilot skills GitHub employees use every day",
@@ -413,7 +413,7 @@
             "GitHub Blog"
           ],
           "source_count": 1,
-          "observed_days": 4
+          "observed_days": 5
         },
         {
           "title": "What if your data analytics agent can learn in between requests?",
@@ -427,26 +427,26 @@
             "GitHub Blog"
           ],
           "source_count": 1,
-          "observed_days": 3
+          "observed_days": 4
         },
         {
-          "title": "What the hell happened to SkyMall's IP addresses?",
-          "link": "https://quin.fyi/posts/skymall.html",
-          "date": "2026-12-23T17:31:31+00:00",
+          "title": "科技爱好者周刊（第 425 期）：数学末日",
+          "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html",
+          "date": "2026-12-25T00:21:46+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
           ],
           "sources": [
-            "Lobsters"
+            "阮一峰的网络日志"
           ],
           "source_count": 1,
           "observed_days": 2
         },
         {
-          "title": "Spritely Goblins v0.19.0: End-to-end encrypted relays",
-          "link": "https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html",
-          "date": "2026-12-22T21:30:20+00:00",
+          "title": "I Got an E-Ink Keychain Thing",
+          "link": "https://abhi.now/blog/an-eink-keychain-thing/",
+          "date": "2026-12-24T22:47:48+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -476,48 +476,6 @@
           "observed_days": 1
         },
         {
-          "title": "我不再养虾了，因为所有 AI 都越来越像龙虾了",
-          "link": "https://www.ifanr.com/1704413",
-          "date": "2026-12-24T11:00:22+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "爱范儿"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "数百篇论文包含随机生成的数据",
-          "link": "https://www.solidot.org/story?sid=86247",
-          "date": "2026-12-24T10:48:33+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "Solidot"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了",
-          "link": "https://www.ifanr.com/1704444",
-          "date": "2026-12-24T10:02:43+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "爱范儿"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
           "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
           "link": "https://sspai.com/post/121231",
           "date": "2026-12-24T09:30:00+00:00",
@@ -529,12 +487,26 @@
             "少数派"
           ],
           "source_count": 1,
+          "observed_days": 3
+        },
+        {
+          "title": "Jensen Huang and the dark side of the founder myth",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+          "date": "2026-12-25T13:19:01+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "The Verge"
+          ],
+          "source_count": 1,
           "observed_days": 2
         },
         {
-          "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜智能出行",
-          "link": "https://www.ifanr.com/1704194",
-          "date": "2026-12-24T09:00:34+00:00",
+          "title": "什么样的辅助驾驶，才值得付费？",
+          "link": "https://www.ifanr.com/1704616",
+          "date": "2026-12-25T11:58:42+00:00",
           "date_is_observed": false,
           "categories": [
             "科技"
@@ -546,9 +518,51 @@
           "observed_days": 2
         },
         {
-          "title": "大疆用无人机给世界文化遗产「哈尼梯田」做了一个数字备份，想让它实现赛博永生",
-          "link": "https://www.ifanr.com/1704326",
-          "date": "2026-12-24T08:06:54+00:00",
+          "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+          "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+          "date": "2026-12-25T11:00:28+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "Ars Technica"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
+        {
+          "title": "招商银行否认客户信息泄漏",
+          "link": "https://www.solidot.org/story?sid=86256",
+          "date": "2026-12-25T10:20:51+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "Solidot"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
+        {
+          "title": "本周看什么 | 最近值得一看的 10 部作品",
+          "link": "https://sspai.com/post/121577",
+          "date": "2026-12-25T10:03:41+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "少数派"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
+        {
+          "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜先锋榜单",
+          "link": "https://www.ifanr.com/1704595",
+          "date": "2026-12-25T09:48:51+00:00",
           "date_is_observed": false,
           "categories": [
             "科技"
@@ -560,43 +574,29 @@
           "observed_days": 2
         },
         {
-          "title": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？",
-          "link": "https://sspai.com/post/121329",
-          "date": "2026-12-24T07:00:00+00:00",
+          "title": "2026 年日本网络攻击受害数两倍多于 2025 年",
+          "link": "https://www.solidot.org/story?sid=86255",
+          "date": "2026-12-25T09:16:33+00:00",
           "date_is_observed": false,
           "categories": [
             "科技"
           ],
           "sources": [
-            "少数派"
+            "Solidot"
           ],
           "source_count": 1,
           "observed_days": 2
         },
         {
-          "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
-          "link": "https://sspai.com/post/121024",
-          "date": "2026-12-24T03:08:02+00:00",
+          "title": "花5美元就能抄走别人5年心血，AI正在催生一种廉价的优越感",
+          "link": "https://www.ifanr.com/1704388",
+          "date": "2026-12-25T08:54:45+00:00",
           "date_is_observed": false,
           "categories": [
             "科技"
           ],
           "sources": [
-            "少数派"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
-          "link": "https://sspai.com/post/121384",
-          "date": "2026-12-24T00:33:12+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "少数派"
+            "爱范儿"
           ],
           "source_count": 1,
           "observed_days": 2
@@ -607,6 +607,34 @@
           "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
           "link": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
           "date": "2026-12-22T13:59:40+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科研"
+          ],
+          "sources": [
+            "ScienceDaily"
+          ],
+          "source_count": 1,
+          "observed_days": 4
+        },
+        {
+          "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
+          "date": "2026-12-23T17:09:57+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科研"
+          ],
+          "sources": [
+            "ScienceDaily"
+          ],
+          "source_count": 1,
+          "observed_days": 3
+        },
+        {
+          "title": "A bizarre contagious cancer is spreading from fish to fish",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+          "date": "2026-12-22T18:40:30+00:00",
           "date_is_observed": false,
           "categories": [
             "科研"
@@ -646,9 +674,23 @@
           "observed_days": 3
         },
         {
-          "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
-          "date": "2026-12-23T17:09:57+00:00",
+          "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+          "date": "2026-12-24T11:11:57+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科研"
+          ],
+          "sources": [
+            "ScienceDaily"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
+        {
+          "title": "Scientists discover a surprisingly human trait in baboons",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+          "date": "2026-12-24T10:24:55+00:00",
           "date_is_observed": false,
           "categories": [
             "科研"
@@ -700,48 +742,6 @@
           ],
           "source_count": 1,
           "observed_days": 2
-        },
-        {
-          "title": "Defective human somitogenesis in the absence of <i>HOX</i> genes",
-          "link": "https://www.nature.com/articles/s41586-026-11564-7",
-          "date": "2026-12-23T00:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "Nature"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
-          "link": "https://www.nature.com/articles/s41586-026-11569-2",
-          "date": "2026-12-23T00:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "Nature"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "A bizarre contagious cancer is spreading from fish to fish",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
-          "date": "2026-12-22T18:40:30+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "ScienceDaily"
-          ],
-          "source_count": 1,
-          "observed_days": 2
         }
       ],
       "综合": [
@@ -749,6 +749,38 @@
           "title": "US and China agree to extend trade truce by six months",
           "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
           "date": "2026-12-24T00:39:29+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 3
+        },
+        {
+          "title": "Demand for cash jumps in Canada after cyber-attack warning",
+          "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
+          "date": "2026-12-24T19:16:27+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 2
+        },
+        {
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+          "date": "2026-12-24T16:40:54+00:00",
           "date_is_observed": false,
           "categories": [
             "综合",
@@ -776,38 +808,6 @@
           ],
           "source_count": 2,
           "observed_days": 2
-        },
-        {
-          "title": "Demand for cash jumps in Canada after cyber-attack warning",
-          "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
-          "date": "2026-12-24T19:16:27+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "Sale of Meta smart glasses banned in Netherlands",
-          "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
-          "date": "2026-12-24T16:40:54+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
         },
         {
           "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
@@ -872,9 +872,9 @@
           "observed_days": 3
         },
         {
-          "title": "中國「想你」路牌遭官媒批評  網紅打卡能否真正帶動旅遊？",
-          "link": "https://www.bbc.com/zhongwen/articles/cm5yy5p1ry5eo/trad",
-          "date": "2026-12-24T11:11:04+00:00",
+          "title": "中國遊客微信談「海參崴是中國領土」遭俄羅斯罰款：一座城市的歷史與現實",
+          "link": "https://www.bbc.com/zhongwen/articles/cqkggrg4z4mzo/trad",
+          "date": "2026-12-25T10:08:52+00:00",
           "date_is_observed": false,
           "categories": [
             "综合"
@@ -886,15 +886,15 @@
           "observed_days": 2
         },
         {
-          "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-          "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
-          "date": "2026-12-24T10:53:36+00:00",
+          "title": "平安夜變長津湖勝利日？中國加碼收緊聖誕節慶活動",
+          "link": "https://www.bbc.com/zhongwen/articles/crx224dz7lx6o/trad",
+          "date": "2026-12-25T07:43:37+00:00",
           "date_is_observed": false,
           "categories": [
             "综合"
           ],
           "sources": [
-            "BBC World"
+            "BBC 中文"
           ],
           "source_count": 1,
           "observed_days": 2
@@ -905,6 +905,38 @@
           "title": "US and China agree to extend trade truce by six months",
           "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
           "date": "2026-12-24T00:39:29+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 3
+        },
+        {
+          "title": "Demand for cash jumps in Canada after cyber-attack warning",
+          "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
+          "date": "2026-12-24T19:16:27+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 2
+        },
+        {
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+          "date": "2026-12-24T16:40:54+00:00",
           "date_is_observed": false,
           "categories": [
             "综合",
@@ -932,38 +964,6 @@
           ],
           "source_count": 2,
           "observed_days": 2
-        },
-        {
-          "title": "Demand for cash jumps in Canada after cyber-attack warning",
-          "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
-          "date": "2026-12-24T19:16:27+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "Sale of Meta smart glasses banned in Netherlands",
-          "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
-          "date": "2026-12-24T16:40:54+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
         },
         {
           "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
@@ -1041,7 +1041,7 @@
             "CNBC"
           ],
           "source_count": 1,
-          "observed_days": 2
+          "observed_days": 3
         },
         {
           "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
@@ -1055,15 +1055,15 @@
             "BBC Business"
           ],
           "source_count": 1,
-          "observed_days": 2
+          "observed_days": 3
         }
       ]
     }
   },
   "month": {
     "start": "2026-12-01T00:00:00+08:00",
-    "end": "2026-12-25T13:55:13+00:00",
-    "total": 2548,
+    "end": "2026-12-25T19:53:35+00:00",
+    "total": 2567,
     "items": [
       {
         "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
@@ -1079,6 +1079,22 @@
         ],
         "source_count": 2,
         "observed_days": 4
+      },
+      {
+        "title": "US and China agree to extend trade truce by six months",
+        "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+        "date": "2026-12-24T00:39:29+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "综合",
+          "财经"
+        ],
+        "sources": [
+          "BBC Business",
+          "BBC World"
+        ],
+        "source_count": 2,
+        "observed_days": 3
       },
       {
         "title": "We have never seen this many cyber-attacks. This is why they're happening",
@@ -1097,9 +1113,25 @@
         "observed_days": 3
       },
       {
-        "title": "US and China agree to extend trade truce by six months",
-        "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-        "date": "2026-12-24T00:39:29+00:00",
+        "title": "Demand for cash jumps in Canada after cyber-attack warning",
+        "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
+        "date": "2026-12-24T19:16:27+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "综合",
+          "财经"
+        ],
+        "sources": [
+          "BBC Business",
+          "BBC World"
+        ],
+        "source_count": 2,
+        "observed_days": 2
+      },
+      {
+        "title": "Sale of Meta smart glasses banned in Netherlands",
+        "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+        "date": "2026-12-24T16:40:54+00:00",
         "date_is_observed": false,
         "categories": [
           "综合",
@@ -1177,37 +1209,6 @@
         "title": "Magnolia, a free post-quantum CA operated in Europe",
         "link": "https://blog.magnolia-ca.eu/hello/",
         "date": "2026-12-17T20:21:14+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "开发"
-        ],
-        "sources": [
-          "Hacker News",
-          "Lobsters"
-        ],
-        "source_count": 2,
-        "observed_days": 2
-      },
-      {
-        "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-        "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
-        "date": "2026-12-17T12:29:05+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "综合",
-          "财经"
-        ],
-        "sources": [
-          "BBC Business",
-          "BBC World"
-        ],
-        "source_count": 2,
-        "observed_days": 2
-      },
-      {
-        "title": "Minisign 2 is here",
-        "link": "https://00f.net/2026/12/04/minisign2/",
-        "date": "2026-12-05T21:49:17+00:00",
         "date_is_observed": false,
         "categories": [
           "开发"
@@ -1589,6 +1590,20 @@
           "observed_days": 4
         },
         {
+          "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
+          "link": "https://sspai.com/post/121231",
+          "date": "2026-12-24T09:30:00+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "少数派"
+          ],
+          "source_count": 1,
+          "observed_days": 3
+        },
+        {
           "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
           "link": "https://sspai.com/post/121048",
           "date": "2026-12-19T13:00:00+00:00",
@@ -1643,20 +1658,6 @@
           ],
           "source_count": 1,
           "observed_days": 3
-        },
-        {
-          "title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
-          "link": "https://www.ifanr.com/1702719",
-          "date": "2026-12-19T01:49:53+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "爱范儿"
-          ],
-          "source_count": 1,
-          "observed_days": 3
         }
       ],
       "科研": [
@@ -1703,6 +1704,20 @@
           "observed_days": 5
         },
         {
+          "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+          "date": "2026-12-22T13:59:40+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科研"
+          ],
+          "sources": [
+            "ScienceDaily"
+          ],
+          "source_count": 1,
+          "observed_days": 4
+        },
+        {
           "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
           "link": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
           "date": "2026-12-04T18:28:02+00:00",
@@ -1745,9 +1760,23 @@
           "observed_days": 4
         },
         {
-          "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
-          "date": "2026-12-22T13:59:40+00:00",
+          "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
+          "date": "2026-12-23T17:09:57+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科研"
+          ],
+          "sources": [
+            "ScienceDaily"
+          ],
+          "source_count": 1,
+          "observed_days": 3
+        },
+        {
+          "title": "A bizarre contagious cancer is spreading from fish to fish",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+          "date": "2026-12-22T18:40:30+00:00",
           "date_is_observed": false,
           "categories": [
             "科研"
@@ -1771,37 +1800,25 @@
           ],
           "source_count": 1,
           "observed_days": 3
-        },
-        {
-          "title": "These 3 common sleep habits may be quietly aging your brain",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm",
-          "date": "2026-12-21T01:24:24+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "ScienceDaily"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "Honeybee semen contains a secret weapon against a deadly parasite",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
-          "date": "2026-12-19T04:11:40+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "ScienceDaily"
-          ],
-          "source_count": 1,
-          "observed_days": 3
         }
       ],
       "综合": [
+        {
+          "title": "US and China agree to extend trade truce by six months",
+          "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+          "date": "2026-12-24T00:39:29+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 3
+        },
         {
           "title": "We have never seen this many cyber-attacks. This is why they're happening",
           "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
@@ -1819,9 +1836,25 @@
           "observed_days": 3
         },
         {
-          "title": "US and China agree to extend trade truce by six months",
-          "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-          "date": "2026-12-24T00:39:29+00:00",
+          "title": "Demand for cash jumps in Canada after cyber-attack warning",
+          "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
+          "date": "2026-12-24T19:16:27+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 2
+        },
+        {
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+          "date": "2026-12-24T16:40:54+00:00",
           "date_is_observed": false,
           "categories": [
             "综合",
@@ -1881,38 +1914,6 @@
           ],
           "source_count": 2,
           "observed_days": 2
-        },
-        {
-          "title": "Demand for cash jumps in Canada after cyber-attack warning",
-          "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
-          "date": "2026-12-24T19:16:27+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "Sale of Meta smart glasses banned in Netherlands",
-          "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
-          "date": "2026-12-24T16:40:54+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
         },
         {
           "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
@@ -1965,6 +1966,22 @@
       ],
       "财经": [
         {
+          "title": "US and China agree to extend trade truce by six months",
+          "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+          "date": "2026-12-24T00:39:29+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 3
+        },
+        {
           "title": "We have never seen this many cyber-attacks. This is why they're happening",
           "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
           "date": "2026-12-18T00:32:48+00:00",
@@ -1981,9 +1998,25 @@
           "observed_days": 3
         },
         {
-          "title": "US and China agree to extend trade truce by six months",
-          "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-          "date": "2026-12-24T00:39:29+00:00",
+          "title": "Demand for cash jumps in Canada after cyber-attack warning",
+          "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
+          "date": "2026-12-24T19:16:27+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 2
+        },
+        {
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+          "date": "2026-12-24T16:40:54+00:00",
           "date_is_observed": false,
           "categories": [
             "综合",
@@ -2043,38 +2076,6 @@
           ],
           "source_count": 2,
           "observed_days": 2
-        },
-        {
-          "title": "Demand for cash jumps in Canada after cyber-attack warning",
-          "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
-          "date": "2026-12-24T19:16:27+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "Sale of Meta smart glasses banned in Netherlands",
-          "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
-          "date": "2026-12-24T16:40:54+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
         },
         {
           "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
