@@ -1,89 +1,49 @@
 {
-  "updated": "2026-12-24T23:29:48+00:00",
+  "updated": "2026-12-25T06:10:26+00:00",
   "leetcode": {
-    "date": "2026-12-24",
-    "id": "319",
-    "title": "Bulb Switcher",
-    "titleEn": "Bulb Switcher",
-    "slug": "bulb-switcher",
+    "date": "2026-12-25",
+    "id": "672",
+    "title": "Bulb Switcher II",
+    "titleEn": "Bulb Switcher II",
+    "slug": "bulb-switcher-ii",
     "difficulty": "Medium",
     "tags": [
       "Math",
-      "Brainteaser"
+      "Bit Manipulation",
+      "Depth-First Search",
+      "Breadth-First Search"
     ],
-    "link": "https://leetcode.com/problems/bulb-switcher/",
+    "link": "https://leetcode.com/problems/bulb-switcher-ii/",
     "source": "https://leetcode.com"
   },
   "english": {
-    "title": "Nativity (Christus)",
-    "text": "The Nativity is a devotional mid-1450s oil-on-wood panel painting by the Early Netherlandish painter Petrus Christus. It shows a nativity scene with grisaille archways and trompe-l'œil sculptured reliefs. Christus was influenced by the first generation of Netherlandish artists, especially Jan van Eyck and Rogier van der Weyden, and the panel is characteristic of the simplicity and naturalism of art of that period. Placing archways as a framing device is a typical van der Weyden device, and here likely borrowed from that artist's Saint John Altarpiece and Miraflores Altarpiece. However, Christus adapts these painterly motifs to a uniquely mid-15th century sensibility, and the unusually large panel—perhaps painted as a central altarpiece panel for a triptych—is nuanced and visually complex. It shows his usual harmonious composition and employment of one-point-perspective, especially evident in the geometric forms of the shed's roof, and his bold use of color. It is one of Christus's most important works. Max Jakob Friedländer definitely attributed the panel to Christus in 1930, concluding that \"in scope and importance, [it] is superior to all other known creations of this master.\"",
-    "words": 180,
-    "url": "https://en.wikipedia.org/wiki/Nativity_(Christus)",
-    "date": "2026-12-24",
+    "title": "Unser Mund sei voll Lachens, BWV 110",
+    "text": "Unser Mund sei voll Lachens, BWV 110, is a church cantata by Johann Sebastian Bach. He composed the Christmas cantata in Leipzig for Christmas Day and first performed it on 25 December 1725.",
+    "words": 33,
+    "url": "https://en.wikipedia.org/wiki/Unser_Mund_sei_voll_Lachens%2C_BWV_110",
+    "date": "2026-12-25",
     "source": "Wikipedia 每日精选条目",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "video": {
-    "title": "How Do You Do?",
-    "creator": "Young America Films",
-    "year": "1946",
-    "url": "https://archive.org/download/HowDoYou1946/HowDoYou1946_512kb.mp4",
-    "page": "https://archive.org/details/HowDoYou1946",
-    "date": "2026-12-24",
+    "title": "How To Prevent Disease",
+    "creator": "Bray Educational",
+    "year": "",
+    "url": "https://archive.org/download/6205-how-to-prevent-disease-01-37-01-26/6205_How_to_Prevent_Disease_01_37_01_26.mp4",
+    "page": "https://archive.org/details/6205-how-to-prevent-disease-01-37-01-26",
+    "date": "2026-12-25",
     "source": "Internet Archive · Prelinger Archives",
     "license": "公有领域",
     "licenseUrl": "https://archive.org/details/prelinger"
   },
   "music": [
     {
-      "title": "CopyrightKiller - Einsnull (20k183) 2005.",
-      "artist": "CopyrightKiller",
-      "url": "https://archive.org/download/20k183/01-CopyrightKiller_-_Einsnull.mp3",
-      "page": "https://archive.org/details/20k183",
-      "license": "http://creativecommons.org/licenses/by-nc-sa/2.5/"
-    },
-    {
-      "title": "AAR00107",
-      "artist": "Neoadjuvant Chemotherapy",
-      "url": "https://archive.org/download/AAR00107/1Wwwyepart1.mp3",
-      "page": "https://archive.org/details/AAR00107",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
-    },
-    {
-      "title": "Cassette Tape Bandits - The 1 Upper",
-      "artist": "Cassette Tape Bandits",
-      "url": "https://archive.org/download/BSMX0113/01-The1Upper_12InchMixx.mp3",
-      "page": "https://archive.org/details/BSMX0113",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
-    },
-    {
-      "title": "David Inexacte - Live at Spring Break 2013",
-      "artist": "David Inexacte",
-      "url": "https://archive.org/download/DavidInexacte-LiveAtSpringBreak2013/Live%20at%20Spring%20Break%202013%20-%20David%20Inexacte.mp3",
-      "page": "https://archive.org/details/DavidInexacte-LiveAtSpringBreak2013",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/it/"
-    },
-    {
-      "title": "The Studious (EP)",
-      "artist": "Josef Blo",
-      "url": "https://archive.org/download/DWK099/Josef_Blo_-_01_-_K.I.M._Dont_Stop.mp3",
-      "page": "https://archive.org/details/DWK099",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
-    },
-    {
-      "title": "323DIYChurch_WestGermany_10092016_outside earth music",
-      "artist": "G:O:D",
-      "url": "https://archive.org/download/323DIYChurch/MadeIn_WestGermany10092016.mp3",
-      "page": "https://archive.org/details/323DIYChurch",
-      "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
-    },
-    {
-      "title": "[45RPM013/2009]: AHTICTAP - GOOD QI SINGLE",
-      "artist": "AHTICTAP",
-      "url": "https://archive.org/download/45rpm0132009Ahtictap-GoodQiSingle/0145rpm013_AHTICTAP_-_Good_Qi_original.mp3",
-      "page": "https://archive.org/details/45rpm0132009Ahtictap-GoodQiSingle",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
+      "title": "DTRASH56 - Hansel - Subatomic Particles EP",
+      "artist": "Hansel",
+      "url": "https://archive.org/download/DTRASH56-Hansel-SubatomicParticlesEP/dtrash56_01_t.a.g.r..mp3",
+      "page": "https://archive.org/details/DTRASH56-Hansel-SubatomicParticlesEP",
+      "license": "http://creativecommons.org/licenses/by-nc/2.5/ca/"
     },
     {
       "title": "Bedouin Drone - Decades [mhrk520]",
@@ -93,32 +53,74 @@
       "license": "https://creativecommons.org/licenses/by-nc/4.0/"
     },
     {
-      "title": "Paragon Black (LP)",
-      "artist": "Wings of an Angel & Agent Smith",
-      "url": "https://archive.org/download/DWK010/Wings_of_An_Angel_and_Agent_Smith_-_01_-_Kourakan_Prayer.mp3",
-      "page": "https://archive.org/details/DWK010",
+      "title": "Dance with Me-tonymy",
+      "artist": "Yukiga Futte Uresii",
+      "url": "https://archive.org/download/DancewithMetonymy/01_Quill_0116.mp3",
+      "page": "https://archive.org/details/DancewithMetonymy",
+      "license": "http://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "title": "[GT1252] vziel projet - another thought on stealing WORDS FROM HEAD when I entered SoundCloud while the album was already uploading",
+      "artist": "",
+      "url": "https://archive.org/download/gt1252_202106/last%20words.mp3",
+      "page": "https://archive.org/details/gt1252_202106",
+      "license": "Creative Commons"
+    },
+    {
+      "title": "The Power Of Simplicity (EP)",
+      "artist": "SomehowArt",
+      "url": "https://archive.org/download/DWK176/SomehowArt_-_01_-_I_Know_Who_You_Are.mp3",
+      "page": "https://archive.org/details/DWK176",
       "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
     },
     {
-      "title": "The Autopsy Report Metal Radio Show No 475 - 15th - 21st April 2013",
-      "artist": "Gramie Dee",
-      "url": "https://archive.org/download/AR1521April13/AR-15-21April13.mp3",
-      "page": "https://archive.org/details/AR1521April13",
+      "title": "DIENSTbar @ dfm.nu Transmission No. 92 Special Theme: Concerts #19",
+      "artist": "Ohmnoise",
+      "url": "https://archive.org/download/dbdfmnu92/dbdfmnu92.mp3",
+      "page": "https://archive.org/details/dbdfmnu92",
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+    },
+    {
+      "title": "[AUDCST029] Burke - Riding In A Fail Boat",
+      "artist": "Burke",
+      "url": "https://archive.org/download/Burke-RidingInAFailBoat/96IsNotAPalindrome.mp3",
+      "page": "https://archive.org/details/Burke-RidingInAFailBoat",
+      "license": "http://creativecommons.org/licenses/by-nc/3.0/"
+    },
+    {
+      "title": "Das Gonob Quasiforma & No More Life — Collection 2010–2013",
+      "artist": "",
+      "url": "https://archive.org/download/DasGonobQuasiformaNoMoreLifeCollection2010-2013/Das%20Gonob%20Quasiforma%20%26%20No%20More%20Life%20%E2%80%94%20Collection%202010%E2%80%932013/Das%20Gonob%20Quasiforma/%282010%29%2001.%20Flowers%20that%20Grow%20from%20your%20Veins.mp3",
+      "page": "https://archive.org/details/DasGonobQuasiformaNoMoreLifeCollection2010-2013",
+      "license": "Creative Commons"
+    },
+    {
+      "title": "BS060 Dreamscapes Volume 1",
+      "artist": "Raining Cloud",
+      "url": "https://archive.org/download/BS060/01-An_Aerial_View_of_Red_Earth.mp3",
+      "page": "https://archive.org/details/BS060",
       "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
     },
     {
-      "title": "The Autopsy Report Metal Radio Show No 512 - 27th January - 2nd February 2014",
-      "artist": "Gramie Dee",
-      "url": "https://archive.org/download/AR27Jan02Feb14/AR-27Jan-02Feb14.mp3",
-      "page": "https://archive.org/details/AR27Jan02Feb14",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
+      "title": "Cosmic Shock Absorber - Emotion in Creation (EP)",
+      "artist": "Cosmic Shock Absorber",
+      "url": "https://archive.org/download/5l33p-5l33p-ep/01%20-%20Burning%20Device%20Adjustment.mp3",
+      "page": "https://archive.org/details/5l33p-5l33p-ep",
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
     },
     {
-      "title": "DTRASH32 - Asure - Zone Beyond Reality",
-      "artist": "Asure",
-      "url": "https://archive.org/download/DTRASH32-Asure-ZoneBeyondReality/dtrash32_01_fuck_that_beat_up.mp3",
-      "page": "https://archive.org/details/DTRASH32-Asure-ZoneBeyondReality",
-      "license": "http://creativecommons.org/licenses/by-nc/2.5/ca/"
+      "title": "2019 09 04 Part 3",
+      "artist": "Lucas Darklord",
+      "url": "https://archive.org/download/20190904_3/2019_09_04_12_55_15-27.66bpmStereoRough.mp3",
+      "page": "https://archive.org/details/20190904_3",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "title": "returning from the ocean",
+      "artist": "Kuzb",
+      "url": "https://archive.org/download/db049_Kuzb_returning_from_the_ocean/db049_Kuzb_returning_from_the_ocean.mp3",
+      "page": "https://archive.org/details/db049_Kuzb_returning_from_the_ocean",
+      "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
     }
   ]
 }
