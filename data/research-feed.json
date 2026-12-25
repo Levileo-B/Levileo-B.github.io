@@ -1,66 +1,75 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-24T07:52:40.339822+00:00",
-  "attempted_at": "2026-12-24T07:52:40.339822+00:00",
+  "updated": "2026-12-25T08:06:14.955621+00:00",
+  "attempted_at": "2026-12-25T08:06:14.955621+00:00",
   "sources": [
     {
       "journal_id": "frontiers",
-      "status": "partial",
-      "last_success": "2026-12-24T07:52:40.339822+00:00",
-      "errors": [
-        "navigation: TimeoutError"
-      ]
+      "status": "ok",
+      "last_success": "2026-12-25T08:06:14.955621+00:00",
+      "errors": []
     },
     {
       "journal_id": "isprs",
       "status": "ok",
-      "last_success": "2026-12-24T07:52:40.339822+00:00",
+      "last_success": "2026-12-25T08:06:14.955621+00:00",
       "errors": []
     },
     {
       "journal_id": "jfr",
-      "status": "ok",
-      "last_success": "2026-12-24T07:52:40.339822+00:00",
-      "errors": []
-    },
-    {
-      "journal_id": "ral",
       "status": "partial",
-      "last_success": "2026-12-24T07:52:40.339822+00:00",
+      "last_success": "2026-12-25T08:06:14.955621+00:00",
       "errors": [
+        "point-cloud: TimeoutError",
         "navigation: TimeoutError"
       ]
     },
     {
+      "journal_id": "ral",
+      "status": "ok",
+      "last_success": "2026-12-25T08:06:14.955621+00:00",
+      "errors": []
+    },
+    {
       "journal_id": "ras",
       "status": "ok",
-      "last_success": "2026-12-24T07:52:40.339822+00:00",
+      "last_success": "2026-12-25T08:06:14.955621+00:00",
       "errors": []
     },
     {
       "journal_id": "remote-sensing",
       "status": "ok",
-      "last_success": "2026-12-24T07:52:40.339822+00:00",
+      "last_success": "2026-12-25T08:06:14.955621+00:00",
       "errors": []
     },
     {
       "journal_id": "scientific-reports",
       "status": "partial",
-      "last_success": "2026-12-24T07:52:40.339822+00:00",
+      "last_success": "2026-12-25T08:06:14.955621+00:00",
       "errors": [
-        "point-cloud: HTTPError 429"
+        "point-cloud: TimeoutError"
       ]
     },
     {
       "journal_id": "tro",
-      "status": "partial",
-      "last_success": "2026-12-24T07:52:40.339822+00:00",
-      "errors": [
-        "avoidance: HTTPError 429"
-      ]
+      "status": "ok",
+      "last_success": "2026-12-25T08:06:14.955621+00:00",
+      "errors": []
     }
   ],
   "papers": [
+    {
+      "id": "10.3390/rs0004734744",
+      "title": "Single-Frame Linear Velocity Estimation for FMCW LiDAR with Doppler Calibration and Robust Estimation",
+      "journal_id": "remote-sensing",
+      "published": "2026-12-24",
+      "topics": [
+        "point-cloud"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.3390/rs0004734744",
+      "source": "crossref"
+    },
     {
       "id": "10.3390/rs0004754404",
       "title": "Point Accuracy and Cross-Slope Agreement on a Forest-Edge Road: A Single-Site Comparison of UAV LiDAR, Mobile Laser Scanning and a Scanning Total Station",
@@ -1216,18 +1225,6 @@
       ],
       "kind": "期刊论文",
       "url": "https://doi.org/10.3390/rs18223939",
-      "source": "crossref"
-    },
-    {
-      "id": "10.3390/rs18223928",
-      "title": "A Novel Deep Learning Network for Fractional Vegetation Cover Calculation Using Full-Waveform LiDAR",
-      "journal_id": "remote-sensing",
-      "published": "2026-11-16",
-      "topics": [
-        "point-cloud"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.3390/rs18223928",
       "source": "crossref"
     },
     {
