@@ -1,51 +1,50 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-25T08:06:14.955621+00:00",
-  "attempted_at": "2026-12-25T08:06:14.955621+00:00",
+  "updated": "2026-12-26T07:49:28.684104+00:00",
+  "attempted_at": "2026-12-26T07:49:28.684104+00:00",
   "sources": [
     {
       "journal_id": "frontiers",
-      "status": "ok",
-      "last_success": "2026-12-25T08:06:14.955621+00:00",
-      "errors": []
-    },
-    {
-      "journal_id": "isprs",
-      "status": "ok",
-      "last_success": "2026-12-25T08:06:14.955621+00:00",
-      "errors": []
-    },
-    {
-      "journal_id": "jfr",
       "status": "partial",
-      "last_success": "2026-12-25T08:06:14.955621+00:00",
+      "last_success": "2026-12-26T07:49:28.684104+00:00",
       "errors": [
-        "point-cloud: TimeoutError",
         "navigation: TimeoutError"
       ]
     },
     {
+      "journal_id": "isprs",
+      "status": "ok",
+      "last_success": "2026-12-26T07:49:28.684104+00:00",
+      "errors": []
+    },
+    {
+      "journal_id": "jfr",
+      "status": "ok",
+      "last_success": "2026-12-26T07:49:28.684104+00:00",
+      "errors": []
+    },
+    {
       "journal_id": "ral",
       "status": "ok",
-      "last_success": "2026-12-25T08:06:14.955621+00:00",
+      "last_success": "2026-12-26T07:49:28.684104+00:00",
       "errors": []
     },
     {
       "journal_id": "ras",
       "status": "ok",
-      "last_success": "2026-12-25T08:06:14.955621+00:00",
+      "last_success": "2026-12-26T07:49:28.684104+00:00",
       "errors": []
     },
     {
       "journal_id": "remote-sensing",
       "status": "ok",
-      "last_success": "2026-12-25T08:06:14.955621+00:00",
+      "last_success": "2026-12-26T07:49:28.684104+00:00",
       "errors": []
     },
     {
       "journal_id": "scientific-reports",
       "status": "partial",
-      "last_success": "2026-12-25T08:06:14.955621+00:00",
+      "last_success": "2026-12-26T07:49:28.684104+00:00",
       "errors": [
         "point-cloud: TimeoutError"
       ]
@@ -53,11 +52,35 @@
     {
       "journal_id": "tro",
       "status": "ok",
-      "last_success": "2026-12-25T08:06:14.955621+00:00",
+      "last_success": "2026-12-26T07:49:28.684104+00:00",
       "errors": []
     }
   ],
   "papers": [
+    {
+      "id": "10.3390/rs0004734856",
+      "title": "An Application of LiDAR-UAS Data to Enhance Pixel-Based Land Cover Classification from Multispectral Imagery: A Case Study of Mountain Pastures and Meadows in the Central Balkan National Park, Bulgaria",
+      "journal_id": "remote-sensing",
+      "published": "2026-12-25",
+      "topics": [
+        "point-cloud"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.3390/rs0004734856",
+      "source": "crossref"
+    },
+    {
+      "id": "10.3390/rs0004726990",
+      "title": "Multi-Metric Performance Evaluation of Terrain Change Detection Methods Using Simulated Point Clouds Across Different Terrain-Change Complexity Levels",
+      "journal_id": "remote-sensing",
+      "published": "2026-12-25",
+      "topics": [
+        "point-cloud"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.3390/rs0004726990",
+      "source": "crossref"
+    },
     {
       "id": "10.3390/rs0004734744",
       "title": "Single-Frame Linear Velocity Estimation for FMCW LiDAR with Doppler Calibration and Robust Estimation",
@@ -1192,18 +1215,6 @@
       "source": "crossref"
     },
     {
-      "id": "10.3390/rs18223975",
-      "title": "Benchmarking Geospatial Foundation Models Against a Supervised Baseline for Fine-Grained Alpine Habitat Change Detection with Very High-Resolution Imagery and LiDAR",
-      "journal_id": "remote-sensing",
-      "published": "2026-11-19",
-      "topics": [
-        "point-cloud"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.3390/rs18223975",
-      "source": "crossref"
-    },
-    {
       "id": "10.1038/s41598-026-79758-7",
       "title": "Correction: Multi-strategy improved gazelle optimization algorithm for numerical optimization and UAV path planning",
       "journal_id": "scientific-reports",
@@ -1213,18 +1224,6 @@
       ],
       "kind": "更正",
       "url": "https://doi.org/10.1038/s41598-026-79758-7",
-      "source": "crossref"
-    },
-    {
-      "id": "10.3390/rs18223939",
-      "title": "G3H-GraphSim: A Reproducible 3D GeoHash Cell-Graph Workflow for Semantic LiDAR Analysis",
-      "journal_id": "remote-sensing",
-      "published": "2026-11-17",
-      "topics": [
-        "point-cloud"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.3390/rs18223939",
       "source": "crossref"
     },
     {
@@ -2423,18 +2422,6 @@
       ],
       "kind": "期刊论文",
       "url": "https://doi.org/10.1016/j.isprsjprs.2026.04.030",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1002/rob.70284",
-      "title": "A Hybrid Technique for Active SLAM Based on RPPO Model With Transfer Learning",
-      "journal_id": "jfr",
-      "published": "2026-06-28",
-      "topics": [
-        "navigation"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1002/rob.70284",
       "source": "crossref"
     }
   ]
