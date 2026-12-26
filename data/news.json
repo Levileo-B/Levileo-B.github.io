@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T19:53:35+00:00",
+  "updated": "2026-12-26T00:05:43+00:00",
   "sources": [
     {
       "name": "BBC 中文",
@@ -39,14 +39,9 @@
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "items": [
         {
-          "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-          "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-25T13:03:48+00:00"
-        },
-        {
-          "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-          "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-24T20:56:02+00:00"
+          "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-25T23:21:36+00:00"
         },
         {
           "title": "China warns of global economic chaos over US chip law",
@@ -54,14 +49,19 @@
           "date": "2026-12-25T14:01:20+00:00"
         },
         {
-          "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+          "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
           "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-25T17:30:13+00:00"
+          "date": "2026-12-25T21:15:05+00:00"
         },
         {
           "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
           "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-25T16:09:00+00:00"
+        },
+        {
+          "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+          "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-25T19:26:38+00:00"
         }
       ]
     },
@@ -70,6 +70,11 @@
       "category": "财经",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "items": [
+        {
+          "title": "China warns of global economic chaos over US chip law",
+          "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-25T14:01:20+00:00"
+        },
         {
           "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
           "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
@@ -89,11 +94,6 @@
           "title": "Demand for cash jumps in Canada after cyber-attack warning",
           "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-24T19:16:27+00:00"
-        },
-        {
-          "title": "Giant airship company goes into administration",
-          "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-24T13:34:28+00:00"
         }
       ]
     },
@@ -118,14 +118,14 @@
           "date": "2026-12-24T16:34:28+00:00"
         },
         {
-          "title": "Business is booming in the year-round Christmas town",
-          "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-          "date": "2026-12-24T22:35:24+00:00"
-        },
-        {
           "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
           "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
           "date": "2026-12-24T14:18:35+00:00"
+        },
+        {
+          "title": "Business is booming in the year-round Christmas town",
+          "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+          "date": "2026-12-24T22:35:24+00:00"
         }
       ]
     },
@@ -295,29 +295,29 @@
       "url": "https://hnrss.org/frontpage?count=10",
       "items": [
         {
-          "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-          "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-          "date": "2026-12-25T18:32:19+00:00"
+          "title": "150 Years of the Telephone",
+          "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
+          "date": "2026-12-25T22:34:07+00:00"
         },
         {
-          "title": "Challenging projects every programmer should try (2019)",
-          "link": "https://austinhenley.com/blog/challengingprojects.html",
-          "date": "2026-12-25T18:26:27+00:00"
+          "title": "End of an Era",
+          "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+          "date": "2026-12-25T21:29:57+00:00"
         },
         {
-          "title": "LiveWhere: What is it like to live there?",
-          "link": "https://livewhere.ilias.in/",
-          "date": "2026-12-25T18:06:58+00:00"
+          "title": "/visualize (open-source skill to visualize anything)",
+          "link": "https://aaryan1524.github.io/Visualize/",
+          "date": "2026-12-25T21:11:10+00:00"
         },
         {
-          "title": "Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
-          "link": "https://freenet.org/about/news/freenet-1-0/",
-          "date": "2026-12-25T18:01:56+00:00"
+          "title": "Recreation of the EIM-1 wedding alignment incident",
+          "link": "https://heartofthelake.art/",
+          "date": "2026-12-25T20:44:57+00:00"
         },
         {
-          "title": "What Makes a Quantum Programming Language?",
-          "link": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
-          "date": "2026-12-25T17:59:16+00:00"
+          "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+          "link": "https://github.com/daedlock/hyperbox",
+          "date": "2026-12-25T20:26:59+00:00"
         }
       ]
     },
@@ -327,14 +327,14 @@
       "url": "https://lobste.rs/rss",
       "items": [
         {
-          "title": "backdoor in upstream anacron since Dec 2025",
-          "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-          "date": "2026-12-24T20:11:52+00:00"
-        },
-        {
           "title": "The Grug Brained AI-Developer: An LLM appendix",
           "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
           "date": "2026-12-25T15:10:08+00:00"
+        },
+        {
+          "title": "backdoor in upstream anacron since Dec 2025",
+          "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+          "date": "2026-12-24T20:11:52+00:00"
         },
         {
           "title": "Happy Holidays to you and all of your folks",
@@ -359,29 +359,29 @@
       "url": "https://www.v2ex.com/index.xml",
       "items": [
         {
-          "title": "[分享创造] 做了个 AI 视频工作台 SodaLab，分享几个最近上线的 Effect",
-          "link": "https://www.v2ex.com/t/1267721#reply0",
-          "date": "2026-12-25T18:09:44+00:00"
+          "title": "[分享发现] Rust + GPUI 的 Windows 原生 Mihomo 客户端 Weir",
+          "link": "https://www.v2ex.com/t/1267727#reply0",
+          "date": "2026-12-26T00:01:07+00:00"
         },
         {
-          "title": "[分享创造] 受够了广告解析站和 yt-dlp 的 Cookie 折腾，我基于 Mearl 写了个开源浏览器视频下载工具箱",
-          "link": "https://www.v2ex.com/t/1267720#reply0",
-          "date": "2026-12-25T18:00:02+00:00"
+          "title": "[程序员] GPT 重置，意思重置两次还是一次？",
+          "link": "https://www.v2ex.com/t/1267726#reply1",
+          "date": "2026-12-25T23:57:15+00:00"
         },
         {
-          "title": "[Apple] CVE-2026-114015 能不能靠 Surge 开 mitm 缓解?",
-          "link": "https://www.v2ex.com/t/1267719#reply0",
-          "date": "2026-12-25T17:00:35+00:00"
+          "title": "[问与答] 中转、代充业务的客户沟通，用什么工具比较稳？",
+          "link": "https://www.v2ex.com/t/1267725#reply0",
+          "date": "2026-12-25T23:49:42+00:00"
         },
         {
-          "title": "[WORLD] 做了个引导站",
-          "link": "https://www.v2ex.com/t/1267718#reply3",
-          "date": "2026-12-25T16:35:33+00:00"
+          "title": "[分享发现] Tibo 在北京时间 12 月 26 日 06:49 更新：codeX 第一轮额度重置已覆盖大部分用户，第二轮预计在 12 月 27 日 08:00 前 到来。",
+          "link": "https://www.v2ex.com/t/1267724#reply1",
+          "date": "2026-12-25T23:37:07+00:00"
         },
         {
-          "title": "[Linux] 整理了两个免登录的 RISC-V 学习工具：交互式指令集速查表 + 30 分钟 QEMU 启动 Linux 实验",
-          "link": "https://www.v2ex.com/t/1267717#reply0",
-          "date": "2026-12-25T16:27:23+00:00"
+          "title": "[WORLD] 喂喂，这是海市蜃楼吧",
+          "link": "https://www.v2ex.com/t/1267723#reply1",
+          "date": "2026-12-25T20:14:08+00:00"
         }
       ]
     },

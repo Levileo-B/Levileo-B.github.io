@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T19:53:35+00:00",
-  "updated": "2026-12-25T19:53:35+00:00",
+  "generated_at": "2026-12-26T00:05:43+00:00",
+  "updated": "2026-12-26T00:05:43+00:00",
   "timezone": "Asia/Singapore",
   "limit": 10,
   "week": {
     "start": "2026-12-21T00:00:00+08:00",
-    "end": "2026-12-25T19:53:35+00:00",
-    "total": 624,
+    "end": "2026-12-26T00:05:43+00:00",
+    "total": 636,
     "items": [
       {
         "title": "US and China agree to extend trade truce by six months",
@@ -103,6 +103,22 @@
         "observed_days": 2
       },
       {
+        "title": "China warns of global economic chaos over US chip law",
+        "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+        "date": "2026-12-25T14:01:20+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "综合",
+          "财经"
+        ],
+        "sources": [
+          "BBC Business",
+          "BBC World"
+        ],
+        "source_count": 2,
+        "observed_days": 1
+      },
+      {
         "title": "Announcing Rust 1.101.0",
         "link": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
         "date": "2026-12-24T14:10:34+00:00",
@@ -145,22 +161,6 @@
         "sources": [
           "Ars Technica",
           "Lobsters"
-        ],
-        "source_count": 2,
-        "observed_days": 1
-      },
-      {
-        "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-        "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
-        "date": "2026-12-23T12:36:17+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "综合",
-          "财经"
-        ],
-        "sources": [
-          "BBC Business",
-          "BBC World"
         ],
         "source_count": 2,
         "observed_days": 1
@@ -810,6 +810,22 @@
           "observed_days": 2
         },
         {
+          "title": "China warns of global economic chaos over US chip law",
+          "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+          "date": "2026-12-25T14:01:20+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
           "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo",
           "date": "2026-12-24T03:20:17+00:00",
@@ -875,20 +891,6 @@
           "title": "中國遊客微信談「海參崴是中國領土」遭俄羅斯罰款：一座城市的歷史與現實",
           "link": "https://www.bbc.com/zhongwen/articles/cqkggrg4z4mzo/trad",
           "date": "2026-12-25T10:08:52+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合"
-          ],
-          "sources": [
-            "BBC 中文"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "平安夜變長津湖勝利日？中國加碼收緊聖誕節慶活動",
-          "link": "https://www.bbc.com/zhongwen/articles/crx224dz7lx6o/trad",
-          "date": "2026-12-25T07:43:37+00:00",
           "date_is_observed": false,
           "categories": [
             "综合"
@@ -964,6 +966,22 @@
           ],
           "source_count": 2,
           "observed_days": 2
+        },
+        {
+          "title": "China warns of global economic chaos over US chip law",
+          "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+          "date": "2026-12-25T14:01:20+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
         },
         {
           "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
@@ -1042,28 +1060,14 @@
           ],
           "source_count": 1,
           "observed_days": 3
-        },
-        {
-          "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-          "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
-          "date": "2026-12-24T11:22:53+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "BBC Business"
-          ],
-          "source_count": 1,
-          "observed_days": 3
         }
       ]
     }
   },
   "month": {
     "start": "2026-12-01T00:00:00+08:00",
-    "end": "2026-12-25T19:53:35+00:00",
-    "total": 2567,
+    "end": "2026-12-26T00:05:43+00:00",
+    "total": 2579,
     "items": [
       {
         "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
@@ -1916,6 +1920,22 @@
           "observed_days": 2
         },
         {
+          "title": "China warns of global economic chaos over US chip law",
+          "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+          "date": "2026-12-25T14:01:20+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
           "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo",
           "date": "2026-12-24T03:20:17+00:00",
@@ -1935,22 +1955,6 @@
           "title": "Anthropic's internal AI agents could cheat safety controls, report says",
           "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
           "date": "2026-12-23T12:36:17+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "China vows measures against US laws to restrict AI chip exports",
-          "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
-          "date": "2026-12-21T15:54:41+00:00",
           "date_is_observed": false,
           "categories": [
             "综合",
@@ -2078,6 +2082,22 @@
           "observed_days": 2
         },
         {
+          "title": "China warns of global economic chaos over US chip law",
+          "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+          "date": "2026-12-25T14:01:20+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
           "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo",
           "date": "2026-12-24T03:20:17+00:00",
@@ -2097,22 +2117,6 @@
           "title": "Anthropic's internal AI agents could cheat safety controls, report says",
           "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
           "date": "2026-12-23T12:36:17+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "China vows measures against US laws to restrict AI chip exports",
-          "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
-          "date": "2026-12-21T15:54:41+00:00",
           "date_is_observed": false,
           "categories": [
             "综合",
