@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T21:55:34+00:00",
+  "updated": "2026-12-27T01:34:51+00:00",
   "sources": [
     {
       "name": "BBC 中文",
@@ -39,6 +39,16 @@
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "items": [
         {
+          "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+          "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-27T00:38:41+00:00"
+        },
+        {
+          "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+          "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-27T00:40:13+00:00"
+        },
+        {
           "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
           "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-26T13:05:14+00:00"
@@ -49,19 +59,9 @@
           "date": "2026-12-26T16:48:08+00:00"
         },
         {
-          "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-          "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-26T21:38:10+00:00"
-        },
-        {
           "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
           "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-26T19:03:59+00:00"
-        },
-        {
-          "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-          "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-26T18:27:47+00:00"
         }
       ]
     },
@@ -295,29 +295,29 @@
       "url": "https://hnrss.org/frontpage?count=10",
       "items": [
         {
-          "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
-          "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-          "date": "2026-12-26T21:18:28+00:00"
+          "title": "US bill would require identity checks to download certain AI models",
+          "link": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+          "date": "2026-12-26T23:38:35+00:00"
         },
         {
-          "title": "Embrace the suck",
-          "link": "https://arslan.io/2026/12/25/embrace-the-suck/",
-          "date": "2026-12-26T21:16:53+00:00"
+          "title": "The Art of the Holzhausen",
+          "link": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+          "date": "2026-12-26T23:19:56+00:00"
         },
         {
-          "title": "UK Pirate Radio – Archive of British pirate radio stations",
-          "link": "https://ukpirateradio.co.uk/",
-          "date": "2026-12-26T20:44:20+00:00"
+          "title": "Ask HN: What skills do you want to develop or improve in 2027?",
+          "link": "https://news.ycombinator.com/item?id=51067587",
+          "date": "2026-12-26T22:31:58+00:00"
         },
         {
-          "title": "C/C++: Faster Than Light Compiler",
-          "link": "https://rysana.com/ftlc",
-          "date": "2026-12-26T20:23:20+00:00"
+          "title": "State of Obsidian 2026",
+          "link": "https://obsidian.md/2026/",
+          "date": "2026-12-26T21:54:54+00:00"
         },
         {
-          "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-          "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-          "date": "2026-12-26T17:35:31+00:00"
+          "title": "Reflections on Gandhi (1949)",
+          "link": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
+          "date": "2026-12-26T21:38:21+00:00"
         }
       ]
     },
@@ -332,14 +332,14 @@
           "date": "2026-12-26T13:41:39+00:00"
         },
         {
-          "title": "Glibc cbrt is not monotonic",
-          "link": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
-          "date": "2026-12-26T15:02:29+00:00"
-        },
-        {
           "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
           "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
           "date": "2026-12-26T19:56:57+00:00"
+        },
+        {
+          "title": "Glibc cbrt is not monotonic",
+          "link": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+          "date": "2026-12-26T15:02:29+00:00"
         },
         {
           "title": "Moonotype, a font that runs Lua",
@@ -359,29 +359,29 @@
       "url": "https://www.v2ex.com/index.xml",
       "items": [
         {
-          "title": "[问与答] 美国电信运营商｜Tello｜激活｜国际漫游｜WiFi Calling",
-          "link": "https://www.v2ex.com/t/1267885#reply0",
-          "date": "2026-12-26T19:45:08+00:00"
+          "title": "[推广] 半小时，1 个主 Agent 带 4 个分身，在浏览器里盖了座 3D 物流中心（在线可逛）",
+          "link": "https://www.v2ex.com/t/1267895#reply0",
+          "date": "2026-12-27T01:26:51+00:00"
         },
         {
-          "title": "[分享创造] 还是给 Emby 观影助手加了内置播放器，macOS GitHub 版依旧完全免费",
-          "link": "https://www.v2ex.com/t/1267884#reply0",
-          "date": "2026-12-26T19:00:14+00:00"
+          "title": "[VXNA] 申请重新收录 https://feed.gxhaosoft.online/",
+          "link": "https://www.v2ex.com/t/1267894#reply0",
+          "date": "2026-12-27T01:26:13+00:00"
         },
         {
-          "title": "[信息安全] Debian anacron 遭到精心设计的后门攻击，影响 2.3-46 ~ 2.3-53",
-          "link": "https://www.v2ex.com/t/1267883#reply2",
-          "date": "2026-12-26T18:43:25+00:00"
+          "title": "[推广] 这个 Muse 免费 TG 机器人可以领 120 亿 token……",
+          "link": "https://www.v2ex.com/t/1267893#reply0",
+          "date": "2026-12-27T01:15:18+00:00"
         },
         {
-          "title": "[分享创造] 做了个水果配色小游戏，隐藏匹配度后，你能用三次机会调出草莓红吗？",
-          "link": "https://www.v2ex.com/t/1267882#reply0",
-          "date": "2026-12-26T18:41:24+00:00"
+          "title": "[分享创造] 有迹 CuePhoto 招募 30 位非国行 iPhone 用户，测试系统内置 AI 打标",
+          "link": "https://www.v2ex.com/t/1267892#reply0",
+          "date": "2026-12-27T01:06:12+00:00"
         },
         {
-          "title": "[东莞] 做了一个网站,东莞买男装的价格参考(这不算推广吧,无盈利)",
-          "link": "https://www.v2ex.com/t/1267880#reply0",
-          "date": "2026-12-26T18:01:56+00:00"
+          "title": "[OpenAI] codex: 无法显示此回复 我们会格外谨慎地处理某些网络安全请求。开展经授权的安全工作时，可使用可信访问",
+          "link": "https://www.v2ex.com/t/1267891#reply2",
+          "date": "2026-12-27T00:46:21+00:00"
         }
       ]
     },

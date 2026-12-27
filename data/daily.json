@@ -1,43 +1,56 @@
 {
-  "updated": "2026-12-26T21:55:34+00:00",
+  "updated": "2026-12-27T01:34:51+00:00",
   "leetcode": {
-    "date": "2026-12-26",
-    "id": "3842",
-    "title": "Toggle Light Bulbs",
-    "titleEn": "Toggle Light Bulbs",
-    "slug": "toggle-light-bulbs",
+    "date": "2026-12-27",
+    "id": "3894",
+    "title": "Traffic Signal Color",
+    "titleEn": "Traffic Signal Color",
+    "slug": "traffic-signal-color",
     "difficulty": "Easy",
     "tags": [
-      "Array",
-      "Hash Table",
-      "Sorting",
+      "Math",
+      "String",
       "Simulation"
     ],
-    "link": "https://leetcode.com/problems/toggle-light-bulbs/",
+    "link": "https://leetcode.com/problems/traffic-signal-color/",
     "source": "https://leetcode.com"
   },
   "english": {
-    "title": "Downtown Line",
-    "text": "The Downtown Line (DTL) is a rail line on the Singapore Mass Rapid Transit (MRT) system. Operated by SBS Transit, the line runs from Bukit Panjang station in the north-west of the country towards Sungei Bedok station in the east, while also making a loop around the city centre. Coloured blue on the rail map, the DTL is the fifth MRT line on the network.",
-    "words": 65,
-    "url": "https://en.wikipedia.org/wiki/Downtown_Line",
-    "date": "2026-12-26",
+    "title": "Deadalive",
+    "text": "\"Deadalive\" is the fifteenth episode of the eighth season of the science fiction television series The X-Files. It was written by executive producers Chris Carter and Frank Spotnitz, and was directed by Tony Wharmby. It explores the series' alien mythology story arc. Following its North American premiere on April 1, 2001, it received a Nielsen household rating of 7.3 and was watched by 12.4 million viewers. It garnered mixed reviews; while most critics were happy with the return of actor David Duchovny, some criticized the episode's plot holes. It later won the show's last Emmy Award, for Outstanding Makeup.",
+    "words": 99,
+    "url": "https://en.wikipedia.org/wiki/Deadalive",
+    "date": "2026-12-27",
     "source": "Wikipedia 每日精选条目",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "video": {
-    "title": "Lima",
-    "creator": "Bryan (Julien)",
-    "year": "1944",
-    "url": "https://archive.org/download/0040_Lima_16_10_06_00/0040_Lima_16_10_06_00-0009.m4v",
-    "page": "https://archive.org/details/0040_Lima_16_10_06_00",
-    "date": "2026-12-26",
+    "title": "Home Movie: 11209: Election, Christmas and Family, 1936",
+    "creator": "",
+    "year": "1936",
+    "url": "https://archive.org/download/HMElectionChristmas11209/11209.mp4",
+    "page": "https://archive.org/details/HMElectionChristmas11209",
+    "date": "2026-12-27",
     "source": "Internet Archive · Prelinger Archives",
     "license": "公有领域",
     "licenseUrl": "https://archive.org/details/prelinger"
   },
   "music": [
+    {
+      "title": "something like bitter-bitter symphony",
+      "artist": "the hardliner",
+      "url": "https://archive.org/download/20k202/01-the_hardliner_-_something_like_bitter-bitter_symphony.mp3",
+      "page": "https://archive.org/details/20k202",
+      "license": "http://creativecommons.org/licenses/by-nc-sa/2.5/"
+    },
+    {
+      "title": "Andre Darius & Riley Theodore - Recombinations",
+      "artist": "",
+      "url": "https://archive.org/download/HAZE371/1%20Secret%20Sputnik%20%28with%20Abby%20Barrett%29.mp3",
+      "page": "https://archive.org/details/HAZE371",
+      "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
+    },
     {
       "title": "275DIYChurch_Just STAaaRT (333)",
       "artist": "G:O;D animal queen",
@@ -46,81 +59,67 @@
       "license": "http://creativecommons.org/licenses/by-nc-sa/2.5/co/"
     },
     {
-      "title": "332DIYChurch Radio Fogmachine",
-      "artist": "G:O;D",
-      "url": "https://archive.org/download/332DIYChurch/332DIYChurch_RadioFogmachine.mp3",
-      "page": "https://archive.org/details/332DIYChurch",
-      "license": "http://creativecommons.org/licenses/by-nc-sa/2.1/jp/"
+      "title": "No No No",
+      "artist": "GwennyLOL",
+      "url": "https://archive.org/download/2023-06-05-0wv-kleki/no%20no%20no.mp3",
+      "page": "https://archive.org/details/2023-06-05-0wv-kleki",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     },
     {
-      "title": "(2020-10) 2020 - 10",
-      "artist": "2020",
-      "url": "https://archive.org/download/2020-10-2020-10_202308/%282020-10%29%2001.%202020%20-%20Racine_10.mp3",
-      "page": "https://archive.org/details/2020-10-2020-10_202308",
-      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
-    },
-    {
-      "title": "self/noise #1: «Utopías constituyentes: Ultra-red»",
-      "artist": "Acoustic Mirror",
-      "url": "https://archive.org/download/20130313Selfnoise1/2013-03-13_selfnoise1.mp3",
-      "page": "https://archive.org/details/20130313Selfnoise1",
-      "license": "http://creativecommons.org/licenses/by-sa/3.0/"
-    },
-    {
-      "title": "Various - Doomscapers Vol.3",
+      "title": "VeDaKR-Pred Osle",
       "artist": "",
-      "url": "https://archive.org/download/RAWCOFFIN170/01%20Fractured%20Persona%20-%20Grey%20Bleeding%20Anguish.mp3",
-      "page": "https://archive.org/details/RAWCOFFIN170",
-      "license": "Creative Commons"
-    },
-    {
-      "title": "The Endless / 134",
-      "artist": "Pascow",
-      "url": "https://archive.org/download/442-net7-08sep/a-the-endless.mp3",
-      "page": "https://archive.org/details/442-net7-08sep",
-      "license": "Creative Commons"
-    },
-    {
-      "title": "La Plume - Untitled (20k035) 2003",
-      "artist": "",
-      "url": "https://archive.org/download/20k035/20k035-La_Plume-01-untitled.mp3",
-      "page": "https://archive.org/details/20k035",
-      "license": "http://creativecommons.org/licenses/publicdomain/"
-    },
-    {
-      "title": "[45RPM013/2009]: AHTICTAP - GOOD QI SINGLE",
-      "artist": "AHTICTAP",
-      "url": "https://archive.org/download/45rpm0132009Ahtictap-GoodQiSingle/0145rpm013_AHTICTAP_-_Good_Qi_original.mp3",
-      "page": "https://archive.org/details/45rpm0132009Ahtictap-GoodQiSingle",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
-    },
-    {
-      "title": "AAR00077",
-      "artist": "peterplague",
-      "url": "https://archive.org/download/AAR00077/01.MyChaoticPony.mp3",
-      "page": "https://archive.org/details/AAR00077",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
-    },
-    {
-      "title": "Vexion - Vacant Vehicle [inpuj044]",
-      "artist": "vexion",
-      "url": "https://archive.org/download/44inpuj/vv2.mp3",
-      "page": "https://archive.org/details/44inpuj",
-      "license": "Creative Commons"
-    },
-    {
-      "title": "2010HATUMODE MIX",
-      "artist": "Koon Denpa",
-      "url": "https://archive.org/download/2010hatumodeMix/ITabla4.mp3",
-      "page": "https://archive.org/details/2010hatumodeMix",
+      "url": "https://archive.org/download/HAZE201/01.mp3",
+      "page": "https://archive.org/details/HAZE201",
       "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
     },
     {
-      "title": "deemage - synthetic type of psychedelic funkin (20k073) 2004",
+      "title": "QuSNG009 - Mirko Andreloli and Father - Untitled",
+      "artist": "Mirko Andreloli and Father",
+      "url": "https://archive.org/download/Qusng009-MirkoAndeloliAndFather-Untitled/Qusng009-MirkoAndreloliAndFather-Untitled.mp3",
+      "page": "https://archive.org/details/Qusng009-MirkoAndeloliAndFather-Untitled",
+      "license": "http://creativecommons.org/licenses/by-nc-nd/2.5/it/"
+    },
+    {
+      "title": "Hell Garbage / Scrotum Elf - \"Split\"",
+      "artist": "Hell Garbage/Scrotum Elf",
+      "url": "https://archive.org/download/HellGarbageScrotumElf-split/01_hellGarbage-MorningGatorade.mp3",
+      "page": "https://archive.org/details/HellGarbageScrotumElf-split",
+      "license": "Creative Commons"
+    },
+    {
+      "title": "SUPERELVIS - Kiss Me When You Dance",
+      "artist": "Superelvis",
+      "url": "https://archive.org/download/16rpm_sup_kiss/16rpm_sup_kiss_a1_master.mp3",
+      "page": "https://archive.org/details/16rpm_sup_kiss",
+      "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
+    },
+    {
+      "title": "DolCHi - Nino. Only Sopranino Sax",
       "artist": "",
-      "url": "https://archive.org/download/20k073/20k073-deemage-01-brain-dehydration.mp3",
-      "page": "https://archive.org/details/20k073",
-      "license": "http://creativecommons.org/licenses/publicdomain/"
+      "url": "https://archive.org/download/HAZE303/01.mp3",
+      "page": "https://archive.org/details/HAZE303",
+      "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
+    },
+    {
+      "title": "Tupolev - Tupolev EP [12rec.017]",
+      "artist": "Tupolev (Holy, Vatagin, Scholler;Schweighart)",
+      "url": "https://archive.org/download/12rec.017/01_Tupolev_-_8point917.mp3",
+      "page": "https://archive.org/details/12rec.017",
+      "license": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+    },
+    {
+      "title": "Happy Fokin People",
+      "artist": "Flying baba 747",
+      "url": "https://archive.org/download/HappyFokinpeople/0101.mp3",
+      "page": "https://archive.org/details/HappyFokinpeople",
+      "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
+    },
+    {
+      "title": "0. / Above An Eternity - Above An Zero",
+      "artist": "",
+      "url": "https://archive.org/download/RAWCOFFIN178/01%200.%20-%2000000%20-%20Follicular%20Cyst%20-%20Overgrowth%20Of%20Holes%20%28Corroding%20Mix%29.mp3",
+      "page": "https://archive.org/details/RAWCOFFIN178",
+      "license": "Creative Commons"
     }
   ]
 }
