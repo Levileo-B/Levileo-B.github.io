@@ -1,58 +1,56 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-26T07:49:28.684104+00:00",
-  "attempted_at": "2026-12-26T07:49:28.684104+00:00",
+  "updated": "2026-12-27T07:46:38.202586+00:00",
+  "attempted_at": "2026-12-27T07:46:38.202586+00:00",
   "sources": [
     {
       "journal_id": "frontiers",
-      "status": "partial",
-      "last_success": "2026-12-26T07:49:28.684104+00:00",
-      "errors": [
-        "navigation: TimeoutError"
-      ]
+      "status": "ok",
+      "last_success": "2026-12-27T07:46:38.202586+00:00",
+      "errors": []
     },
     {
       "journal_id": "isprs",
       "status": "ok",
-      "last_success": "2026-12-26T07:49:28.684104+00:00",
+      "last_success": "2026-12-27T07:46:38.202586+00:00",
       "errors": []
     },
     {
       "journal_id": "jfr",
       "status": "ok",
-      "last_success": "2026-12-26T07:49:28.684104+00:00",
+      "last_success": "2026-12-27T07:46:38.202586+00:00",
       "errors": []
     },
     {
       "journal_id": "ral",
-      "status": "ok",
-      "last_success": "2026-12-26T07:49:28.684104+00:00",
-      "errors": []
+      "status": "partial",
+      "last_success": "2026-12-27T07:46:38.202586+00:00",
+      "errors": [
+        "point-cloud: HTTPError 429"
+      ]
     },
     {
       "journal_id": "ras",
       "status": "ok",
-      "last_success": "2026-12-26T07:49:28.684104+00:00",
+      "last_success": "2026-12-27T07:46:38.202586+00:00",
       "errors": []
     },
     {
       "journal_id": "remote-sensing",
       "status": "ok",
-      "last_success": "2026-12-26T07:49:28.684104+00:00",
+      "last_success": "2026-12-27T07:46:38.202586+00:00",
       "errors": []
     },
     {
       "journal_id": "scientific-reports",
-      "status": "partial",
-      "last_success": "2026-12-26T07:49:28.684104+00:00",
-      "errors": [
-        "point-cloud: TimeoutError"
-      ]
+      "status": "ok",
+      "last_success": "2026-12-27T07:46:38.202586+00:00",
+      "errors": []
     },
     {
       "journal_id": "tro",
       "status": "ok",
-      "last_success": "2026-12-26T07:49:28.684104+00:00",
+      "last_success": "2026-12-27T07:46:38.202586+00:00",
       "errors": []
     }
   ],
