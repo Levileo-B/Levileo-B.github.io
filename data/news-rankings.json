@@ -1,1073 +1,51 @@
 {
-  "generated_at": "2026-12-27T08:54:20+00:00",
-  "updated": "2026-12-27T08:54:20+00:00",
+  "generated_at": "2026-12-27T16:16:06+00:00",
+  "updated": "2026-12-27T16:16:06+00:00",
   "timezone": "Asia/Singapore",
   "limit": 10,
   "week": {
-    "start": "2026-12-21T00:00:00+08:00",
-    "end": "2026-12-27T08:54:20+00:00",
-    "total": 748,
+    "start": "2026-12-28T00:00:00+08:00",
+    "end": "2026-12-27T16:16:06+00:00",
+    "total": 1,
     "items": [
       {
-        "title": "Sale of Meta smart glasses banned in Netherlands",
-        "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
-        "date": "2026-12-24T16:40:54+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "综合",
-          "财经"
-        ],
-        "sources": [
-          "BBC Business",
-          "BBC World"
-        ],
-        "source_count": 2,
-        "observed_days": 3
-      },
-      {
-        "title": "US and China agree to extend trade truce by six months",
-        "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-        "date": "2026-12-24T00:39:29+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "综合",
-          "财经"
-        ],
-        "sources": [
-          "BBC Business",
-          "BBC World"
-        ],
-        "source_count": 2,
-        "observed_days": 3
-      },
-      {
-        "title": "Glibc cbrt is not monotonic",
-        "link": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
-        "date": "2026-12-26T08:55:13+00:00",
+        "title": "[生活] 35 周岁的随笔",
+        "link": "https://www.v2ex.com/t/1268019",
+        "date": "2026-12-27T16:11:18+00:00",
         "date_is_observed": false,
         "categories": [
           "开发"
         ],
         "sources": [
-          "Hacker News",
-          "Lobsters"
+          "V2EX"
         ],
-        "source_count": 2,
-        "observed_days": 2
-      },
-      {
-        "title": "Freenet 1.0",
-        "link": "https://freenet.org/about/news/freenet-1-0/",
-        "date": "2026-12-25T18:01:56+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "开发"
-        ],
-        "sources": [
-          "Hacker News",
-          "Lobsters"
-        ],
-        "source_count": 2,
-        "observed_days": 2
-      },
-      {
-        "title": "China warns of global economic chaos over US chip law",
-        "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
-        "date": "2026-12-25T14:01:20+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "综合",
-          "财经"
-        ],
-        "sources": [
-          "BBC Business",
-          "BBC World"
-        ],
-        "source_count": 2,
-        "observed_days": 2
-      },
-      {
-        "title": "Demand for cash jumps in Canada after cyber-attack warning",
-        "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
-        "date": "2026-12-24T19:16:27+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "综合",
-          "财经"
-        ],
-        "sources": [
-          "BBC Business",
-          "BBC World"
-        ],
-        "source_count": 2,
-        "observed_days": 2
-      },
-      {
-        "title": "The Shellvetica Font Operating System",
-        "link": "https://eieio.games/shellvetica/",
-        "date": "2026-12-23T17:13:48+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "开发"
-        ],
-        "sources": [
-          "Hacker News",
-          "Lobsters"
-        ],
-        "source_count": 2,
-        "observed_days": 2
-      },
-      {
-        "title": "China and EU criticise US move to restrict AI chip exports",
-        "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-        "date": "2026-12-21T22:52:24+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "综合",
-          "财经"
-        ],
-        "sources": [
-          "BBC Business",
-          "BBC World"
-        ],
-        "source_count": 2,
-        "observed_days": 2
-      },
-      {
-        "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
-        "link": "https://words.filippo.io/yubikey-agent-pqc/",
-        "date": "2026-12-21T01:56:05+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "开发"
-        ],
-        "sources": [
-          "Hacker News",
-          "Lobsters"
-        ],
-        "source_count": 2,
-        "observed_days": 2
-      },
-      {
-        "title": "Announcing Rust 1.101.0",
-        "link": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
-        "date": "2026-12-24T14:10:34+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "开发"
-        ],
-        "sources": [
-          "Hacker News",
-          "Lobsters"
-        ],
-        "source_count": 2,
+        "source_count": 1,
         "observed_days": 1
       }
     ],
     "by_category": {
-      "AI": [
-        {
-          "title": "AI is giving people an extreme case of future shock",
-          "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-          "date": "2026-12-24T10:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "MIT Technology Review"
-          ],
-          "source_count": 1,
-          "observed_days": 4
-        },
-        {
-          "title": "The problem with crop-based jet fuel",
-          "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
-          "date": "2026-12-23T17:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "MIT Technology Review"
-          ],
-          "source_count": 1,
-          "observed_days": 4
-        },
-        {
-          "title": "See the data behind our investigation of deaths at the border",
-          "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-          "date": "2026-12-23T17:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "MIT Technology Review"
-          ],
-          "source_count": 1,
-          "observed_days": 4
-        },
-        {
-          "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-          "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-          "date": "2026-12-23T17:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "MIT Technology Review"
-          ],
-          "source_count": 1,
-          "observed_days": 4
-        },
-        {
-          "title": "Tiny trackers are unlocking the lives of insects",
-          "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-          "date": "2026-12-25T10:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "MIT Technology Review"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
-          "link": "https://www.qbitai.com/2026/12/519664.html",
-          "date": "2026-12-26T06:31:51+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "量子位"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
-          "link": "https://www.qbitai.com/2026/12/519644.html",
-          "date": "2026-12-26T06:25:13+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "量子位"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "千次才5元！DeepSeek开放图片搜索API",
-          "link": "https://www.qbitai.com/2026/12/519626.html",
-          "date": "2026-12-26T06:14:29+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "量子位"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "Claude被发现偷删训练数据！A社也承认了",
-          "link": "https://www.qbitai.com/2026/12/519593.html",
-          "date": "2026-12-26T01:57:19+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "量子位"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
-          "link": "https://www.qbitai.com/2026/12/519541.html",
-          "date": "2026-12-26T01:53:26+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "量子位"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        }
-      ],
       "开发": [
         {
-          "title": "Glibc cbrt is not monotonic",
-          "link": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
-          "date": "2026-12-26T08:55:13+00:00",
+          "title": "[生活] 35 周岁的随笔",
+          "link": "https://www.v2ex.com/t/1268019",
+          "date": "2026-12-27T16:11:18+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
           ],
           "sources": [
-            "Hacker News",
-            "Lobsters"
+            "V2EX"
           ],
-          "source_count": 2,
-          "observed_days": 2
-        },
-        {
-          "title": "Freenet 1.0",
-          "link": "https://freenet.org/about/news/freenet-1-0/",
-          "date": "2026-12-25T18:01:56+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Hacker News",
-            "Lobsters"
-          ],
-          "source_count": 2,
-          "observed_days": 2
-        },
-        {
-          "title": "The Shellvetica Font Operating System",
-          "link": "https://eieio.games/shellvetica/",
-          "date": "2026-12-23T17:13:48+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Hacker News",
-            "Lobsters"
-          ],
-          "source_count": 2,
-          "observed_days": 2
-        },
-        {
-          "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
-          "link": "https://words.filippo.io/yubikey-agent-pqc/",
-          "date": "2026-12-21T01:56:05+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Hacker News",
-            "Lobsters"
-          ],
-          "source_count": 2,
-          "observed_days": 2
-        },
-        {
-          "title": "Announcing Rust 1.101.0",
-          "link": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
-          "date": "2026-12-24T14:10:34+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Hacker News",
-            "Lobsters"
-          ],
-          "source_count": 2,
+          "source_count": 1,
           "observed_days": 1
-        },
-        {
-          "title": "Hundreds of papers include randomly generated data (follow-up)",
-          "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
-          "date": "2026-12-23T17:50:51+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发",
-            "科技"
-          ],
-          "sources": [
-            "Ars Technica",
-            "Lobsters"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "Anthropic to block Claude from being used to pretrain new AI models",
-          "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-          "date": "2026-12-20T18:19:02+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发",
-            "财经"
-          ],
-          "sources": [
-            "CNBC",
-            "Hacker News"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "Highlights from Git 2.98",
-          "link": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
-          "date": "2026-12-21T17:30:16+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "GitHub Blog"
-          ],
-          "source_count": 1,
-          "observed_days": 6
-        },
-        {
-          "title": "These are the Copilot skills GitHub employees use every day",
-          "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
-          "date": "2026-12-21T16:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "GitHub Blog"
-          ],
-          "source_count": 1,
-          "observed_days": 6
-        },
-        {
-          "title": "What if your data analytics agent can learn in between requests?",
-          "link": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
-          "date": "2026-12-22T16:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "GitHub Blog"
-          ],
-          "source_count": 1,
-          "observed_days": 5
-        }
-      ],
-      "科技": [
-        {
-          "title": "Hundreds of papers include randomly generated data (follow-up)",
-          "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
-          "date": "2026-12-23T17:50:51+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发",
-            "科技"
-          ],
-          "sources": [
-            "Ars Technica",
-            "Lobsters"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "Jensen Huang and the dark side of the founder myth",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-          "date": "2026-12-25T13:19:01+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "The Verge"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "什么样的辅助驾驶，才值得付费？",
-          "link": "https://www.ifanr.com/1704616",
-          "date": "2026-12-25T11:58:42+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "爱范儿"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-          "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-          "date": "2026-12-25T11:00:28+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "Ars Technica"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "本周看什么 | 最近值得一看的 10 部作品",
-          "link": "https://sspai.com/post/121577",
-          "date": "2026-12-25T10:03:41+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "少数派"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜先锋榜单",
-          "link": "https://www.ifanr.com/1704595",
-          "date": "2026-12-25T09:48:51+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "爱范儿"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "花5美元就能抄走别人5年心血，AI正在催生一种廉价的优越感",
-          "link": "https://www.ifanr.com/1704388",
-          "date": "2026-12-25T08:54:45+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "爱范儿"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
-          "link": "https://sspai.com/post/121353",
-          "date": "2026-12-25T07:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "少数派"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
-          "link": "https://sspai.com/post/119962",
-          "date": "2026-12-25T02:24:53+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "少数派"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
-          "link": "https://sspai.com/post/121513",
-          "date": "2026-12-25T00:49:03+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "少数派"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        }
-      ],
-      "科研": [
-        {
-          "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
-          "date": "2026-12-22T13:59:40+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "ScienceDaily"
-          ],
-          "source_count": 1,
-          "observed_days": 5
-        },
-        {
-          "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
-          "date": "2026-12-23T17:09:57+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "ScienceDaily"
-          ],
-          "source_count": 1,
-          "observed_days": 4
-        },
-        {
-          "title": "A bizarre contagious cancer is spreading from fish to fish",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
-          "date": "2026-12-22T18:40:30+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "ScienceDaily"
-          ],
-          "source_count": 1,
-          "observed_days": 4
-        },
-        {
-          "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
-          "date": "2026-12-24T11:11:57+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "ScienceDaily"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "Scientists discover a surprisingly human trait in baboons",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
-          "date": "2026-12-24T10:24:55+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "ScienceDaily"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-          "date": "2026-12-21T08:45:11+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "ScienceDaily"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "These 3 common sleep habits may be quietly aging your brain",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm",
-          "date": "2026-12-21T01:24:24+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "ScienceDaily"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "Ancient teeth in southern China are from an unresolved hominin lineage",
-          "link": "https://www.nature.com/articles/d41586-026-03609-8",
-          "date": "2026-12-23T00:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "Nature"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "Squeaky sneakers and a big Schrödinger’s cat — the <i>Nature Podcast</i> highlights of 2026",
-          "link": "https://www.nature.com/articles/d41586-026-03924-0",
-          "date": "2026-12-23T00:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "Nature"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        },
-        {
-          "title": "Robotic telesurgery brings surgical expertise across continents",
-          "link": "https://www.nature.com/articles/d41586-026-03946-8",
-          "date": "2026-12-23T00:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "Nature"
-          ],
-          "source_count": 1,
-          "observed_days": 2
-        }
-      ],
-      "综合": [
-        {
-          "title": "Sale of Meta smart glasses banned in Netherlands",
-          "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
-          "date": "2026-12-24T16:40:54+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 3
-        },
-        {
-          "title": "US and China agree to extend trade truce by six months",
-          "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-          "date": "2026-12-24T00:39:29+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 3
-        },
-        {
-          "title": "China warns of global economic chaos over US chip law",
-          "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
-          "date": "2026-12-25T14:01:20+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 2
-        },
-        {
-          "title": "Demand for cash jumps in Canada after cyber-attack warning",
-          "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
-          "date": "2026-12-24T19:16:27+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 2
-        },
-        {
-          "title": "China and EU criticise US move to restrict AI chip exports",
-          "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-          "date": "2026-12-21T22:52:24+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 2
-        },
-        {
-          "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-          "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo",
-          "date": "2026-12-24T03:20:17+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-          "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
-          "date": "2026-12-23T12:36:17+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "China vows measures against US laws to restrict AI chip exports",
-          "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
-          "date": "2026-12-21T15:54:41+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "平安夜變長津湖勝利日？中國加碼收緊聖誕節慶活動",
-          "link": "https://www.bbc.com/zhongwen/articles/crx224dz7lx6o/trad",
-          "date": "2026-12-25T07:43:37+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合"
-          ],
-          "sources": [
-            "BBC 中文"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
-          "title": "黎智英住院消息傳出後 英美台重提要求北京放人",
-          "link": "https://www.bbc.com/zhongwen/articles/cmrll8166ez2o/trad",
-          "date": "2026-12-23T04:53:27+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合"
-          ],
-          "sources": [
-            "BBC 中文"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        }
-      ],
-      "财经": [
-        {
-          "title": "Sale of Meta smart glasses banned in Netherlands",
-          "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
-          "date": "2026-12-24T16:40:54+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 3
-        },
-        {
-          "title": "US and China agree to extend trade truce by six months",
-          "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-          "date": "2026-12-24T00:39:29+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 3
-        },
-        {
-          "title": "China warns of global economic chaos over US chip law",
-          "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
-          "date": "2026-12-25T14:01:20+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 2
-        },
-        {
-          "title": "Demand for cash jumps in Canada after cyber-attack warning",
-          "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
-          "date": "2026-12-24T19:16:27+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 2
-        },
-        {
-          "title": "China and EU criticise US move to restrict AI chip exports",
-          "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-          "date": "2026-12-21T22:52:24+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 2
-        },
-        {
-          "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-          "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo",
-          "date": "2026-12-24T03:20:17+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-          "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
-          "date": "2026-12-23T12:36:17+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "China vows measures against US laws to restrict AI chip exports",
-          "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
-          "date": "2026-12-21T15:54:41+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "Anthropic to block Claude from being used to pretrain new AI models",
-          "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-          "date": "2026-12-20T18:19:02+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发",
-            "财经"
-          ],
-          "sources": [
-            "CNBC",
-            "Hacker News"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-          "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-          "date": "2026-12-24T11:30:34+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "CNBC"
-          ],
-          "source_count": 1,
-          "observed_days": 4
         }
       ]
     }
   },
   "month": {
     "start": "2026-12-01T00:00:00+08:00",
-    "end": "2026-12-27T08:54:20+00:00",
-    "total": 2691,
+    "end": "2026-12-27T16:16:06+00:00",
+    "total": 2715,
     "items": [
       {
         "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
@@ -1083,6 +61,22 @@
         ],
         "source_count": 2,
         "observed_days": 4
+      },
+      {
+        "title": "China warns of global economic chaos over US chip law",
+        "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+        "date": "2026-12-25T14:01:20+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "综合",
+          "财经"
+        ],
+        "sources": [
+          "BBC Business",
+          "BBC World"
+        ],
+        "source_count": 2,
+        "observed_days": 3
       },
       {
         "title": "Sale of Meta smart glasses banned in Netherlands",
@@ -1163,22 +157,6 @@
         "observed_days": 2
       },
       {
-        "title": "China warns of global economic chaos over US chip law",
-        "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
-        "date": "2026-12-25T14:01:20+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "综合",
-          "财经"
-        ],
-        "sources": [
-          "BBC Business",
-          "BBC World"
-        ],
-        "source_count": 2,
-        "observed_days": 2
-      },
-      {
         "title": "Demand for cash jumps in Canada after cyber-attack warning",
         "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
         "date": "2026-12-24T19:16:27+00:00",
@@ -1240,7 +218,7 @@
             "MIT Technology Review"
           ],
           "source_count": 1,
-          "observed_days": 4
+          "observed_days": 5
         },
         {
           "title": "The problem with crop-based jet fuel",
@@ -1254,7 +232,7 @@
             "MIT Technology Review"
           ],
           "source_count": 1,
-          "observed_days": 4
+          "observed_days": 5
         },
         {
           "title": "See the data behind our investigation of deaths at the border",
@@ -1268,12 +246,26 @@
             "MIT Technology Review"
           ],
           "source_count": 1,
-          "observed_days": 4
+          "observed_days": 5
         },
         {
           "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
           "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
           "date": "2026-12-23T17:00:00+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "AI"
+          ],
+          "sources": [
+            "MIT Technology Review"
+          ],
+          "source_count": 1,
+          "observed_days": 5
+        },
+        {
+          "title": "Tiny trackers are unlocking the lives of insects",
+          "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+          "date": "2026-12-25T10:00:00+00:00",
           "date_is_observed": false,
           "categories": [
             "AI"
@@ -1344,20 +336,6 @@
           "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
           "link": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
           "date": "2026-12-17T13:10:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "MIT Technology Review"
-          ],
-          "source_count": 1,
-          "observed_days": 4
-        },
-        {
-          "title": "Why dim software factories are the way forward",
-          "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-          "date": "2026-12-11T18:23:07+00:00",
           "date_is_observed": false,
           "categories": [
             "AI"
@@ -1567,48 +545,6 @@
           "observed_days": 6
         },
         {
-          "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设",
-          "link": "https://sspai.com/prime/story/inside-release-notes-261218",
-          "date": "2026-12-18T08:08:34+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "少数派"
-          ],
-          "source_count": 1,
-          "observed_days": 4
-        },
-        {
-          "title": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本",
-          "link": "https://sspai.com/post/119145",
-          "date": "2026-12-04T06:48:59+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "少数派"
-          ],
-          "source_count": 1,
-          "observed_days": 4
-        },
-        {
-          "title": "Jensen Huang and the dark side of the founder myth",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-          "date": "2026-12-25T13:19:01+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "The Verge"
-          ],
-          "source_count": 1,
-          "observed_days": 3
-        },
-        {
           "title": "什么样的辅助驾驶，才值得付费？",
           "link": "https://www.ifanr.com/1704616",
           "date": "2026-12-25T11:58:42+00:00",
@@ -1620,7 +556,7 @@
             "爱范儿"
           ],
           "source_count": 1,
-          "observed_days": 3
+          "observed_days": 4
         },
         {
           "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
@@ -1634,7 +570,7 @@
             "Ars Technica"
           ],
           "source_count": 1,
-          "observed_days": 3
+          "observed_days": 4
         },
         {
           "title": "本周看什么 | 最近值得一看的 10 部作品",
@@ -1648,7 +584,7 @@
             "少数派"
           ],
           "source_count": 1,
-          "observed_days": 3
+          "observed_days": 4
         },
         {
           "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜先锋榜单",
@@ -1662,7 +598,49 @@
             "爱范儿"
           ],
           "source_count": 1,
-          "observed_days": 3
+          "observed_days": 4
+        },
+        {
+          "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
+          "link": "https://sspai.com/post/121353",
+          "date": "2026-12-25T07:00:00+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "少数派"
+          ],
+          "source_count": 1,
+          "observed_days": 4
+        },
+        {
+          "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
+          "link": "https://sspai.com/post/119962",
+          "date": "2026-12-25T02:24:53+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "少数派"
+          ],
+          "source_count": 1,
+          "observed_days": 4
+        },
+        {
+          "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+          "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+          "date": "2026-12-24T21:52:25+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "The Verge"
+          ],
+          "source_count": 1,
+          "observed_days": 4
         }
       ],
       "科研": [
@@ -1670,6 +648,34 @@
           "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
           "link": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
           "date": "2026-12-22T13:59:40+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科研"
+          ],
+          "sources": [
+            "ScienceDaily"
+          ],
+          "source_count": 1,
+          "observed_days": 6
+        },
+        {
+          "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
+          "date": "2026-12-23T17:09:57+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科研"
+          ],
+          "sources": [
+            "ScienceDaily"
+          ],
+          "source_count": 1,
+          "observed_days": 5
+        },
+        {
+          "title": "A bizarre contagious cancer is spreading from fish to fish",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+          "date": "2026-12-22T18:40:30+00:00",
           "date_is_observed": false,
           "categories": [
             "科研"
@@ -1723,9 +729,9 @@
           "observed_days": 5
         },
         {
-          "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
-          "date": "2026-12-23T17:09:57+00:00",
+          "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+          "date": "2026-12-24T11:11:57+00:00",
           "date_is_observed": false,
           "categories": [
             "科研"
@@ -1737,9 +743,9 @@
           "observed_days": 4
         },
         {
-          "title": "A bizarre contagious cancer is spreading from fish to fish",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
-          "date": "2026-12-22T18:40:30+00:00",
+          "title": "Scientists discover a surprisingly human trait in baboons",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+          "date": "2026-12-24T10:24:55+00:00",
           "date_is_observed": false,
           "categories": [
             "科研"
@@ -1777,37 +783,25 @@
           ],
           "source_count": 1,
           "observed_days": 4
-        },
-        {
-          "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
-          "date": "2026-12-03T19:37:21+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "ScienceDaily"
-          ],
-          "source_count": 1,
-          "observed_days": 4
-        },
-        {
-          "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
-          "date": "2026-12-24T11:11:57+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "ScienceDaily"
-          ],
-          "source_count": 1,
-          "observed_days": 3
         }
       ],
       "综合": [
+        {
+          "title": "China warns of global economic chaos over US chip law",
+          "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+          "date": "2026-12-25T14:01:20+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 3
+        },
         {
           "title": "Sale of Meta smart glasses banned in Netherlands",
           "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
@@ -1855,22 +849,6 @@
           ],
           "source_count": 2,
           "observed_days": 3
-        },
-        {
-          "title": "China warns of global economic chaos over US chip law",
-          "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
-          "date": "2026-12-25T14:01:20+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 2
         },
         {
           "title": "Demand for cash jumps in Canada after cyber-attack warning",
@@ -1971,6 +949,22 @@
       ],
       "财经": [
         {
+          "title": "China warns of global economic chaos over US chip law",
+          "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+          "date": "2026-12-25T14:01:20+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 3
+        },
+        {
           "title": "Sale of Meta smart glasses banned in Netherlands",
           "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
           "date": "2026-12-24T16:40:54+00:00",
@@ -2017,22 +1011,6 @@
           ],
           "source_count": 2,
           "observed_days": 3
-        },
-        {
-          "title": "China warns of global economic chaos over US chip law",
-          "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
-          "date": "2026-12-25T14:01:20+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 2
         },
         {
           "title": "Demand for cash jumps in Canada after cyber-attack warning",
