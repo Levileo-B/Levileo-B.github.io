@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28T08:15:51+00:00",
-  "updated": "2026-12-28T08:15:51+00:00",
+  "generated_at": "2026-12-28T19:14:02+00:00",
+  "updated": "2026-12-28T19:14:02+00:00",
   "timezone": "Asia/Singapore",
   "limit": 10,
   "week": {
     "start": "2026-12-28T00:00:00+08:00",
-    "end": "2026-12-28T08:15:51+00:00",
-    "total": 70,
+    "end": "2026-12-28T19:14:02+00:00",
+    "total": 110,
     "items": [
       {
         "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
@@ -22,7 +22,7 @@
           "BBC World"
         ],
         "source_count": 2,
-        "observed_days": 1
+        "observed_days": 2
       },
       {
         "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
@@ -38,7 +38,7 @@
           "BBC World"
         ],
         "source_count": 2,
-        "observed_days": 1
+        "observed_days": 2
       },
       {
         "title": "Windows 3.1 source code leaked",
@@ -67,38 +67,10 @@
           "美团技术团队"
         ],
         "source_count": 1,
-        "observed_days": 1
+        "observed_days": 2
       },
       {
-        "title": "[问与答] 镜片花了，深圳哪里配眼镜不踩坑？",
-        "link": "https://www.v2ex.com/t/1268228",
-        "date": "2026-12-28T08:13:13+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "开发"
-        ],
-        "sources": [
-          "V2EX"
-        ],
-        "source_count": 1,
-        "observed_days": 1
-      },
-      {
-        "title": "[酷工作] [深圳/香港] 招后端/全栈工程师，4-8k USD/月，AI + 金融社区",
-        "link": "https://www.v2ex.com/t/1268227",
-        "date": "2026-12-28T08:08:46+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "开发"
-        ],
-        "sources": [
-          "V2EX"
-        ],
-        "source_count": 1,
-        "observed_days": 1
-      },
-      {
-        "title": "特朗普：美國對古巴發動攻擊",
+        "title": "特朗普稱美軍「精準攻擊」哈瓦那設施 古巴宣佈斷交",
         "link": "https://www.bbc.com/zhongwen/articles/cq622ekp6e36o/trad",
         "date": "2026-12-28T08:08:40+00:00",
         "date_is_observed": false,
@@ -109,49 +81,77 @@
           "BBC 中文"
         ],
         "source_count": 1,
-        "observed_days": 1
+        "observed_days": 2
       },
       {
-        "title": "[问与答] 楼房噪音，这种情况有解吗？",
-        "link": "https://www.v2ex.com/t/1268226",
-        "date": "2026-12-28T08:07:31+00:00",
+        "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+        "link": "https://www.qbitai.com/2026/12/519915.html",
+        "date": "2026-12-28T07:02:16+00:00",
         "date_is_observed": false,
         "categories": [
-          "开发"
+          "AI"
         ],
         "sources": [
-          "V2EX"
+          "量子位"
         ],
         "source_count": 1,
-        "observed_days": 1
+        "observed_days": 2
       },
       {
-        "title": "[分享发现] 水个即将没有的港卡羊毛",
-        "link": "https://www.v2ex.com/t/1268225",
-        "date": "2026-12-28T08:07:18+00:00",
+        "title": "教育的新目标，绝不是换套题来做",
+        "link": "https://sspai.com/post/121710",
+        "date": "2026-12-28T06:14:15+00:00",
         "date_is_observed": false,
         "categories": [
-          "开发"
+          "科技"
         ],
         "sources": [
-          "V2EX"
+          "少数派"
         ],
         "source_count": 1,
-        "observed_days": 1
+        "observed_days": 2
       },
       {
-        "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-        "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-        "date": "2026-12-28T08:06:21+00:00",
+        "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+        "link": "https://www.qbitai.com/2026/12/519897.html",
+        "date": "2026-12-28T05:51:57+00:00",
         "date_is_observed": false,
         "categories": [
-          "财经"
+          "AI"
         ],
         "sources": [
-          "CNBC"
+          "量子位"
         ],
         "source_count": 1,
-        "observed_days": 1
+        "observed_days": 2
+      },
+      {
+        "title": "Nvidia 晶片醜聞：新加坡率先起訴 Megaspeed",
+        "link": "https://www.bbc.com/zhongwen/articles/cmy00p53r1nko/trad",
+        "date": "2026-12-28T04:43:25+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "综合"
+        ],
+        "sources": [
+          "BBC 中文"
+        ],
+        "source_count": 1,
+        "observed_days": 2
+      },
+      {
+        "title": "花「中杯」的钱，干「超大杯」的活，这届 Flash 不讲武德",
+        "link": "https://www.ifanr.com/1704735",
+        "date": "2026-12-28T04:02:15+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "科技"
+        ],
+        "sources": [
+          "爱范儿"
+        ],
+        "source_count": 1,
+        "observed_days": 2
       }
     ],
     "by_category": {
@@ -168,7 +168,7 @@
             "量子位"
           ],
           "source_count": 1,
-          "observed_days": 1
+          "observed_days": 2
         },
         {
           "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
@@ -182,7 +182,7 @@
             "量子位"
           ],
           "source_count": 1,
-          "observed_days": 1
+          "observed_days": 2
         },
         {
           "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
@@ -196,12 +196,54 @@
             "量子位"
           ],
           "source_count": 1,
-          "observed_days": 1
+          "observed_days": 2
         },
         {
           "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
           "link": "https://www.qbitai.com/2026/12/519889.html",
           "date": "2026-12-28T02:58:09+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "AI"
+          ],
+          "sources": [
+            "量子位"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
+        {
+          "title": "This invisible light could make indoor air safer",
+          "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+          "date": "2026-12-28T10:00:00+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "AI"
+          ],
+          "sources": [
+            "MIT Technology Review"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "What’s next in space for 2027",
+          "link": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+          "date": "2026-12-28T10:00:00+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "AI"
+          ],
+          "sources": [
+            "MIT Technology Review"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+          "link": "https://www.qbitai.com/2026/12/519945.html",
+          "date": "2026-12-28T07:32:44+00:00",
           "date_is_observed": false,
           "categories": [
             "AI"
@@ -255,12 +297,12 @@
             "美团技术团队"
           ],
           "source_count": 1,
-          "observed_days": 1
+          "observed_days": 2
         },
         {
-          "title": "[问与答] 镜片花了，深圳哪里配眼镜不踩坑？",
-          "link": "https://www.v2ex.com/t/1268228",
-          "date": "2026-12-28T08:13:13+00:00",
+          "title": "[Claude] duet 送的 Claude pro 试用一周 3 个名额",
+          "link": "https://www.v2ex.com/t/1268331",
+          "date": "2026-12-28T18:48:31+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -272,9 +314,9 @@
           "observed_days": 1
         },
         {
-          "title": "[酷工作] [深圳/香港] 招后端/全栈工程师，4-8k USD/月，AI + 金融社区",
-          "link": "https://www.v2ex.com/t/1268227",
-          "date": "2026-12-28T08:08:46+00:00",
+          "title": "[宽带症候群] 研究上海移动上行限速，发现疑似针对信通院全球网测的机制",
+          "link": "https://www.v2ex.com/t/1268330",
+          "date": "2026-12-28T18:31:37+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -286,9 +328,9 @@
           "observed_days": 1
         },
         {
-          "title": "[问与答] 楼房噪音，这种情况有解吗？",
-          "link": "https://www.v2ex.com/t/1268226",
-          "date": "2026-12-28T08:07:31+00:00",
+          "title": "[分享创造] 从零开始做了一个《AI 狼人杀》，harness 已经调教得有真人桌感",
+          "link": "https://www.v2ex.com/t/1268329",
+          "date": "2026-12-28T17:39:12+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -300,9 +342,9 @@
           "observed_days": 1
         },
         {
-          "title": "[分享发现] 水个即将没有的港卡羊毛",
-          "link": "https://www.v2ex.com/t/1268225",
-          "date": "2026-12-28T08:07:18+00:00",
+          "title": "[Apple] [开源] 给还在用 iMessage 的各位做了个小玩具",
+          "link": "https://www.v2ex.com/t/1268328",
+          "date": "2026-12-28T17:27:54+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -314,9 +356,9 @@
           "observed_days": 1
         },
         {
-          "title": "[分享创造] 把古徽州一府六县 72 座古建做成了纯静态 Web 3D 数字博物馆（含 30 件精细构件、马头墙剖面与非遗交互）",
-          "link": "https://www.v2ex.com/t/1268223",
-          "date": "2026-12-28T08:04:55+00:00",
+          "title": "[Google] 收日区 gmail 老号",
+          "link": "https://www.v2ex.com/t/1268325",
+          "date": "2026-12-28T16:49:04+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -328,105 +370,49 @@
           "observed_days": 1
         },
         {
-          "title": "US Launches Strike on Cuba",
-          "link": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk",
-          "date": "2026-12-28T07:39:31+00:00",
+          "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+          "link": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+          "date": "2026-12-28T16:00:00+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
           ],
           "sources": [
-            "Hacker News"
+            "GitHub Blog"
           ],
           "source_count": 1,
           "observed_days": 1
         },
         {
-          "title": "Do we need a cloud for small software?",
-          "link": "https://www.ycombinator.com/rfs",
-          "date": "2026-12-28T04:52:40+00:00",
+          "title": "40c3 lobste.rs meetup",
+          "link": "https://events.ccc.de/congress/2026/hub/en/event/lobsters-meetup/",
+          "date": "2026-12-28T15:55:34+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
           ],
           "sources": [
-            "Hacker News"
+            "Lobsters"
           ],
           "source_count": 1,
           "observed_days": 1
         },
         {
-          "title": "FM Radio Cartridge for Game Boy",
-          "link": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
-          "date": "2026-12-28T04:39:26+00:00",
+          "title": "youre telling me a QR coded this?",
+          "link": "https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this",
+          "date": "2026-12-28T13:42:12+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
           ],
           "sources": [
-            "Hacker News"
+            "Lobsters"
           ],
           "source_count": 1,
           "observed_days": 1
         }
       ],
       "科技": [
-        {
-          "title": "自然网站因网络攻击下线四天",
-          "link": "https://www.solidot.org/story?sid=86274",
-          "date": "2026-12-28T07:53:26+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "Solidot"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "阻断一种蛋白质能显著增强免疫系统抗癌能力",
-          "link": "https://www.solidot.org/story?sid=86273",
-          "date": "2026-12-28T07:39:54+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "Solidot"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "日本丙午年迷信如何在几十年后产生影响",
-          "link": "https://www.solidot.org/story?sid=86272",
-          "date": "2026-12-28T06:58:18+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "Solidot"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Claude 客户端包含类木马的功能",
-          "link": "https://www.solidot.org/story?sid=86271",
-          "date": "2026-12-28T06:24:26+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "Solidot"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
         {
           "title": "教育的新目标，绝不是换套题来做",
           "link": "https://sspai.com/post/121710",
@@ -439,7 +425,7 @@
             "少数派"
           ],
           "source_count": 1,
-          "observed_days": 1
+          "observed_days": 2
         },
         {
           "title": "花「中杯」的钱，干「超大杯」的活，这届 Flash 不讲武德",
@@ -453,7 +439,7 @@
             "爱范儿"
           ],
           "source_count": 1,
-          "observed_days": 1
+          "observed_days": 2
         },
         {
           "title": "一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势",
@@ -467,7 +453,7 @@
             "少数派"
           ],
           "source_count": 1,
-          "observed_days": 1
+          "observed_days": 2
         },
         {
           "title": "当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」",
@@ -481,21 +467,7 @@
             "爱范儿"
           ],
           "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密",
-          "link": "https://www.ifanr.com/1704750",
-          "date": "2026-12-28T00:00:56+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "爱范儿"
-          ],
-          "source_count": 1,
-          "observed_days": 1
+          "observed_days": 2
         },
         {
           "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
@@ -507,6 +479,92 @@
           ],
           "sources": [
             "少数派"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
+        {
+          "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+          "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+          "date": "2026-12-28T17:16:06+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "The Verge"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "Why zombie-ant corpses linger longer",
+          "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+          "date": "2026-12-28T17:05:07+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "Ars Technica"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+          "link": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+          "date": "2026-12-28T16:54:50+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "The Verge"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "I’m ready to hand my inbox over to AI",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+          "date": "2026-12-28T16:33:04+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "The Verge"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+          "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+          "date": "2026-12-28T16:19:35+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "The Verge"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        }
+      ],
+      "科研": [
+        {
+          "title": "Scientists discover a strange form of magnetism that exists in just one dimension",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
+          "date": "2026-12-28T01:38:02+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科研"
+          ],
+          "sources": [
+            "ScienceDaily"
           ],
           "source_count": 1,
           "observed_days": 1
@@ -527,7 +585,7 @@
             "BBC World"
           ],
           "source_count": 2,
-          "observed_days": 1
+          "observed_days": 2
         },
         {
           "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
@@ -543,10 +601,10 @@
             "BBC World"
           ],
           "source_count": 2,
-          "observed_days": 1
+          "observed_days": 2
         },
         {
-          "title": "特朗普：美國對古巴發動攻擊",
+          "title": "特朗普稱美軍「精準攻擊」哈瓦那設施 古巴宣佈斷交",
           "link": "https://www.bbc.com/zhongwen/articles/cq622ekp6e36o/trad",
           "date": "2026-12-28T08:08:40+00:00",
           "date_is_observed": false,
@@ -557,7 +615,7 @@
             "BBC 中文"
           ],
           "source_count": 1,
-          "observed_days": 1
+          "observed_days": 2
         },
         {
           "title": "Nvidia 晶片醜聞：新加坡率先起訴 Megaspeed",
@@ -571,21 +629,7 @@
             "BBC 中文"
           ],
           "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "澤連斯基稱讚烏克蘭單靠國產彈道及巡航導彈襲擊俄羅斯",
-          "link": "https://www.bbc.com/zhongwen/articles/cq622e3yx0yyo/trad",
-          "date": "2026-12-28T02:59:53+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合"
-          ],
-          "sources": [
-            "BBC 中文"
-          ],
-          "source_count": 1,
-          "observed_days": 1
+          "observed_days": 2
         },
         {
           "title": "特朗普稱不會簽署晶片出口管制法案「免損中美關係」",
@@ -599,12 +643,54 @@
             "BBC 中文"
           ],
           "source_count": 1,
-          "observed_days": 1
+          "observed_days": 2
         },
         {
-          "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-          "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do",
-          "date": "2026-12-28T01:13:42+00:00",
+          "title": "香港資料外洩事故激增，AI如何改變網絡攻擊？",
+          "link": "https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad",
+          "date": "2026-12-28T00:24:43+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合"
+          ],
+          "sources": [
+            "BBC 中文"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
+        {
+          "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+          "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
+          "date": "2026-12-27T23:05:52+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合"
+          ],
+          "sources": [
+            "BBC World"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
+        {
+          "title": "Serbia's student-led movement declares victory in presidential election",
+          "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+          "date": "2026-12-27T20:01:39+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合"
+          ],
+          "sources": [
+            "BBC World"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
+        {
+          "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+          "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo",
+          "date": "2026-12-28T10:58:53+00:00",
           "date_is_observed": false,
           "categories": [
             "综合"
@@ -616,37 +702,9 @@
           "observed_days": 1
         },
         {
-          "title": "Z世代、AI 與塔羅牌：透過聊天機器人尋求關係連結的年輕人",
-          "link": "https://www.bbc.com/zhongwen/articles/c6vgg78mx2j4o/trad",
-          "date": "2026-12-28T00:25:21+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合"
-          ],
-          "sources": [
-            "BBC 中文"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "2026中國年終回顧：高層反腐、習特會晤、經濟與就業",
-          "link": "https://www.bbc.com/zhongwen/articles/cmlyyv9ekldno/trad",
-          "date": "2026-12-28T00:24:56+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合"
-          ],
-          "sources": [
-            "BBC 中文"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "香港資料外洩事故激增，AI如何改變網絡攻擊？",
-          "link": "https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad",
-          "date": "2026-12-28T00:24:43+00:00",
+          "title": "可捏可擠又搶手：軟膠玩具為何成為2026年熱潮？",
+          "link": "https://www.bbc.com/zhongwen/articles/cqzjj31p1ylgo/trad",
+          "date": "2026-12-28T08:28:49+00:00",
           "date_is_observed": false,
           "categories": [
             "综合"
@@ -673,7 +731,7 @@
             "BBC World"
           ],
           "source_count": 2,
-          "observed_days": 1
+          "observed_days": 2
         },
         {
           "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
@@ -689,6 +747,90 @@
             "BBC World"
           ],
           "source_count": 2,
+          "observed_days": 2
+        },
+        {
+          "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+          "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+          "date": "2026-12-28T02:29:02+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "财经"
+          ],
+          "sources": [
+            "CNBC"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
+        {
+          "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+          "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro",
+          "date": "2026-12-28T00:45:30+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "财经"
+          ],
+          "sources": [
+            "BBC Business"
+          ],
+          "source_count": 1,
+          "observed_days": 2
+        },
+        {
+          "title": "The housing market is still struggling, but prices keep rising. Here's why",
+          "link": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+          "date": "2026-12-28T18:35:11+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "财经"
+          ],
+          "sources": [
+            "CNBC"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+          "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+          "date": "2026-12-28T18:11:48+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "财经"
+          ],
+          "sources": [
+            "CNBC"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
+          "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+          "date": "2026-12-28T16:52:31+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "财经"
+          ],
+          "sources": [
+            "CNBC"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+          "link": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+          "date": "2026-12-28T13:00:41+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "财经"
+          ],
+          "sources": [
+            "CNBC"
+          ],
+          "source_count": 1,
           "observed_days": 1
         },
         {
@@ -718,98 +860,14 @@
           ],
           "source_count": 1,
           "observed_days": 1
-        },
-        {
-          "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-          "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-          "date": "2026-12-28T04:04:59+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "CNBC"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-          "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-          "date": "2026-12-28T02:29:02+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "CNBC"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "You don't need a receipt - your rights to return Christmas presents",
-          "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro",
-          "date": "2026-12-28T00:45:30+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "BBC Business"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
-          "link": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
-          "date": "2026-12-27T23:54:57+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "CNBC"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Trump says he will let export-control bill become law without his signature",
-          "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-          "date": "2026-12-27T22:58:31+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "CNBC"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
-          "link": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
-          "date": "2026-12-27T22:45:36+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "CNBC"
-          ],
-          "source_count": 1,
-          "observed_days": 1
         }
       ]
     }
   },
   "month": {
     "start": "2026-12-01T00:00:00+08:00",
-    "end": "2026-12-28T08:15:51+00:00",
-    "total": 2785,
+    "end": "2026-12-28T19:14:02+00:00",
+    "total": 2824,
     "items": [
       {
         "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
@@ -891,6 +949,38 @@
         "observed_days": 3
       },
       {
+        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+        "date": "2026-12-28T03:37:58+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "综合",
+          "财经"
+        ],
+        "sources": [
+          "BBC Business",
+          "BBC World"
+        ],
+        "source_count": 2,
+        "observed_days": 2
+      },
+      {
+        "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+        "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+        "date": "2026-12-27T22:57:46+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "综合",
+          "财经"
+        ],
+        "sources": [
+          "BBC Business",
+          "BBC World"
+        ],
+        "source_count": 2,
+        "observed_days": 2
+      },
+      {
         "title": "Glibc cbrt is not monotonic",
         "link": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
         "date": "2026-12-26T08:55:13+00:00",
@@ -935,37 +1025,6 @@
         ],
         "source_count": 2,
         "observed_days": 2
-      },
-      {
-        "title": "The Shellvetica Font Operating System",
-        "link": "https://eieio.games/shellvetica/",
-        "date": "2026-12-23T17:13:48+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "开发"
-        ],
-        "sources": [
-          "Hacker News",
-          "Lobsters"
-        ],
-        "source_count": 2,
-        "observed_days": 2
-      },
-      {
-        "title": "China and EU criticise US move to restrict AI chip exports",
-        "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-        "date": "2026-12-21T22:52:24+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "综合",
-          "财经"
-        ],
-        "sources": [
-          "BBC Business",
-          "BBC World"
-        ],
-        "source_count": 2,
-        "observed_days": 2
       }
     ],
     "by_category": {
@@ -982,12 +1041,26 @@
             "MIT Technology Review"
           ],
           "source_count": 1,
-          "observed_days": 5
+          "observed_days": 6
         },
         {
           "title": "The problem with crop-based jet fuel",
           "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
           "date": "2026-12-23T17:00:00+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "AI"
+          ],
+          "sources": [
+            "MIT Technology Review"
+          ],
+          "source_count": 1,
+          "observed_days": 6
+        },
+        {
+          "title": "Tiny trackers are unlocking the lives of insects",
+          "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+          "date": "2026-12-25T10:00:00+00:00",
           "date_is_observed": false,
           "categories": [
             "AI"
@@ -1025,20 +1098,6 @@
           ],
           "source_count": 1,
           "observed_days": 5
-        },
-        {
-          "title": "Tiny trackers are unlocking the lives of insects",
-          "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-          "date": "2026-12-25T10:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "AI"
-          ],
-          "sources": [
-            "MIT Technology Review"
-          ],
-          "source_count": 1,
-          "observed_days": 4
         },
         {
           "title": "The Download: Changing Hollywood’s longevity narrative",
@@ -1292,7 +1351,7 @@
             "少数派"
           ],
           "source_count": 1,
-          "observed_days": 6
+          "observed_days": 7
         },
         {
           "title": "本周看什么 | 最近值得一看的 9 部作品",
@@ -1420,7 +1479,7 @@
             "ScienceDaily"
           ],
           "source_count": 1,
-          "observed_days": 6
+          "observed_days": 7
         },
         {
           "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
@@ -1434,12 +1493,26 @@
             "ScienceDaily"
           ],
           "source_count": 1,
-          "observed_days": 5
+          "observed_days": 6
         },
         {
           "title": "A bizarre contagious cancer is spreading from fish to fish",
           "link": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
           "date": "2026-12-22T18:40:30+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科研"
+          ],
+          "sources": [
+            "ScienceDaily"
+          ],
+          "source_count": 1,
+          "observed_days": 6
+        },
+        {
+          "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+          "date": "2026-12-24T11:11:57+00:00",
           "date_is_observed": false,
           "categories": [
             "科研"
@@ -1491,20 +1564,6 @@
           ],
           "source_count": 1,
           "observed_days": 5
-        },
-        {
-          "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
-          "date": "2026-12-24T11:11:57+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科研"
-          ],
-          "sources": [
-            "ScienceDaily"
-          ],
-          "source_count": 1,
-          "observed_days": 4
         },
         {
           "title": "Scientists discover a surprisingly human trait in baboons",
@@ -1615,6 +1674,38 @@
           "observed_days": 3
         },
         {
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+          "date": "2026-12-28T03:37:58+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 2
+        },
+        {
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+          "date": "2026-12-27T22:57:46+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 2
+        },
+        {
           "title": "Demand for cash jumps in Canada after cyber-attack warning",
           "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
           "date": "2026-12-24T19:16:27+00:00",
@@ -1677,38 +1768,6 @@
           ],
           "source_count": 2,
           "observed_days": 2
-        },
-        {
-          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-          "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
-          "date": "2026-12-28T03:37:58+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-          "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
-          "date": "2026-12-27T22:57:46+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
         }
       ],
       "财经": [
@@ -1777,6 +1836,38 @@
           "observed_days": 3
         },
         {
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+          "date": "2026-12-28T03:37:58+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 2
+        },
+        {
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+          "date": "2026-12-27T22:57:46+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 2
+        },
+        {
           "title": "Demand for cash jumps in Canada after cyber-attack warning",
           "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
           "date": "2026-12-24T19:16:27+00:00",
@@ -1839,38 +1930,6 @@
           ],
           "source_count": 2,
           "observed_days": 2
-        },
-        {
-          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-          "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
-          "date": "2026-12-28T03:37:58+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
-        },
-        {
-          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-          "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
-          "date": "2026-12-27T22:57:46+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合",
-            "财经"
-          ],
-          "sources": [
-            "BBC Business",
-            "BBC World"
-          ],
-          "source_count": 2,
-          "observed_days": 1
         }
       ]
     }
