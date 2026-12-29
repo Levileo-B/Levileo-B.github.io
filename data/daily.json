@@ -1,124 +1,126 @@
 {
-  "updated": "2026-12-28T19:14:02+00:00",
+  "updated": "2026-12-29T02:28:46+00:00",
   "leetcode": {
-    "date": "2026-12-28",
-    "id": "3964",
-    "title": "Minimum Lights to Illuminate a Road",
-    "titleEn": "Minimum Lights to Illuminate a Road",
-    "slug": "minimum-lights-to-illuminate-a-road",
-    "difficulty": "Medium",
+    "date": "2026-12-29",
+    "id": "3530",
+    "title": "Maximum Profit from Valid Topological Order in DAG",
+    "titleEn": "Maximum Profit from Valid Topological Order in DAG",
+    "slug": "maximum-profit-from-valid-topological-order-in-dag",
+    "difficulty": "Hard",
     "tags": [
       "Array",
-      "Prefix Sum"
+      "Dynamic Programming",
+      "Bit Manipulation",
+      "Graph Theory"
     ],
-    "link": "https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/",
+    "link": "https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/",
     "source": "https://leetcode.com"
   },
   "english": {
-    "title": "Ice core",
-    "text": "An ice core is a core sample that is typically removed from an ice sheet or a high mountain glacier. Since the ice forms from the incremental buildup of annual layers of snow, lower layers are older than upper ones, and an ice core contains ice formed over a range of years. Cores are drilled with hand augers or powered drills; they can reach depths of over 3,400 m (11,200 ft), and contain ice up to 800,000 years old.",
-    "words": 79,
-    "url": "https://en.wikipedia.org/wiki/Ice_core",
-    "date": "2026-12-28",
+    "title": "The Hand That Signed the Paper",
+    "text": "The Hand That Signed the Paper is a 1994 novel and literary hoax. It was written by Helen Darville, now Helen Dale, and was published under the name Helen Demidenko. The novel tells the story of a Ukrainian family that collaborated with Nazi Germany during the Holocaust. While the novel initially received a positive reception and was the 1995 winner of Australia's top literary prize, the Miles Franklin Award, it eventually became the subject of a heated debate—first over accusations of antisemitism, followed by the revelation that Darville had adopted a false identity to imply that the novel was based on her own family history.",
+    "words": 105,
+    "url": "https://en.wikipedia.org/wiki/The_Hand_That_Signed_the_Paper",
+    "date": "2026-12-29",
     "source": "Wikipedia 每日精选条目",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "video": {
-    "title": "Mode-Art Can 2877_2",
-    "creator": "Mode-Art Pictures",
-    "year": "",
-    "url": "https://archive.org/download/Mode-Art_Can_2877_2/Mode-Art_Can_2877_2_master.intros.mp4",
-    "page": "https://archive.org/details/Mode-Art_Can_2877_2",
-    "date": "2026-12-28",
+    "title": "Farther Faster Safer",
+    "creator": "Metropolitan Motion Picture Company",
+    "year": "2026",
+    "url": "https://archive.org/download/6170_Farther_Faster_Safer_01_01_03_09/6170_Farther_Faster_Safer_01_01_03_09.m4v",
+    "page": "https://archive.org/details/6170_Farther_Faster_Safer_01_01_03_09",
+    "date": "2026-12-29",
     "source": "Internet Archive · Prelinger Archives",
     "license": "公有领域",
     "licenseUrl": "https://archive.org/details/prelinger"
   },
   "music": [
     {
-      "title": "Gilbert Ramos - Strange Fog",
-      "artist": "",
-      "url": "https://archive.org/download/HAZE226/01.mp3",
-      "page": "https://archive.org/details/HAZE226",
-      "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
+      "title": "DIENSTbar @ dfm.nu Transmission No. 91 Special Theme: Concerts #18",
+      "artist": "Ohmnoise",
+      "url": "https://archive.org/download/dbdfmnu91/dbdfmnu91.mp3",
+      "page": "https://archive.org/details/dbdfmnu91",
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
     },
     {
-      "title": "238456",
-      "artist": "",
-      "url": "https://archive.org/download/238456/101.mp3",
-      "page": "https://archive.org/details/238456",
-      "license": "Creative Commons"
+      "title": "AAR00068",
+      "artist": "Онуфрий",
+      "url": "https://archive.org/download/AAR00068/I.mp3",
+      "page": "https://archive.org/details/AAR00068",
+      "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
     },
     {
-      "title": "Sevenfive as 5even.5 - Catalogue 2004",
-      "artist": "5even.5",
-      "url": "https://archive.org/download/5even5_Catalogue2004/5even5_01_Provence_vbr.mp3",
-      "page": "https://archive.org/details/5even5_Catalogue2004",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      "title": "[AMR052] Zero Factor",
+      "artist": "GDMN",
+      "url": "https://archive.org/download/AMR052b/1-Tonkis.mp3",
+      "page": "https://archive.org/details/AMR052b",
+      "license": "http://creativecommons.org/licenses/by-nd/3.0/us/"
     },
     {
-      "title": "H33llxz Disonancia # 2",
-      "artist": "H33llxz",
-      "url": "https://archive.org/download/H33llxzDisonancia2/H33llxz%20-%20Disonancia%20%232%20-%2001%20Intro.mp3",
-      "page": "https://archive.org/details/H33llxzDisonancia2",
-      "license": "http://creativecommons.org/licenses/by/3.0/"
+      "title": "A22004 - Bestia Ciega",
+      "artist": "Orquesta Pandroginia",
+      "url": "https://archive.org/download/A22004_BestiaCiega/1.%20%E5%85%A8%E7%90%83%E9%80%9F%E5%8D%96%E9%80%9A.mp3",
+      "page": "https://archive.org/details/A22004_BestiaCiega",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     },
     {
-      "title": "potholes vs darth hawkins - invasion on planet grill",
-      "artist": "",
-      "url": "https://archive.org/download/PotholesVsDarthHawkins-InvasionOnPlanetGrill/PotholesVsDarthHawkins-InvasionOnPlanetGrill.mp3",
-      "page": "https://archive.org/details/PotholesVsDarthHawkins-InvasionOnPlanetGrill",
-      "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
-    },
-    {
-      "title": "266DIYChurch get lost Peter Fonda !!!",
-      "artist": "G:O;D",
-      "url": "https://archive.org/download/266DIYChurch/266DIYChurch_GetLost_PeterFonda.mp3",
-      "page": "https://archive.org/details/266DIYChurch",
+      "title": "[45E-046RSS-2016] [mikra] - Satellites On Orbit",
+      "artist": "[mikra]",
+      "url": "https://archive.org/download/45e-046rss-2016mikra-SatellitesOnOrbit/001.Intro.mp3",
+      "page": "https://archive.org/details/45e-046rss-2016mikra-SatellitesOnOrbit",
       "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
     },
     {
-      "title": "Broker/Dealer - Crutch [8bit0008]",
-      "artist": "",
-      "url": "https://archive.org/download/8bit0008/brokerdealer_crutch.mp3",
-      "page": "https://archive.org/details/8bit0008",
-      "license": "Creative Commons"
-    },
-    {
-      "title": "332DIYChurch Radio Fogmachine",
-      "artist": "G:O;D",
-      "url": "https://archive.org/download/332DIYChurch/332DIYChurch_RadioFogmachine.mp3",
-      "page": "https://archive.org/details/332DIYChurch",
-      "license": "http://creativecommons.org/licenses/by-nc-sa/2.1/jp/"
-    },
-    {
-      "title": "Hanetration - Torn Heat EP [2012]",
-      "artist": "Hanetration",
-      "url": "https://archive.org/download/Hanetration-TornHeatEp2012/Hanetration-TornHeatEp-01Jurassic.mp3",
-      "page": "https://archive.org/details/Hanetration-TornHeatEp2012",
+      "title": "[45RPM013/2009]: AHTICTAP - GOOD QI SINGLE",
+      "artist": "AHTICTAP",
+      "url": "https://archive.org/download/45rpm0132009Ahtictap-GoodQiSingle/0145rpm013_AHTICTAP_-_Good_Qi_original.mp3",
+      "page": "https://archive.org/details/45rpm0132009Ahtictap-GoodQiSingle",
       "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
     },
     {
-      "title": "5T0N3D (s)",
-      "artist": "Chris Howard",
-      "url": "https://archive.org/download/5t0n3ds/S.mp3",
-      "page": "https://archive.org/details/5t0n3ds",
-      "license": "http://creativecommons.org/licenses/by-nd/3.0/"
+      "title": "MAUK TENIEB, Esiön (full Album)",
+      "artist": "Mauk Tenieb",
+      "url": "https://archive.org/download/20k368/MAUK%20TENIEB%2C%20Esi%C3%B6n%20%28full%20album%29.mp3",
+      "page": "https://archive.org/details/20k368",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     },
     {
-      "title": "NO$",
-      "artist": "Ashbrg",
-      "url": "https://archive.org/download/HL024/01-evil-cats.mp3",
-      "page": "https://archive.org/details/HL024",
-      "license": "http://creativecommons.org/licenses/by-nc-nd/2.5/"
-    },
-    {
-      "title": "Various - Doomscapers Vol.3",
+      "title": "Paradise Island - 8bit EP [8bit0059]",
       "artist": "",
-      "url": "https://archive.org/download/RAWCOFFIN170/01%20Fractured%20Persona%20-%20Grey%20Bleeding%20Anguish.mp3",
-      "page": "https://archive.org/details/RAWCOFFIN170",
+      "url": "https://archive.org/download/8bit0059/paradiseisland_werealldying.mp3",
+      "page": "https://archive.org/details/8bit0059",
       "license": "Creative Commons"
+    },
+    {
+      "title": "Symfonicka Onanie",
+      "artist": "Marek Gabriel Hruska",
+      "url": "https://archive.org/download/442-net7-08nov/A-Symfonicka-Onanie-SchisopRemix.mp3",
+      "page": "https://archive.org/details/442-net7-08nov",
+      "license": "Creative Commons"
+    },
+    {
+      "title": "ET-055 | N - Ruden",
+      "artist": "",
+      "url": "https://archive.org/download/ET-055/ET-055-01-Nachtwind.mp3",
+      "page": "https://archive.org/details/ET-055",
+      "license": "Creative Commons"
+    },
+    {
+      "title": "[LF311MP3] #DARIAPERREO - COLITA DE RANA COMPILACIÓN",
+      "artist": "#DARIAPERREO",
+      "url": "https://archive.org/download/lf311mp3/01.%20DARIAPERREO%20-%20SANASANAcolitadeRANA%20intro.mp3",
+      "page": "https://archive.org/details/lf311mp3",
+      "license": "Creative Commons"
+    },
+    {
+      "title": "[AAR00071]",
+      "artist": "DJ GrandTrance Hooyer Real SuperGood",
+      "url": "https://archive.org/download/AAR00071/GUIcrm.mp3",
+      "page": "https://archive.org/details/AAR00071",
+      "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
     }
   ]
 }
