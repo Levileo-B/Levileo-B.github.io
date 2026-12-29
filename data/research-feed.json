@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-28T08:51:34.109976+00:00",
-  "attempted_at": "2026-12-28T08:51:34.109976+00:00",
+  "updated": "2026-12-29T08:49:54.277470+00:00",
+  "attempted_at": "2026-12-29T08:49:54.277470+00:00",
   "sources": [
     {
       "journal_id": "frontiers",
       "status": "ok",
-      "last_success": "2026-12-28T08:51:34.109976+00:00",
+      "last_success": "2026-12-29T08:49:54.277470+00:00",
       "errors": []
     },
     {
@@ -20,49 +20,57 @@
     {
       "journal_id": "jfr",
       "status": "partial",
-      "last_success": "2026-12-28T08:51:34.109976+00:00",
+      "last_success": "2026-12-29T08:49:54.277470+00:00",
       "errors": [
-        "point-cloud: TimeoutError"
+        "navigation: TimeoutError"
       ]
     },
     {
       "journal_id": "ral",
       "status": "ok",
-      "last_success": "2026-12-28T08:51:34.109976+00:00",
+      "last_success": "2026-12-29T08:49:54.277470+00:00",
       "errors": []
     },
     {
       "journal_id": "ras",
-      "status": "partial",
-      "last_success": "2026-12-28T08:51:34.109976+00:00",
-      "errors": [
-        "avoidance: TimeoutError"
-      ]
-    },
-    {
-      "journal_id": "remote-sensing",
       "status": "ok",
-      "last_success": "2026-12-28T08:51:34.109976+00:00",
+      "last_success": "2026-12-29T08:49:54.277470+00:00",
       "errors": []
     },
     {
-      "journal_id": "scientific-reports",
+      "journal_id": "remote-sensing",
       "status": "partial",
-      "last_success": "2026-12-28T08:51:34.109976+00:00",
+      "last_success": "2026-12-29T08:49:54.277470+00:00",
       "errors": [
-        "point-cloud: TimeoutError"
+        "navigation: TimeoutError"
       ]
     },
     {
+      "journal_id": "scientific-reports",
+      "status": "ok",
+      "last_success": "2026-12-29T08:49:54.277470+00:00",
+      "errors": []
+    },
+    {
       "journal_id": "tro",
-      "status": "partial",
-      "last_success": "2026-12-28T08:51:34.109976+00:00",
-      "errors": [
-        "avoidance: TimeoutError"
-      ]
+      "status": "ok",
+      "last_success": "2026-12-29T08:49:54.277470+00:00",
+      "errors": []
     }
   ],
   "papers": [
+    {
+      "id": "10.1002/rob.70407",
+      "title": "Multimechanism Hybrid Black‐Winged Kite Algorithm for Autonomous Path Planning in Wild‐Field Robotics",
+      "journal_id": "jfr",
+      "published": "2026-12-28",
+      "topics": [
+        "avoidance"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1002/rob.70407",
+      "source": "crossref"
+    },
     {
       "id": "10.3390/rs0004734856",
       "title": "An Application of LiDAR-UAS Data to Enhance Pixel-Based Land Cover Classification from Multispectral Imagery: A Case Study of Mountain Pastures and Meadows in the Central Balkan National Park, Bulgaria",
@@ -713,6 +721,43 @@
       ],
       "kind": "期刊论文",
       "url": "https://doi.org/10.1109/lra.2026.3741776",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1016/j.robot.2026.105932",
+      "title": "An Improved Dynamic Movement Primitives Model Enabled Robotic Trajectory Optimization for Dynamic Obstacle Avoidance",
+      "journal_id": "ras",
+      "published": "2026-12",
+      "topics": [
+        "avoidance"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1016/j.robot.2026.105932",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1016/j.robot.2026.105925",
+      "title": "Semantic-Aware Autonomous Navigation with Rule-Aware Motion Planning for Surface Vessels",
+      "journal_id": "ras",
+      "published": "2026-12",
+      "topics": [
+        "navigation",
+        "avoidance"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1016/j.robot.2026.105925",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1016/j.robot.2026.105921",
+      "title": "Dense Monocular SLAM Using Photometric Calibration and ZoeDepth",
+      "journal_id": "ras",
+      "published": "2026-12",
+      "topics": [
+        "navigation"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1016/j.robot.2026.105921",
       "source": "crossref"
     },
     {
@@ -1666,42 +1711,6 @@
       "source": "crossref"
     },
     {
-      "id": "10.1016/j.robot.2026.105639",
-      "title": "An improved soft actor-retrospective critic algorithm based on the dynamic fusion priority experience replay for UAV path planning",
-      "journal_id": "ras",
-      "published": "2026-11",
-      "topics": [
-        "avoidance"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1016/j.robot.2026.105639",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1016/j.robot.2026.105637",
-      "title": "Trajectory planning for 4WIS autonomous ground vehicles in RORO terminals using CBF-enhanced deep reinforcement learning",
-      "journal_id": "ras",
-      "published": "2026-11",
-      "topics": [
-        "avoidance"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1016/j.robot.2026.105637",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1016/j.robot.2026.105636",
-      "title": "Towards UAV path-planning algorithms and obstacle avoidance methods: A comprehensive review",
-      "journal_id": "ras",
-      "published": "2026-11",
-      "topics": [
-        "avoidance"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1016/j.robot.2026.105636",
-      "source": "crossref"
-    },
-    {
       "id": "10.1016/j.isprsjprs.2026.08.027",
       "title": "AWARE: Adaptive whole-body active rotating control for enhanced LiDAR-inertial odometry under human-in-the-loop interaction",
       "journal_id": "isprs",
@@ -2380,54 +2389,6 @@
       ],
       "kind": "期刊论文",
       "url": "https://doi.org/10.1002/rob.70289",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1016/j.isprsjprs.2026.04.043",
-      "title": "Revealing visual–ecological interaction through three-dimensional spatial characteristics: a point cloud approach",
-      "journal_id": "isprs",
-      "published": "2026-07",
-      "topics": [
-        "point-cloud"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1016/j.isprsjprs.2026.04.043",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1016/j.isprsjprs.2026.04.040",
-      "title": "APCoTTA: Continual Test-Time Adaptation for semantic segmentation of airborne LiDAR point clouds",
-      "journal_id": "isprs",
-      "published": "2026-07",
-      "topics": [
-        "point-cloud"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1016/j.isprsjprs.2026.04.040",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1016/j.isprsjprs.2026.04.034",
-      "title": "Modelling mountain pine beetle-impacted forest wildland fire fuel distributions from remotely piloted aircraft systems imagery and point clouds",
-      "journal_id": "isprs",
-      "published": "2026-07",
-      "topics": [
-        "point-cloud"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1016/j.isprsjprs.2026.04.034",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1016/j.isprsjprs.2026.04.030",
-      "title": "2D3D-SPMatch: cross-modal geometric consistency based on spatial perception for detector-free image and point cloud matching",
-      "journal_id": "isprs",
-      "published": "2026-07",
-      "topics": [
-        "point-cloud"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1016/j.isprsjprs.2026.04.030",
       "source": "crossref"
     }
   ]
