@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T18:53:18+00:00",
-  "updated": "2026-12-29T18:53:18+00:00",
+  "generated_at": "2026-12-30T00:44:12+00:00",
+  "updated": "2026-12-30T00:44:12+00:00",
   "timezone": "Asia/Singapore",
   "limit": 10,
   "week": {
     "start": "2026-12-28T00:00:00+08:00",
-    "end": "2026-12-29T18:53:18+00:00",
-    "total": 211,
+    "end": "2026-12-30T00:44:12+00:00",
+    "total": 234,
     "items": [
       {
         "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
@@ -400,23 +400,9 @@
           "observed_days": 2
         },
         {
-          "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
-          "link": "https://osano.ai/words/anthropic-is-evil",
-          "date": "2026-12-29T18:35:08+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Hacker News"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "[酷工作] 全职远程｜8K/月] 海外市场增长专员 / GTM Specialist（AI SaaS）",
-          "link": "https://www.v2ex.com/t/1268630",
-          "date": "2026-12-29T17:57:55+00:00",
+          "title": "[生活] 新时代乞丐",
+          "link": "https://www.v2ex.com/t/1268635",
+          "date": "2026-12-30T00:38:33+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -428,9 +414,23 @@
           "observed_days": 1
         },
         {
-          "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
-          "link": "https://github.com/kpdyer/dualcoll",
-          "date": "2026-12-29T17:38:47+00:00",
+          "title": "[WORLD] 20261229 WORLD 0.126.19 — 修复部分玩家进游戏后四周全是海与反复落水黑屏的问题",
+          "link": "https://www.v2ex.com/t/1268634",
+          "date": "2026-12-30T00:32:32+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "V2EX"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "Oooops they did it again",
+          "link": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+          "date": "2026-12-30T00:04:58+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -598,6 +598,20 @@
           ],
           "source_count": 1,
           "observed_days": 2
+        },
+        {
+          "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+          "date": "2026-12-29T23:18:10+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科研"
+          ],
+          "sources": [
+            "ScienceDaily"
+          ],
+          "source_count": 1,
+          "observed_days": 1
         },
         {
           "title": "Scientists discover a hidden weakness in drug-resistant breast cancer",
@@ -836,6 +850,34 @@
           "observed_days": 2
         },
         {
+          "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+          "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+          "date": "2026-12-29T23:59:49+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "财经"
+          ],
+          "sources": [
+            "CNBC"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
+          "link": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+          "date": "2026-12-29T21:31:47+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "财经"
+          ],
+          "sources": [
+            "CNBC"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
           "title": "Google says attacker stole code of Gemini AI models in cyber breach",
           "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
           "date": "2026-12-29T18:51:49+00:00",
@@ -890,42 +932,14 @@
           ],
           "source_count": 1,
           "observed_days": 1
-        },
-        {
-          "title": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
-          "link": "https://www.cnbc.com/2026/12/29/executives-passed-178-billion-to-heirs-tax-free-using-trusts-new-study.html",
-          "date": "2026-12-29T14:12:06+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "CNBC"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
-          "link": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
-          "date": "2026-12-29T14:03:05+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "CNBC"
-          ],
-          "source_count": 1,
-          "observed_days": 1
         }
       ]
     }
   },
   "month": {
     "start": "2026-12-01T00:00:00+08:00",
-    "end": "2026-12-29T18:53:18+00:00",
-    "total": 2926,
+    "end": "2026-12-30T00:44:12+00:00",
+    "total": 2949,
     "items": [
       {
         "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
