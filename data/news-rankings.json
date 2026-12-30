@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T00:44:12+00:00",
-  "updated": "2026-12-30T00:44:12+00:00",
+  "generated_at": "2026-12-30T07:58:00+00:00",
+  "updated": "2026-12-30T07:58:00+00:00",
   "timezone": "Asia/Singapore",
   "limit": 10,
   "week": {
     "start": "2026-12-28T00:00:00+08:00",
-    "end": "2026-12-30T00:44:12+00:00",
-    "total": 234,
+    "end": "2026-12-30T07:58:00+00:00",
+    "total": 263,
     "items": [
       {
         "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
@@ -39,6 +39,22 @@
         ],
         "source_count": 2,
         "observed_days": 3
+      },
+      {
+        "title": "Google says cutting-edge AI code stolen in Christmas hack",
+        "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+        "date": "2026-12-30T03:43:45+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "综合",
+          "财经"
+        ],
+        "sources": [
+          "BBC Business",
+          "BBC World"
+        ],
+        "source_count": 2,
+        "observed_days": 1
       },
       {
         "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
@@ -136,20 +152,6 @@
         ],
         "sources": [
           "爱范儿"
-        ],
-        "source_count": 1,
-        "observed_days": 2
-      },
-      {
-        "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
-        "link": "https://sspai.com/post/121846",
-        "date": "2026-12-29T09:03:00+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "科技"
-        ],
-        "sources": [
-          "少数派"
         ],
         "source_count": 1,
         "observed_days": 2
@@ -400,9 +402,9 @@
           "observed_days": 2
         },
         {
-          "title": "[生活] 新时代乞丐",
-          "link": "https://www.v2ex.com/t/1268635",
-          "date": "2026-12-30T00:38:33+00:00",
+          "title": "[分享创造] 做了个本地 AI 创意 Agent：用自然语言在 Blender 里搭可编辑的场景，求体验",
+          "link": "https://www.v2ex.com/t/1268810",
+          "date": "2026-12-30T07:47:43+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -414,9 +416,9 @@
           "observed_days": 1
         },
         {
-          "title": "[WORLD] 20261229 WORLD 0.126.19 — 修复部分玩家进游戏后四周全是海与反复落水黑屏的问题",
-          "link": "https://www.v2ex.com/t/1268634",
-          "date": "2026-12-30T00:32:32+00:00",
+          "title": "[OpenAI] GPT 额度大幅下降",
+          "link": "https://www.v2ex.com/t/1268809",
+          "date": "2026-12-30T07:46:38+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -428,15 +430,15 @@
           "observed_days": 1
         },
         {
-          "title": "Oooops they did it again",
-          "link": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
-          "date": "2026-12-30T00:04:58+00:00",
+          "title": "[分享发现] finalshell 怎么百度能搜索出来这么多类似的网站，连 bing 都是",
+          "link": "https://www.v2ex.com/t/1268808",
+          "date": "2026-12-30T07:46:15+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
           ],
           "sources": [
-            "Hacker News"
+            "V2EX"
           ],
           "source_count": 1,
           "observed_days": 1
@@ -676,6 +678,22 @@
           "observed_days": 3
         },
         {
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+          "date": "2026-12-30T03:43:45+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "特朗普選擇有限度空襲古巴，但下一步行動仍不明朗",
           "link": "https://www.bbc.com/zhongwen/articles/ck8771p0lw3yo/trad",
           "date": "2026-12-29T08:16:03+00:00",
@@ -772,20 +790,6 @@
           ],
           "source_count": 1,
           "observed_days": 2
-        },
-        {
-          "title": "特朗普稱不會簽署晶片出口管制法案「免損中美關係」",
-          "link": "https://www.bbc.com/zhongwen/articles/cvj665w798g7o/trad",
-          "date": "2026-12-28T02:55:28+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合"
-          ],
-          "sources": [
-            "BBC 中文"
-          ],
-          "source_count": 1,
-          "observed_days": 2
         }
       ],
       "财经": [
@@ -822,6 +826,22 @@
           "observed_days": 3
         },
         {
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+          "date": "2026-12-30T03:43:45+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
           "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro",
           "date": "2026-12-28T00:45:30+00:00",
@@ -850,9 +870,9 @@
           "observed_days": 2
         },
         {
-          "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-          "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-          "date": "2026-12-29T23:59:49+00:00",
+          "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+          "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+          "date": "2026-12-30T07:49:43+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
@@ -864,9 +884,9 @@
           "observed_days": 1
         },
         {
-          "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
-          "link": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
-          "date": "2026-12-29T21:31:47+00:00",
+          "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
+          "link": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+          "date": "2026-12-30T06:44:35+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
@@ -878,9 +898,9 @@
           "observed_days": 1
         },
         {
-          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-          "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-          "date": "2026-12-29T18:51:49+00:00",
+          "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+          "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+          "date": "2026-12-30T06:07:04+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
@@ -892,9 +912,9 @@
           "observed_days": 1
         },
         {
-          "title": "Amazon shares are doing something unusual",
-          "link": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
-          "date": "2026-12-29T16:55:33+00:00",
+          "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+          "link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+          "date": "2026-12-30T04:37:33+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
@@ -906,9 +926,9 @@
           "observed_days": 1
         },
         {
-          "title": "Discount retailer Poundstretcher on brink of administration",
-          "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo",
-          "date": "2026-12-29T16:18:28+00:00",
+          "title": "India's biggest corporate feuds that went public in 2026",
+          "link": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o",
+          "date": "2026-12-30T01:40:10+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
@@ -918,28 +938,14 @@
           ],
           "source_count": 1,
           "observed_days": 1
-        },
-        {
-          "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-          "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
-          "date": "2026-12-29T16:12:58+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "CNBC"
-          ],
-          "source_count": 1,
-          "observed_days": 1
         }
       ]
     }
   },
   "month": {
     "start": "2026-12-01T00:00:00+08:00",
-    "end": "2026-12-30T00:44:12+00:00",
-    "total": 2949,
+    "end": "2026-12-30T07:58:00+00:00",
+    "total": 2978,
     "items": [
       {
         "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
