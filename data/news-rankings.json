@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T16:12:14+00:00",
-  "updated": "2026-12-30T16:12:14+00:00",
+  "generated_at": "2026-12-30T22:10:12+00:00",
+  "updated": "2026-12-30T22:10:12+00:00",
   "timezone": "Asia/Singapore",
   "limit": 10,
   "week": {
     "start": "2026-12-28T00:00:00+08:00",
-    "end": "2026-12-30T16:12:14+00:00",
-    "total": 313,
+    "end": "2026-12-30T22:10:12+00:00",
+    "total": 336,
     "items": [
       {
         "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
@@ -52,6 +52,21 @@
         "sources": [
           "BBC Business",
           "BBC World"
+        ],
+        "source_count": 2,
+        "observed_days": 2
+      },
+      {
+        "title": "String operations are evil (2025)",
+        "link": "https://boppreh.com/strings",
+        "date": "2026-12-29T21:29:12+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发"
+        ],
+        "sources": [
+          "Hacker News",
+          "Lobsters"
         ],
         "source_count": 2,
         "observed_days": 2
@@ -140,20 +155,6 @@
         ],
         "sources": [
           "MIT Technology Review"
-        ],
-        "source_count": 1,
-        "observed_days": 3
-      },
-      {
-        "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-        "link": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
-        "date": "2026-12-28T16:00:00+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "开发"
-        ],
-        "sources": [
-          "GitHub Blog"
         ],
         "source_count": 1,
         "observed_days": 3
@@ -304,6 +305,21 @@
       ],
       "开发": [
         {
+          "title": "String operations are evil (2025)",
+          "link": "https://boppreh.com/strings",
+          "date": "2026-12-29T21:29:12+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News",
+            "Lobsters"
+          ],
+          "source_count": 2,
+          "observed_days": 2
+        },
+        {
           "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
           "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
           "date": "2026-12-29T16:00:00+00:00",
@@ -418,29 +434,15 @@
           "observed_days": 2
         },
         {
-          "title": "[分享创造] [送 30 个 14 天 Pro 体验] 给之前做的「红研」插件开源了零 Cookie 本地 MCP，直接让 Claude Code / Cursor / 豆包分析小红书、抖音、B 站和 YouTube",
-          "link": "https://www.v2ex.com/t/1268898",
-          "date": "2026-12-30T16:07:50+00:00",
+          "title": "Grace: a systems language that proves its own code",
+          "link": "https://grace.egoist.dev/",
+          "date": "2026-12-30T21:11:31+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
           ],
           "sources": [
-            "V2EX"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-          "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
-          "date": "2026-12-30T16:00:00+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "GitHub Blog"
+            "Hacker News"
           ],
           "source_count": 1,
           "observed_days": 1
@@ -1006,8 +1008,8 @@
   },
   "month": {
     "start": "2026-12-01T00:00:00+08:00",
-    "end": "2026-12-30T16:12:14+00:00",
-    "total": 3030,
+    "end": "2026-12-30T22:10:12+00:00",
+    "total": 3053,
     "items": [
       {
         "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
@@ -1137,6 +1139,21 @@
         "observed_days": 2
       },
       {
+        "title": "String operations are evil (2025)",
+        "link": "https://boppreh.com/strings",
+        "date": "2026-12-29T21:29:12+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发"
+        ],
+        "sources": [
+          "Hacker News",
+          "Lobsters"
+        ],
+        "source_count": 2,
+        "observed_days": 2
+      },
+      {
         "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
         "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
         "date": "2026-12-29T16:00:00+00:00",
@@ -1147,21 +1164,6 @@
         "sources": [
           "GitHub Blog",
           "Hacker News"
-        ],
-        "source_count": 2,
-        "observed_days": 2
-      },
-      {
-        "title": "Glibc cbrt is not monotonic",
-        "link": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
-        "date": "2026-12-26T08:55:13+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "开发"
-        ],
-        "sources": [
-          "Hacker News",
-          "Lobsters"
         ],
         "source_count": 2,
         "observed_days": 2
@@ -1327,6 +1329,21 @@
           "observed_days": 4
         },
         {
+          "title": "String operations are evil (2025)",
+          "link": "https://boppreh.com/strings",
+          "date": "2026-12-29T21:29:12+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News",
+            "Lobsters"
+          ],
+          "source_count": 2,
+          "observed_days": 2
+        },
+        {
           "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
           "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
           "date": "2026-12-29T16:00:00+00:00",
@@ -1435,21 +1452,6 @@
           "title": "Minisign 2 is here",
           "link": "https://00f.net/2026/12/04/minisign2/",
           "date": "2026-12-05T21:49:17+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Hacker News",
-            "Lobsters"
-          ],
-          "source_count": 2,
-          "observed_days": 2
-        },
-        {
-          "title": "Post-Quantum GitHub SSH",
-          "link": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
-          "date": "2026-12-04T20:34:00+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
