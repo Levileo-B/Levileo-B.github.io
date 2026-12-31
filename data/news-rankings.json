@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T02:47:12+00:00",
-  "updated": "2026-12-31T02:47:12+00:00",
+  "generated_at": "2026-12-31T11:04:39+00:00",
+  "updated": "2026-12-31T11:04:39+00:00",
   "timezone": "Asia/Singapore",
   "limit": 10,
   "week": {
     "start": "2026-12-28T00:00:00+08:00",
-    "end": "2026-12-31T02:47:12+00:00",
-    "total": 362,
+    "end": "2026-12-31T11:04:39+00:00",
+    "total": 399,
     "items": [
       {
         "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
@@ -87,6 +87,22 @@
         "observed_days": 2
       },
       {
+        "title": "Trump signs legislation to ban Chinese cars from US market",
+        "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
+        "date": "2026-12-31T07:20:23+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "综合",
+          "财经"
+        ],
+        "sources": [
+          "BBC Business",
+          "BBC World"
+        ],
+        "source_count": 2,
+        "observed_days": 1
+      },
+      {
         "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
         "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
         "date": "2026-12-31T01:52:39+00:00",
@@ -147,20 +163,6 @@
         ],
         "source_count": 2,
         "observed_days": 1
-      },
-      {
-        "title": "《Agent评测白皮书》业务实践篇：美团闪购商家知识库的评测闭环与演进",
-        "link": "https://tech.meituan.com/2026/12/24/Agent-Evaluation-White-Paper-03-Knowledge-Base.html",
-        "date": "2026-12-28T08:15:51+00:00",
-        "date_is_observed": true,
-        "categories": [
-          "开发"
-        ],
-        "sources": [
-          "美团技术团队"
-        ],
-        "source_count": 1,
-        "observed_days": 4
       }
     ],
     "by_category": {
@@ -758,6 +760,22 @@
           "observed_days": 2
         },
         {
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
+          "date": "2026-12-31T07:20:23+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
           "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
           "date": "2026-12-31T01:52:39+00:00",
@@ -844,20 +862,6 @@
           ],
           "source_count": 1,
           "observed_days": 2
-        },
-        {
-          "title": "特朗普選擇有限度空襲古巴，但下一步行動仍不明朗",
-          "link": "https://www.bbc.com/zhongwen/articles/ck8771p0lw3yo/trad",
-          "date": "2026-12-29T08:16:03+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合"
-          ],
-          "sources": [
-            "BBC 中文"
-          ],
-          "source_count": 1,
-          "observed_days": 2
         }
       ],
       "财经": [
@@ -908,6 +912,22 @@
           ],
           "source_count": 2,
           "observed_days": 2
+        },
+        {
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
+          "date": "2026-12-31T07:20:23+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
         },
         {
           "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
@@ -996,28 +1016,14 @@
           ],
           "source_count": 1,
           "observed_days": 2
-        },
-        {
-          "title": "Discount retailer Poundstretcher on brink of administration",
-          "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo",
-          "date": "2026-12-29T16:18:28+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "BBC Business"
-          ],
-          "source_count": 1,
-          "observed_days": 2
         }
       ]
     }
   },
   "month": {
     "start": "2026-12-01T00:00:00+08:00",
-    "end": "2026-12-31T02:47:12+00:00",
-    "total": 3079,
+    "end": "2026-12-31T11:04:39+00:00",
+    "total": 3116,
     "items": [
       {
         "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
