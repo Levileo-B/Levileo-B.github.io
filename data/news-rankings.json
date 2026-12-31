@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T22:10:12+00:00",
-  "updated": "2026-12-30T22:10:12+00:00",
+  "generated_at": "2026-12-31T02:47:12+00:00",
+  "updated": "2026-12-31T02:47:12+00:00",
   "timezone": "Asia/Singapore",
   "limit": 10,
   "week": {
     "start": "2026-12-28T00:00:00+08:00",
-    "end": "2026-12-30T22:10:12+00:00",
-    "total": 336,
+    "end": "2026-12-31T02:47:12+00:00",
+    "total": 362,
     "items": [
       {
         "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
@@ -87,6 +87,37 @@
         "observed_days": 2
       },
       {
+        "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+        "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
+        "date": "2026-12-31T01:52:39+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "综合",
+          "财经"
+        ],
+        "sources": [
+          "BBC Business",
+          "BBC World"
+        ],
+        "source_count": 2,
+        "observed_days": 1
+      },
+      {
+        "title": "How to install Anubis on SteamOS",
+        "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+        "date": "2026-12-30T23:00:52+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发"
+        ],
+        "sources": [
+          "Hacker News",
+          "Lobsters"
+        ],
+        "source_count": 2,
+        "observed_days": 1
+      },
+      {
         "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
         "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
         "date": "2026-12-30T15:10:12+00:00",
@@ -130,34 +161,6 @@
         ],
         "source_count": 1,
         "observed_days": 4
-      },
-      {
-        "title": "How will we know when we’ve found life beyond Earth?",
-        "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
-        "date": "2026-12-29T10:00:00+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "AI"
-        ],
-        "sources": [
-          "MIT Technology Review"
-        ],
-        "source_count": 1,
-        "observed_days": 3
-      },
-      {
-        "title": "Four predictions for cybersecurity in 2027",
-        "link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
-        "date": "2026-12-29T10:00:00+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "AI"
-        ],
-        "sources": [
-          "MIT Technology Review"
-        ],
-        "source_count": 1,
-        "observed_days": 3
       }
     ],
     "by_category": {
@@ -335,6 +338,21 @@
           "observed_days": 2
         },
         {
+          "title": "How to install Anubis on SteamOS",
+          "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+          "date": "2026-12-30T23:00:52+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News",
+            "Lobsters"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "Windows 3.1 source code leaked",
           "link": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
           "date": "2026-12-27T16:16:47+00:00",
@@ -432,20 +450,6 @@
           ],
           "source_count": 1,
           "observed_days": 2
-        },
-        {
-          "title": "Grace: a systems language that proves its own code",
-          "link": "https://grace.egoist.dev/",
-          "date": "2026-12-30T21:11:31+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Hacker News"
-          ],
-          "source_count": 1,
-          "observed_days": 1
         }
       ],
       "科技": [
@@ -754,6 +758,22 @@
           "observed_days": 2
         },
         {
+          "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+          "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
+          "date": "2026-12-31T01:52:39+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
           "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
           "date": "2026-12-30T15:10:12+00:00",
@@ -838,20 +858,6 @@
           ],
           "source_count": 1,
           "observed_days": 2
-        },
-        {
-          "title": "音樂劇《漢密爾頓》中國巡演未獲批，談推翻專制成禁忌？",
-          "link": "https://www.bbc.com/zhongwen/articles/c3lyyde0qg17o/trad",
-          "date": "2026-12-29T07:34:51+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合"
-          ],
-          "sources": [
-            "BBC 中文"
-          ],
-          "source_count": 1,
-          "observed_days": 2
         }
       ],
       "财经": [
@@ -902,6 +908,22 @@
           ],
           "source_count": 2,
           "observed_days": 2
+        },
+        {
+          "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+          "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
+          "date": "2026-12-31T01:52:39+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
         },
         {
           "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
@@ -988,28 +1010,14 @@
           ],
           "source_count": 1,
           "observed_days": 2
-        },
-        {
-          "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-          "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-          "date": "2026-12-28T02:29:02+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "CNBC"
-          ],
-          "source_count": 1,
-          "observed_days": 2
         }
       ]
     }
   },
   "month": {
     "start": "2026-12-01T00:00:00+08:00",
-    "end": "2026-12-30T22:10:12+00:00",
-    "total": 3053,
+    "end": "2026-12-31T02:47:12+00:00",
+    "total": 3079,
     "items": [
       {
         "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
