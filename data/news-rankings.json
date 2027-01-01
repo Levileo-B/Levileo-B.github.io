@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T18:50:09+00:00",
-  "updated": "2026-12-31T18:50:09+00:00",
+  "generated_at": "2027-01-01T00:43:24+00:00",
+  "updated": "2027-01-01T00:43:24+00:00",
   "timezone": "Asia/Singapore",
   "limit": 10,
   "week": {
     "start": "2026-12-28T00:00:00+08:00",
-    "end": "2026-12-31T18:50:09+00:00",
-    "total": 435,
+    "end": "2027-01-01T00:43:24+00:00",
+    "total": 452,
     "items": [
       {
         "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
@@ -1036,27 +1036,27 @@
   },
   "month": {
     "start": "2027-01-01T00:00:00+08:00",
-    "end": "2026-12-31T18:50:09+00:00",
-    "total": 15,
+    "end": "2027-01-01T00:43:24+00:00",
+    "total": 32,
     "items": [
       {
-        "title": "Copper prices surge as Trump puts 15% tariff on refined product",
-        "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-        "date": "2026-12-31T18:04:43+00:00",
+        "title": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
+        "link": "https://www.ifanr.com/1706118",
+        "date": "2027-01-01T00:35:20+00:00",
         "date_is_observed": false,
         "categories": [
-          "财经"
+          "科技"
         ],
         "sources": [
-          "CNBC"
+          "爱范儿"
         ],
         "source_count": 1,
         "observed_days": 1
       },
       {
-        "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
-        "link": "https://packages.ubuntu.com/",
-        "date": "2026-12-31T18:04:40+00:00",
+        "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+        "link": "https://news.ycombinator.com/item?id=51140488",
+        "date": "2026-12-31T23:58:38+00:00",
         "date_is_observed": false,
         "categories": [
           "开发"
@@ -1068,9 +1068,37 @@
         "observed_days": 1
       },
       {
-        "title": "[问与答] 最近几个月海外看抖音经常加载不出来图片",
-        "link": "https://www.v2ex.com/t/1269191",
-        "date": "2026-12-31T17:52:16+00:00",
+        "title": "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖",
+        "link": "https://www.ifanr.com/1706080",
+        "date": "2026-12-31T23:50:41+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "科技"
+        ],
+        "sources": [
+          "爱范儿"
+        ],
+        "source_count": 1,
+        "observed_days": 1
+      },
+      {
+        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+        "date": "2026-12-31T23:49:15+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "综合"
+        ],
+        "sources": [
+          "BBC World"
+        ],
+        "source_count": 1,
+        "observed_days": 1
+      },
+      {
+        "title": "[深圳] 新的一年、又是 IT 日结工资的一年",
+        "link": "https://www.v2ex.com/t/1269195",
+        "date": "2026-12-31T23:49:07+00:00",
         "date_is_observed": false,
         "categories": [
           "开发"
@@ -1082,9 +1110,51 @@
         "observed_days": 1
       },
       {
-        "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
-        "link": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
-        "date": "2026-12-31T17:37:44+00:00",
+        "title": "What Do People Do All Day?",
+        "link": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+        "date": "2026-12-31T23:45:18+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发"
+        ],
+        "sources": [
+          "Hacker News"
+        ],
+        "source_count": 1,
+        "observed_days": 1
+      },
+      {
+        "title": "Grok 5 and River-1-Base",
+        "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+        "date": "2026-12-31T23:40:31+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发"
+        ],
+        "sources": [
+          "Hacker News"
+        ],
+        "source_count": 1,
+        "observed_days": 1
+      },
+      {
+        "title": "Plaud – Cybersecurity Incident",
+        "link": "https://security.plaud.ai/notice",
+        "date": "2026-12-31T23:32:05+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发"
+        ],
+        "sources": [
+          "Hacker News"
+        ],
+        "source_count": 1,
+        "observed_days": 1
+      },
+      {
+        "title": "Trump hikes Canada auto tariffs to 35%",
+        "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+        "date": "2026-12-31T23:22:08+00:00",
         "date_is_observed": false,
         "categories": [
           "财经"
@@ -1096,85 +1166,15 @@
         "observed_days": 1
       },
       {
-        "title": "Most frontier labs are tracking you, and you cannot stop them",
-        "link": "https://awfulaitools.com/blog",
-        "date": "2026-12-31T17:22:05+00:00",
+        "title": "The Mac I Want is Linux",
+        "link": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
+        "date": "2026-12-31T22:35:04+00:00",
         "date_is_observed": false,
         "categories": [
           "开发"
         ],
         "sources": [
-          "Hacker News"
-        ],
-        "source_count": 1,
-        "observed_days": 1
-      },
-      {
-        "title": "US National Debt Reaches $40.86T",
-        "link": "https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708",
-        "date": "2026-12-31T17:18:23+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "开发"
-        ],
-        "sources": [
-          "Hacker News"
-        ],
-        "source_count": 1,
-        "observed_days": 1
-      },
-      {
-        "title": "Energy investing outlook for 2027: Four themes to watch",
-        "link": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
-        "date": "2026-12-31T17:02:05+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "财经"
-        ],
-        "sources": [
-          "CNBC"
-        ],
-        "source_count": 1,
-        "observed_days": 1
-      },
-      {
-        "title": "[分享创造] B 站音乐播放器: bili-music-core 1.0.0",
-        "link": "https://www.v2ex.com/t/1269190",
-        "date": "2026-12-31T16:43:13+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "开发"
-        ],
-        "sources": [
-          "V2EX"
-        ],
-        "source_count": 1,
-        "observed_days": 1
-      },
-      {
-        "title": "Nimony 6.0.0 – The final evolution of Nim",
-        "link": "https://nimony.org/version_6_0_0.html",
-        "date": "2026-12-31T16:39:45+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "开发"
-        ],
-        "sources": [
-          "Hacker News"
-        ],
-        "source_count": 1,
-        "observed_days": 1
-      },
-      {
-        "title": "[Android] AOSStudio - Android Studio 及其 SDK 的开源构建",
-        "link": "https://www.v2ex.com/t/1269189",
-        "date": "2026-12-31T16:31:31+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "开发"
-        ],
-        "sources": [
-          "V2EX"
+          "Lobsters"
         ],
         "source_count": 1,
         "observed_days": 1
@@ -1182,6 +1182,104 @@
     ],
     "by_category": {
       "开发": [
+        {
+          "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+          "link": "https://news.ycombinator.com/item?id=51140488",
+          "date": "2026-12-31T23:58:38+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "[深圳] 新的一年、又是 IT 日结工资的一年",
+          "link": "https://www.v2ex.com/t/1269195",
+          "date": "2026-12-31T23:49:07+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "V2EX"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "What Do People Do All Day?",
+          "link": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+          "date": "2026-12-31T23:45:18+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "Grok 5 and River-1-Base",
+          "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+          "date": "2026-12-31T23:40:31+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "Plaud – Cybersecurity Incident",
+          "link": "https://security.plaud.ai/notice",
+          "date": "2026-12-31T23:32:05+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "The Mac I Want is Linux",
+          "link": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
+          "date": "2026-12-31T22:35:04+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Lobsters"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+          "link": "https://news.ycombinator.com/item?id=51139671",
+          "date": "2026-12-31T22:33:02+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
         {
           "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
           "link": "https://packages.ubuntu.com/",
@@ -1223,101 +1321,91 @@
           ],
           "source_count": 1,
           "observed_days": 1
-        },
+        }
+      ],
+      "科技": [
         {
-          "title": "US National Debt Reaches $40.86T",
-          "link": "https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708",
-          "date": "2026-12-31T17:18:23+00:00",
+          "title": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
+          "link": "https://www.ifanr.com/1706118",
+          "date": "2027-01-01T00:35:20+00:00",
           "date_is_observed": false,
           "categories": [
-            "开发"
+            "科技"
           ],
           "sources": [
-            "Hacker News"
+            "爱范儿"
           ],
           "source_count": 1,
           "observed_days": 1
         },
         {
-          "title": "[分享创造] B 站音乐播放器: bili-music-core 1.0.0",
-          "link": "https://www.v2ex.com/t/1269190",
-          "date": "2026-12-31T16:43:13+00:00",
+          "title": "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖",
+          "link": "https://www.ifanr.com/1706080",
+          "date": "2026-12-31T23:50:41+00:00",
           "date_is_observed": false,
           "categories": [
-            "开发"
+            "科技"
           ],
           "sources": [
-            "V2EX"
+            "爱范儿"
           ],
           "source_count": 1,
           "observed_days": 1
         },
         {
-          "title": "Nimony 6.0.0 – The final evolution of Nim",
-          "link": "https://nimony.org/version_6_0_0.html",
-          "date": "2026-12-31T16:39:45+00:00",
+          "title": "What made California storms bad enough to postpone the Rose Parade",
+          "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+          "date": "2026-12-31T19:24:54+00:00",
           "date_is_observed": false,
           "categories": [
-            "开发"
+            "科技"
           ],
           "sources": [
-            "Hacker News"
+            "The Verge"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        }
+      ],
+      "综合": [
+        {
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+          "date": "2026-12-31T23:49:15+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合"
+          ],
+          "sources": [
+            "BBC World"
           ],
           "source_count": 1,
           "observed_days": 1
         },
         {
-          "title": "[Android] AOSStudio - Android Studio 及其 SDK 的开源构建",
-          "link": "https://www.v2ex.com/t/1269189",
-          "date": "2026-12-31T16:31:31+00:00",
+          "title": "Trump says US working to get stranded Americans out of Cuba",
+          "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
+          "date": "2026-12-31T21:46:27+00:00",
           "date_is_observed": false,
           "categories": [
-            "开发"
+            "综合"
           ],
           "sources": [
-            "V2EX"
+            "BBC World"
           ],
           "source_count": 1,
           "observed_days": 1
         },
         {
-          "title": "[生活] 2027 元旦快乐 V 友们",
-          "link": "https://www.v2ex.com/t/1269188",
-          "date": "2026-12-31T16:31:30+00:00",
+          "title": "'The toughest year for Cubans' - BBC reports from Havana",
+          "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo",
+          "date": "2026-12-31T21:09:02+00:00",
           "date_is_observed": false,
           "categories": [
-            "开发"
+            "综合"
           ],
           "sources": [
-            "V2EX"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "[中州韻] 给鼠须管加上了原生 Liquid Glass 候选窗，可直接覆盖官方版安装",
-          "link": "https://www.v2ex.com/t/1269187",
-          "date": "2026-12-31T16:26:50+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "V2EX"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
-          "link": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
-          "date": "2026-12-31T16:22:24+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Hacker News"
+            "BBC World"
           ],
           "source_count": 1,
           "observed_days": 1
@@ -1325,9 +1413,51 @@
       ],
       "财经": [
         {
+          "title": "Trump hikes Canada auto tariffs to 35%",
+          "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+          "date": "2026-12-31T23:22:08+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "财经"
+          ],
+          "sources": [
+            "CNBC"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+          "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+          "date": "2026-12-31T21:18:13+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "财经"
+          ],
+          "sources": [
+            "CNBC"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
           "title": "Copper prices surge as Trump puts 15% tariff on refined product",
           "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
           "date": "2026-12-31T18:04:43+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "财经"
+          ],
+          "sources": [
+            "CNBC"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+          "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+          "date": "2026-12-31T17:45:33+00:00",
           "date_is_observed": false,
           "categories": [
             "财经"
