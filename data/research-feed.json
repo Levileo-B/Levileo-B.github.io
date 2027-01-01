@@ -1,60 +1,616 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-31T08:35:38.226055+00:00",
-  "attempted_at": "2026-12-31T08:35:38.226055+00:00",
+  "updated": "2027-01-01T08:54:36.995107+00:00",
+  "attempted_at": "2027-01-01T08:54:36.995107+00:00",
   "sources": [
     {
       "journal_id": "frontiers",
       "status": "ok",
-      "last_success": "2026-12-31T08:35:38.226055+00:00",
+      "last_success": "2027-01-01T08:54:36.995107+00:00",
       "errors": []
     },
     {
       "journal_id": "isprs",
       "status": "ok",
-      "last_success": "2026-12-31T08:35:38.226055+00:00",
+      "last_success": "2027-01-01T08:54:36.995107+00:00",
       "errors": []
     },
     {
       "journal_id": "jfr",
       "status": "ok",
-      "last_success": "2026-12-31T08:35:38.226055+00:00",
+      "last_success": "2027-01-01T08:54:36.995107+00:00",
       "errors": []
     },
     {
       "journal_id": "ral",
       "status": "ok",
-      "last_success": "2026-12-31T08:35:38.226055+00:00",
+      "last_success": "2027-01-01T08:54:36.995107+00:00",
       "errors": []
     },
     {
       "journal_id": "ras",
       "status": "ok",
-      "last_success": "2026-12-31T08:35:38.226055+00:00",
+      "last_success": "2027-01-01T08:54:36.995107+00:00",
       "errors": []
     },
     {
       "journal_id": "remote-sensing",
-      "status": "partial",
-      "last_success": "2026-12-31T08:35:38.226055+00:00",
-      "errors": [
-        "point-cloud: HTTPError 429"
-      ]
+      "status": "ok",
+      "last_success": "2027-01-01T08:54:36.995107+00:00",
+      "errors": []
     },
     {
       "journal_id": "scientific-reports",
       "status": "ok",
-      "last_success": "2026-12-31T08:35:38.226055+00:00",
+      "last_success": "2027-01-01T08:54:36.995107+00:00",
       "errors": []
     },
     {
       "journal_id": "tro",
       "status": "ok",
-      "last_success": "2026-12-31T08:35:38.226055+00:00",
+      "last_success": "2027-01-01T08:54:36.995107+00:00",
       "errors": []
     }
   ],
   "papers": [
+    {
+      "id": "10.1109/lra.2026.3761690",
+      "title": "LLM-Based Multi-Agent Coordination for Joint Trajectory Planning in Autonomous Driving",
+      "journal_id": "ral",
+      "published": "2027-01",
+      "topics": [
+        "avoidance"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1109/lra.2026.3761690",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1109/lra.2026.3761689",
+      "title": "GLIDE: Generative Learned Inertial Decoupled Execution for Multi-Robot Motion Planning",
+      "journal_id": "ral",
+      "published": "2027-01",
+      "topics": [
+        "avoidance"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1109/lra.2026.3761689",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1109/lra.2026.3761657",
+      "title": "TFTrack: A Template-Free Framework for Efficient 3D Point Cloud Tracking",
+      "journal_id": "ral",
+      "published": "2027-01",
+      "topics": [
+        "point-cloud"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1109/lra.2026.3761657",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1109/lra.2026.3761643",
+      "title": "TangentPatch: An Angular-Consistent Photometric Formulation for Direct Visual SLAM",
+      "journal_id": "ral",
+      "published": "2027-01",
+      "topics": [
+        "navigation"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1109/lra.2026.3761643",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1109/lra.2026.3761579",
+      "title": "Imitation Learning-Based Autonomous Robotic Ultrasound Navigation With Cross-Section Reasoning Ability",
+      "journal_id": "ral",
+      "published": "2027-01",
+      "topics": [
+        "navigation"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1109/lra.2026.3761579",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1109/lra.2026.3761310",
+      "title": "X-Factor: Maritime X-Band Radar SLAM With Hierarchical Loop Closure",
+      "journal_id": "ral",
+      "published": "2027-01",
+      "topics": [
+        "navigation"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1109/lra.2026.3761310",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1109/lra.2026.3761292",
+      "title": "Kinematic-Prior Reinforcement Learning for Decentralized Navigation of Multiple Ackermann-Steered Robots",
+      "journal_id": "ral",
+      "published": "2027-01",
+      "topics": [
+        "navigation"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1109/lra.2026.3761292",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1109/lra.2026.3761273",
+      "title": "GeoBridge-LIO: Transition-Aware World-Frame RTK-LiDAR-Inertial Odometry Across Indoor-Outdoor Environments",
+      "journal_id": "ral",
+      "published": "2027-01",
+      "topics": [
+        "point-cloud",
+        "navigation"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1109/lra.2026.3761273",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1109/lra.2026.3759882",
+      "title": "PinNet: Keypoint-Aware Plane-Based Geometric Descriptors for Loop Closure in LiDAR SLAM",
+      "journal_id": "ral",
+      "published": "2027-01",
+      "topics": [
+        "point-cloud",
+        "navigation"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1109/lra.2026.3759882",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1109/lra.2026.3756298",
+      "title": "LExUS: LiDAR Outlier Exposure for 3D Unknown Segmentation in Autonomous Driving",
+      "journal_id": "ral",
+      "published": "2027-01",
+      "topics": [
+        "point-cloud"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1109/lra.2026.3756298",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1109/lra.2026.3754361",
+      "title": "Learning LiDAR-Derived Tree Geometry From RGB-D Toward Leaf Area Estimation",
+      "journal_id": "ral",
+      "published": "2027-01",
+      "topics": [
+        "point-cloud"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1109/lra.2026.3754361",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1109/lra.2026.3754356",
+      "title": "Real-Time Perception-Based Terrain-Aware Navigation With Dynamic Replanning for a Reconfigurable Robot",
+      "journal_id": "ral",
+      "published": "2027-01",
+      "topics": [
+        "navigation"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1109/lra.2026.3754356",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1109/lra.2026.3754351",
+      "title": "LARS-3D: Linear Global-Context Aggregation in Sparse Convolutional Networks for Robust Outdoor 3D Point Cloud Segmentation",
+      "journal_id": "ral",
+      "published": "2027-01",
+      "topics": [
+        "point-cloud"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1109/lra.2026.3754351",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1109/lra.2026.3754349",
+      "title": "Ace! Motion Planning of Professional-Level Table Tennis Serves With a Robot Arm",
+      "journal_id": "ral",
+      "published": "2027-01",
+      "topics": [
+        "avoidance"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1109/lra.2026.3754349",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1109/lra.2026.3754301",
+      "title": "VCS-SLAM: Visibility-Consistent Semantic Fusion for 3D Gaussian SLAM",
+      "journal_id": "ral",
+      "published": "2027-01",
+      "topics": [
+        "navigation"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1109/lra.2026.3754301",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1109/lra.2026.3754300",
+      "title": "Neural LiDAR Bundle Adjustment",
+      "journal_id": "ral",
+      "published": "2027-01",
+      "topics": [
+        "point-cloud"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1109/lra.2026.3754300",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1109/lra.2026.3753870",
+      "title": "ShapeVNAttN: Self-Supervised Pose Canonicalization for Arbitrary-Pose Point Cloud Completion",
+      "journal_id": "ral",
+      "published": "2027-01",
+      "topics": [
+        "point-cloud"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1109/lra.2026.3753870",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1109/lra.2026.3752373",
+      "title": "G2M-LIO: LiDAR-Inertial Odometry Based on Gaussian Voxel Map Merging and Modeling Strategy",
+      "journal_id": "ral",
+      "published": "2027-01",
+      "topics": [
+        "point-cloud",
+        "navigation"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1109/lra.2026.3752373",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1109/lra.2026.3752365",
+      "title": "FlowPilot: Real-Time World-Action Modeling for Agile UAV Navigation",
+      "journal_id": "ral",
+      "published": "2027-01",
+      "topics": [
+        "navigation"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1109/lra.2026.3752365",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1109/lra.2026.3752332",
+      "title": "Multi-Robot Learning-Based Informative Path Planning Using Spatio-Temporal Gaussian Process Kalman Filter",
+      "journal_id": "ral",
+      "published": "2027-01",
+      "topics": [
+        "avoidance"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1109/lra.2026.3752332",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1109/lra.2026.3752010",
+      "title": "RWM-Guided Path Planning for Configuration Transitions of Cable-Driven Hyper-Redundant Manipulators",
+      "journal_id": "ral",
+      "published": "2027-01",
+      "topics": [
+        "avoidance"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1109/lra.2026.3752010",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1109/lra.2026.3749185",
+      "title": "RGNav: A Risk-Guided Method for UGV Navigation in Dynamic Environments",
+      "journal_id": "ral",
+      "published": "2027-01",
+      "topics": [
+        "navigation"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1109/lra.2026.3749185",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1109/lra.2026.3747555",
+      "title": "E2DRL: End-to-End Differentiable Reinforcement Learning for 3D Obstacle Avoidance in Quadruped Robots",
+      "journal_id": "ral",
+      "published": "2027-01",
+      "topics": [
+        "avoidance"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1109/lra.2026.3747555",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1016/j.robot.2026.105941",
+      "title": "Dream Optimization Algorithm-A* Integrated Path Planning for Multi-Point Inspection of Power Transmission Towers by UAVs",
+      "journal_id": "ras",
+      "published": "2027-01",
+      "topics": [
+        "avoidance"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1016/j.robot.2026.105941",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1016/j.robot.2026.105835",
+      "title": "Multi-objective bald eagle search algorithm based on Q-learning for multi-UAV path planning in mountainous terrain",
+      "journal_id": "ras",
+      "published": "2027-01",
+      "topics": [
+        "avoidance"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1016/j.robot.2026.105835",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1016/j.robot.2026.105833",
+      "title": "Mapless UAV navigation in complex environments: A survey on deep reinforcement learning approaches",
+      "journal_id": "ras",
+      "published": "2027-01",
+      "topics": [
+        "navigation"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1016/j.robot.2026.105833",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1016/j.robot.2026.105817",
+      "title": "Integral-based kinematic estimation for noise-robust robotic navigation",
+      "journal_id": "ras",
+      "published": "2027-01",
+      "topics": [
+        "navigation"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1016/j.robot.2026.105817",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1016/j.robot.2026.105808",
+      "title": "SN-LIO: Entropy-driven LiDAR-Inertial SLAM and quality-aware 3D memory for autonomous swiftlet’s nest monitoring in dark and texture-poor environments",
+      "journal_id": "ras",
+      "published": "2027-01",
+      "topics": [
+        "point-cloud",
+        "navigation"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1016/j.robot.2026.105808",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1016/j.robot.2026.105803",
+      "title": "Trajectory planning and control for multimodal locomotion robots",
+      "journal_id": "ras",
+      "published": "2027-01",
+      "topics": [
+        "avoidance"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1016/j.robot.2026.105803",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1016/j.robot.2026.105799",
+      "title": "Learning-based path planning and tracking for the walking–jumping quadrupedal robot",
+      "journal_id": "ras",
+      "published": "2027-01",
+      "topics": [
+        "avoidance"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1016/j.robot.2026.105799",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1016/j.robot.2026.105792",
+      "title": "A semantic-geometric coupled robot trajectory planning framework for complex 3D spaces: An LLM-driven cognitive digital twin approach",
+      "journal_id": "ras",
+      "published": "2027-01",
+      "topics": [
+        "avoidance"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1016/j.robot.2026.105792",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1016/j.robot.2026.105790",
+      "title": "GADS-SLAM: A robust underground visual slam system integrating grayscale-aware enhancement, deep feature association, and scale-decoupled optimization",
+      "journal_id": "ras",
+      "published": "2027-01",
+      "topics": [
+        "navigation"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1016/j.robot.2026.105790",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1016/j.robot.2026.105784",
+      "title": "Velocity-obstacle-based MPC for shape-aware mobile robot motion planning",
+      "journal_id": "ras",
+      "published": "2027-01",
+      "topics": [
+        "avoidance"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1016/j.robot.2026.105784",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1016/j.robot.2026.105772",
+      "title": "Parallelizing Task and Motion Planning in heterogeneous dual-robot systems using satisfiability solver",
+      "journal_id": "ras",
+      "published": "2027-01",
+      "topics": [
+        "avoidance"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1016/j.robot.2026.105772",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1016/j.robot.2026.105767",
+      "title": "Spatio-temporal trajectory planning with group-based decision topology for autonomous vehicle",
+      "journal_id": "ras",
+      "published": "2027-01",
+      "topics": [
+        "avoidance"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1016/j.robot.2026.105767",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1016/j.robot.2026.105754",
+      "title": "Actuator-aware diffusion motion planning for hyper-redundant tendon-driven continuum robots",
+      "journal_id": "ras",
+      "published": "2027-01",
+      "topics": [
+        "avoidance"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1016/j.robot.2026.105754",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1016/j.isprsjprs.2026.11.039",
+      "title": "BranchTrace: a biologically informed deep learning framework for main-branch instance segmentation of coniferous trees from TLS point clouds",
+      "journal_id": "isprs",
+      "published": "2027-01",
+      "topics": [
+        "point-cloud"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.039",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1016/j.isprsjprs.2026.11.033",
+      "title": "Structural TLS point cloud registration via weighted Hough transform and maximal congruent subgraph pairs",
+      "journal_id": "isprs",
+      "published": "2027-01",
+      "topics": [
+        "point-cloud"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.033",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1016/j.isprsjprs.2026.11.032",
+      "title": "DoFu-Net: A tri-branch fusion network for LiDAR-camera place recognition",
+      "journal_id": "isprs",
+      "published": "2027-01",
+      "topics": [
+        "point-cloud"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.032",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1016/j.isprsjprs.2026.11.009",
+      "title": "G-TEAM: general trajectory enhancement and mapping across diverse LiDAR platforms and environments",
+      "journal_id": "isprs",
+      "published": "2027-01",
+      "topics": [
+        "point-cloud"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.009",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1016/j.isprsjprs.2026.11.002",
+      "title": "Individual tree segmentation from terrestrial LiDAR: Benchmarking and forest structural analysis",
+      "journal_id": "isprs",
+      "published": "2027-01",
+      "topics": [
+        "point-cloud"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.002",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1016/j.isprsjprs.2026.10.032",
+      "title": "A multispectral reflectance field framework for radiometrically accurate three-dimensional point cloud generation of plants at close range",
+      "journal_id": "isprs",
+      "published": "2027-01",
+      "topics": [
+        "point-cloud"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1016/j.isprsjprs.2026.10.032",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1016/j.isprsjprs.2026.10.006",
+      "title": "Constructive solid geometry for automatic topology-aware BIM reconstruction from point clouds",
+      "journal_id": "isprs",
+      "published": "2027-01",
+      "topics": [
+        "point-cloud"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1016/j.isprsjprs.2026.10.006",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1016/j.isprsjprs.2026.10.002",
+      "title": "Reliability-aware superpoint graph learning for large-scale point cloud semantic segmentation: Evaluation on indoor, mobile, and airborne benchmarks",
+      "journal_id": "isprs",
+      "published": "2027-01",
+      "topics": [
+        "point-cloud"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1016/j.isprsjprs.2026.10.002",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1016/j.isprsjprs.2026.09.049",
+      "title": "Degeneracy-resilient LiDAR-inertial SLAM for autonomous tunnel inspection robots",
+      "journal_id": "isprs",
+      "published": "2027-01",
+      "topics": [
+        "point-cloud",
+        "navigation"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1016/j.isprsjprs.2026.09.049",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1002/rob.70418",
+      "title": "Autonomous Navigation and Collision Avoidance in IoT‐Based Surveillance Drones Using Faster Mask R‐CNN and Explainable AI for Enhanced Object Detection in Defense Applications",
+      "journal_id": "jfr",
+      "published": "2026-12-31",
+      "topics": [
+        "navigation",
+        "avoidance"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.1002/rob.70418",
+      "source": "crossref"
+    },
     {
       "id": "10.1002/rob.70407",
       "title": "Multimechanism Hybrid Black‐Winged Kite Algorithm for Autonomous Path Planning in Wild‐Field Robotics",
@@ -65,6 +621,18 @@
       ],
       "kind": "期刊论文",
       "url": "https://doi.org/10.1002/rob.70407",
+      "source": "crossref"
+    },
+    {
+      "id": "10.3390/rs0004767096",
+      "title": "Estimating DBH from Tree Height and Crown Width: Cross-Source Validation and LiDAR-Based Evaluation",
+      "journal_id": "remote-sensing",
+      "published": "2026-12-27",
+      "topics": [
+        "point-cloud"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.3390/rs0004767096",
       "source": "crossref"
     },
     {
@@ -89,6 +657,18 @@
       ],
       "kind": "期刊论文",
       "url": "https://doi.org/10.3390/rs0004726990",
+      "source": "crossref"
+    },
+    {
+      "id": "10.3390/rs0004725536",
+      "title": "SparseLoc: Robust Localization for GNSS-Denied UAV Navigation in Sparse Environments",
+      "journal_id": "remote-sensing",
+      "published": "2026-12-25",
+      "topics": [
+        "navigation"
+      ],
+      "kind": "期刊论文",
+      "url": "https://doi.org/10.3390/rs0004725536",
       "source": "crossref"
     },
     {
@@ -552,171 +1132,15 @@
       "source": "crossref"
     },
     {
-      "id": "10.1109/lra.2026.3746907",
-      "title": "SRPG: Semantic Risk Preference-Guided Reinforcement Learning for UAV Navigation",
-      "journal_id": "ral",
-      "published": "2026-12",
-      "topics": [
-        "navigation"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1109/lra.2026.3746907",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1109/lra.2026.3746168",
-      "title": "Underwater Photogrammetric Mapping by Miniature Robot Swarms",
-      "journal_id": "ral",
-      "published": "2026-12",
-      "topics": [
-        "navigation"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1109/lra.2026.3746168",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1109/lra.2026.3746167",
-      "title": "RAGNAROK: Radar-Aided Gravity-Normalized Alignment for Robust Open Keyframe-Based Radar-Visual-Kinematic-Inertial SLAM",
-      "journal_id": "ral",
-      "published": "2026-12",
-      "topics": [
-        "navigation"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1109/lra.2026.3746167",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1109/lra.2026.3746161",
-      "title": "PBT-Net: A Point–BEV Temporal Network for Automotive Radar Point Cloud Semantic Segmentation",
-      "journal_id": "ral",
-      "published": "2026-12",
-      "topics": [
-        "point-cloud"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1109/lra.2026.3746161",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1109/lra.2026.3746160",
-      "title": "LEAN: Local Energy-Aware Navigation for Skid-Steer Robots via Deep Reinforcement Learning",
-      "journal_id": "ral",
-      "published": "2026-12",
-      "topics": [
-        "navigation"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1109/lra.2026.3746160",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1109/lra.2026.3746155",
-      "title": "GSP-Guided Soft-Gated Descriptor Learning for Robust Point Cloud Registration in Locally Ambiguous Geometry",
-      "journal_id": "ral",
-      "published": "2026-12",
-      "topics": [
-        "point-cloud"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1109/lra.2026.3746155",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1109/lra.2026.3746146",
-      "title": "Phase-Coupled Full-Envelope Trajectory Planning for Large Tail-Sitter UAVs",
-      "journal_id": "ral",
+      "id": "10.1016/j.robot.2026.105938",
+      "title": "Low-Frequency Sampling MPPI with Enhanced Virtual Spring Method for Multi-AUV Formation Control and Obstacle Avoidance",
+      "journal_id": "ras",
       "published": "2026-12",
       "topics": [
         "avoidance"
       ],
       "kind": "期刊论文",
-      "url": "https://doi.org/10.1109/lra.2026.3746146",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1109/lra.2026.3746138",
-      "title": "Safety Internalization in UAV Navigation via Training-Time CBF-Integrated RL",
-      "journal_id": "ral",
-      "published": "2026-12",
-      "topics": [
-        "navigation"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1109/lra.2026.3746138",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1109/lra.2026.3746126",
-      "title": "ISOPoT: Imaging Sonar Odometry by Point Tracking",
-      "journal_id": "ral",
-      "published": "2026-12",
-      "topics": [
-        "navigation"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1109/lra.2026.3746126",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1109/lra.2026.3746064",
-      "title": "Decentralized Multi-Robot Navigation in Unknown, Structurally Constrained Environments Under Limited Communication",
-      "journal_id": "ral",
-      "published": "2026-12",
-      "topics": [
-        "navigation"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1109/lra.2026.3746064",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1109/lra.2026.3744168",
-      "title": "BIM-Informed Visual SLAM for Construction Environments",
-      "journal_id": "ral",
-      "published": "2026-12",
-      "topics": [
-        "navigation"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1109/lra.2026.3744168",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1109/lra.2026.3742307",
-      "title": "C-ARC: Continuous-Adaptive Range Clustering for Non-Repetitive LiDAR Sensors",
-      "journal_id": "ral",
-      "published": "2026-12",
-      "topics": [
-        "point-cloud"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1109/lra.2026.3742307",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1109/lra.2026.3742273",
-      "title": "LoRa-MOS: Density-Decay-Robust LiDAR Moving Object Segmentation via Logarithmic Spatial Representation and Range-Balanced Learning",
-      "journal_id": "ral",
-      "published": "2026-12",
-      "topics": [
-        "point-cloud"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1109/lra.2026.3742273",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1109/lra.2026.3741776",
-      "title": "BayesianGS-SLAM: Uncertainty-Aware Neural Rendering SLAM via Probabilistic Formulation",
-      "journal_id": "ral",
-      "published": "2026-12",
-      "topics": [
-        "navigation"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1109/lra.2026.3741776",
+      "url": "https://doi.org/10.1016/j.robot.2026.105938",
       "source": "crossref"
     },
     {
@@ -910,18 +1334,6 @@
       ],
       "kind": "期刊论文",
       "url": "https://doi.org/10.1016/j.robot.2026.105688",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1016/j.robot.2026.105678",
-      "title": "Multi-UAV adaptive path planning using Deep Reinforcement Learning",
-      "journal_id": "ras",
-      "published": "2026-12",
-      "topics": [
-        "avoidance"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1016/j.robot.2026.105678",
       "source": "crossref"
     },
     {
@@ -1214,30 +1626,6 @@
       "source": "crossref"
     },
     {
-      "id": "10.3390/rs18224002",
-      "title": "A Semantic–Geometric Collaborative Framework for Roof Plane Segmentation in Airborne LiDAR Point Clouds",
-      "journal_id": "remote-sensing",
-      "published": "2026-11-20",
-      "topics": [
-        "point-cloud"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.3390/rs18224002",
-      "source": "crossref"
-    },
-    {
-      "id": "10.3390/rs18224001",
-      "title": "Detection and Height Measurement of Tenuous Aerosols and Clouds in CATS Lidar Data at High Resolution Using the CATS-Density-Dimension Algorithm",
-      "journal_id": "remote-sensing",
-      "published": "2026-11-20",
-      "topics": [
-        "point-cloud"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.3390/rs18224001",
-      "source": "crossref"
-    },
-    {
       "id": "10.1038/s41598-026-81200-x",
       "title": "Blind spot minimization through optimized LiDAR placement",
       "journal_id": "scientific-reports",
@@ -1439,271 +1827,6 @@
       ],
       "kind": "期刊论文",
       "url": "https://doi.org/10.1038/s41598-026-67667-8",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1109/lra.2026.3742279",
-      "title": "A Drift-Aware Bayesian Reliability Layer for NavSatFix-Only GNSS–LiDAR-Inertial Fusion",
-      "journal_id": "ral",
-      "published": "2026-11",
-      "topics": [
-        "point-cloud"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1109/lra.2026.3742279",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1109/lra.2026.3739565",
-      "title": "Range-Aware Camera-LiDAR Fusion for Efficient Long-Range Omnidirectional Depth Estimation",
-      "journal_id": "ral",
-      "published": "2026-11",
-      "topics": [
-        "point-cloud"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1109/lra.2026.3739565",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1109/lra.2026.3737045",
-      "title": "Layered Safety: Enhancing Autonomous Collision Avoidance via Multistage CBF Safety Filters",
-      "journal_id": "ral",
-      "published": "2026-11",
-      "topics": [
-        "avoidance"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1109/lra.2026.3737045",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1109/lra.2026.3734899",
-      "title": "Underactuation-Aware Model Predictive Control With Asymmetric Safety Barriers for Autonomous Underwater Vehicle Obstacle Avoidance",
-      "journal_id": "ral",
-      "published": "2026-11",
-      "topics": [
-        "avoidance"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1109/lra.2026.3734899",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1109/lra.2026.3734896",
-      "title": "SCDF: Seed-and-Contextualize Dust Filter for Real-Time LiDAR Perception",
-      "journal_id": "ral",
-      "published": "2026-11",
-      "topics": [
-        "point-cloud"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1109/lra.2026.3734896",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1109/lra.2026.3734894",
-      "title": "Regime-Aware Hybrid BLE Fingerprinting for Mobile Robot Localization",
-      "journal_id": "ral",
-      "published": "2026-11",
-      "topics": [
-        "navigation"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1109/lra.2026.3734894",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1109/lra.2026.3734889",
-      "title": "Spatial-Aware Consistent Panoptic Gaussian SLAM for Open-Set Scene Understanding",
-      "journal_id": "ral",
-      "published": "2026-11",
-      "topics": [
-        "navigation"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1109/lra.2026.3734889",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1109/lra.2026.3734819",
-      "title": "SING3R-SLAM: Submap-Based Indoor Monocular Gaussian SLAM With 3D Reconstruction Priors",
-      "journal_id": "ral",
-      "published": "2026-11",
-      "topics": [
-        "navigation"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1109/lra.2026.3734819",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1109/lra.2026.3732906",
-      "title": "TRaIL-Odom: Tightly Coupled Continuous Time Radar-IMU-LiDAR Odometry With Adaptive Doppler Weighting",
-      "journal_id": "ral",
-      "published": "2026-11",
-      "topics": [
-        "point-cloud",
-        "navigation"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1109/lra.2026.3732906",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1016/j.robot.2026.105873",
-      "title": "Multi-UAV path planning in heterogeneous environments using an ENR-driven, weight-optimized SSA-B framework",
-      "journal_id": "ras",
-      "published": "2026-11",
-      "topics": [
-        "avoidance"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1016/j.robot.2026.105873",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1016/j.robot.2026.105863",
-      "title": "A comprehensive survey of cross-view geolocalization for autonomous navigation: Approaches, challenges, and recent advances",
-      "journal_id": "ras",
-      "published": "2026-11",
-      "topics": [
-        "navigation"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1016/j.robot.2026.105863",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1016/j.robot.2026.105836",
-      "title": "Chaos embedded new hybrid metaheuristic algorithm for drone swarm path planning problem in obstacle-rich environment",
-      "journal_id": "ras",
-      "published": "2026-11",
-      "topics": [
-        "avoidance"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1016/j.robot.2026.105836",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1016/j.robot.2026.105831",
-      "title": "A novel task allocation method based on path planning in lunar surface transport using multi-robot systems",
-      "journal_id": "ras",
-      "published": "2026-11",
-      "topics": [
-        "avoidance"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1016/j.robot.2026.105831",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1016/j.robot.2026.105677",
-      "title": "A multi-robot path planning method based on multi-scale perception and experience enhancement",
-      "journal_id": "ras",
-      "published": "2026-11",
-      "topics": [
-        "avoidance"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1016/j.robot.2026.105677",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1016/j.robot.2026.105676",
-      "title": "Path planning of autonomous bulldozers in complex construction environments via the highly exploratory and adaptable SAC algorithm",
-      "journal_id": "ras",
-      "published": "2026-11",
-      "topics": [
-        "avoidance"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1016/j.robot.2026.105676",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1016/j.robot.2026.105675",
-      "title": "Dynamic-Zone-Modulated RRT for efficient 3D UAV path planning",
-      "journal_id": "ras",
-      "published": "2026-11",
-      "topics": [
-        "avoidance"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1016/j.robot.2026.105675",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1016/j.robot.2026.105673",
-      "title": "Optimal global path planning for biped robots on uneven terrain with obstacles, using a new pathfinding objective function based on the dynamics of the robot and the terrain geometry",
-      "journal_id": "ras",
-      "published": "2026-11",
-      "topics": [
-        "avoidance"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1016/j.robot.2026.105673",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1016/j.robot.2026.105670",
-      "title": "EGP2: A sample-efficient and generalizable reinforcement learning framework for UAV path planning",
-      "journal_id": "ras",
-      "published": "2026-11",
-      "topics": [
-        "avoidance"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1016/j.robot.2026.105670",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1016/j.robot.2026.105666",
-      "title": "A Safety-Constrained Online Probabilistic Evaluation method for robot path planning",
-      "journal_id": "ras",
-      "published": "2026-11",
-      "topics": [
-        "avoidance"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1016/j.robot.2026.105666",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1016/j.robot.2026.105665",
-      "title": "Tree-based motion planning via uniform B-splines for robotic manipulators with obstacle avoidance and derivative constraints in known dynamic environments",
-      "journal_id": "ras",
-      "published": "2026-11",
-      "topics": [
-        "avoidance"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1016/j.robot.2026.105665",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1016/j.robot.2026.105651",
-      "title": "Precise preset-time formation obstacle avoidance for multi-robots: A hybrid gain Zeroing Neural Network-based approach",
-      "journal_id": "ras",
-      "published": "2026-11",
-      "topics": [
-        "avoidance"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1016/j.robot.2026.105651",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1016/j.robot.2026.105642",
-      "title": "Real-time convex-geometric obstacle avoidance for UAVs via sub-target guidance",
-      "journal_id": "ras",
-      "published": "2026-11",
-      "topics": [
-        "avoidance"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1016/j.robot.2026.105642",
       "source": "crossref"
     },
     {
@@ -2251,68 +2374,6 @@
       ],
       "kind": "期刊论文",
       "url": "https://doi.org/10.1016/j.isprsjprs.2026.05.039",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1016/j.isprsjprs.2026.05.035",
-      "title": "Robust urban SLAM via resilient GNSS–IMU–LiDAR–camera–loop fusion",
-      "journal_id": "isprs",
-      "published": "2026-08",
-      "topics": [
-        "point-cloud",
-        "navigation"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1016/j.isprsjprs.2026.05.035",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1016/j.isprsjprs.2026.05.031",
-      "title": "Fuse only what matters: Degeneracy-aware multi-sensor fusion for LiDAR-Inertial-Visual SLAM",
-      "journal_id": "isprs",
-      "published": "2026-08",
-      "topics": [
-        "point-cloud",
-        "navigation"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1016/j.isprsjprs.2026.05.031",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1016/j.isprsjprs.2026.05.021",
-      "title": "Shallow-water reef detection driven by few-shot learning with airborne LiDAR bathymetry",
-      "journal_id": "isprs",
-      "published": "2026-08",
-      "topics": [
-        "point-cloud"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1016/j.isprsjprs.2026.05.021",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1016/j.isprsjprs.2026.05.010",
-      "title": "A KED-based framework for enhanced subcanopy topography retrieval leveraging TanDEM-X InSAR and spaceborne LiDAR data",
-      "journal_id": "isprs",
-      "published": "2026-08",
-      "topics": [
-        "point-cloud"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1016/j.isprsjprs.2026.05.010",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1016/j.isprsjprs.2026.04.050",
-      "title": "WDTS: Water droplet model-driven entropy optimization for individual tree skeletonization from terrestrial laser scanning point clouds",
-      "journal_id": "isprs",
-      "published": "2026-08",
-      "topics": [
-        "point-cloud"
-      ],
-      "kind": "期刊论文",
-      "url": "https://doi.org/10.1016/j.isprsjprs.2026.04.050",
       "source": "crossref"
     },
     {
