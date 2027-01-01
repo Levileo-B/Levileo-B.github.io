@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T00:43:24+00:00",
-  "updated": "2027-01-01T00:43:24+00:00",
+  "generated_at": "2027-01-01T08:27:12+00:00",
+  "updated": "2027-01-01T08:27:12+00:00",
   "timezone": "Asia/Singapore",
   "limit": 10,
   "week": {
     "start": "2026-12-28T00:00:00+08:00",
-    "end": "2027-01-01T00:43:24+00:00",
-    "total": 452,
+    "end": "2027-01-01T08:27:12+00:00",
+    "total": 476,
     "items": [
       {
         "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
@@ -103,6 +103,22 @@
         "observed_days": 2
       },
       {
+        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+        "date": "2026-12-31T23:49:15+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "综合",
+          "财经"
+        ],
+        "sources": [
+          "BBC Business",
+          "BBC World"
+        ],
+        "source_count": 2,
+        "observed_days": 1
+      },
+      {
         "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
         "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
         "date": "2026-12-31T01:52:39+00:00",
@@ -145,21 +161,6 @@
         "sources": [
           "BBC Business",
           "BBC World"
-        ],
-        "source_count": 2,
-        "observed_days": 1
-      },
-      {
-        "title": "Windows 3.1 source code leaked",
-        "link": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
-        "date": "2026-12-27T16:16:47+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "开发"
-        ],
-        "sources": [
-          "Hacker News",
-          "Lobsters"
         ],
         "source_count": 2,
         "observed_days": 1
@@ -790,6 +791,22 @@
           "observed_days": 2
         },
         {
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+          "date": "2026-12-31T23:49:15+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
           "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
           "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
           "date": "2026-12-31T01:52:39+00:00",
@@ -862,20 +879,6 @@
           ],
           "source_count": 1,
           "observed_days": 2
-        },
-        {
-          "title": "特朗普簽署法律禁止中國電動車進口美國15年",
-          "link": "https://www.bbc.com/zhongwen/articles/cx4gg2dnn8e2o/trad",
-          "date": "2026-12-31T07:27:38+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合"
-          ],
-          "sources": [
-            "BBC 中文"
-          ],
-          "source_count": 1,
-          "observed_days": 2
         }
       ],
       "财经": [
@@ -942,6 +945,22 @@
           ],
           "source_count": 2,
           "observed_days": 2
+        },
+        {
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+          "date": "2026-12-31T23:49:15+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
         },
         {
           "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
@@ -1016,89 +1035,35 @@
           ],
           "source_count": 1,
           "observed_days": 2
-        },
-        {
-          "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-          "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-          "date": "2026-12-31T05:39:43+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "财经"
-          ],
-          "sources": [
-            "CNBC"
-          ],
-          "source_count": 1,
-          "observed_days": 2
         }
       ]
     }
   },
   "month": {
     "start": "2027-01-01T00:00:00+08:00",
-    "end": "2027-01-01T00:43:24+00:00",
-    "total": 32,
+    "end": "2027-01-01T08:27:12+00:00",
+    "total": 51,
     "items": [
-      {
-        "title": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
-        "link": "https://www.ifanr.com/1706118",
-        "date": "2027-01-01T00:35:20+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "科技"
-        ],
-        "sources": [
-          "爱范儿"
-        ],
-        "source_count": 1,
-        "observed_days": 1
-      },
-      {
-        "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-        "link": "https://news.ycombinator.com/item?id=51140488",
-        "date": "2026-12-31T23:58:38+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "开发"
-        ],
-        "sources": [
-          "Hacker News"
-        ],
-        "source_count": 1,
-        "observed_days": 1
-      },
-      {
-        "title": "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖",
-        "link": "https://www.ifanr.com/1706080",
-        "date": "2026-12-31T23:50:41+00:00",
-        "date_is_observed": false,
-        "categories": [
-          "科技"
-        ],
-        "sources": [
-          "爱范儿"
-        ],
-        "source_count": 1,
-        "observed_days": 1
-      },
       {
         "title": "Trump raises US auto tariffs on Canada in trade war escalation",
         "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
         "date": "2026-12-31T23:49:15+00:00",
         "date_is_observed": false,
         "categories": [
-          "综合"
+          "综合",
+          "财经"
         ],
         "sources": [
+          "BBC Business",
           "BBC World"
         ],
-        "source_count": 1,
+        "source_count": 2,
         "observed_days": 1
       },
       {
-        "title": "[深圳] 新的一年、又是 IT 日结工资的一年",
-        "link": "https://www.v2ex.com/t/1269195",
-        "date": "2026-12-31T23:49:07+00:00",
+        "title": "[分享创造] 元旦独立开发近况：WinkLingo 首页瘦身到 415KB、全端移除机械语音，以及查台词页的意外自然流量",
+        "link": "https://www.v2ex.com/t/1269270",
+        "date": "2027-01-01T08:21:43+00:00",
         "date_is_observed": false,
         "categories": [
           "开发"
@@ -1110,51 +1075,51 @@
         "observed_days": 1
       },
       {
-        "title": "What Do People Do All Day?",
-        "link": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
-        "date": "2026-12-31T23:45:18+00:00",
+        "title": "[推广] 元旦快乐，来个福利（真诚征集大家对于 hiapi.ai 的建议和看法）送 2,000 积分（可以拿来测试生图）+ 抽 小米遥控器/Pro $79 套餐/真金白银算力",
+        "link": "https://www.v2ex.com/t/1269269",
+        "date": "2027-01-01T08:18:32+00:00",
         "date_is_observed": false,
         "categories": [
           "开发"
         ],
         "sources": [
-          "Hacker News"
+          "V2EX"
         ],
         "source_count": 1,
         "observed_days": 1
       },
       {
-        "title": "Grok 5 and River-1-Base",
-        "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-        "date": "2026-12-31T23:40:31+00:00",
+        "title": "[分享创造] 写了一个 Mac / iPhone 代理应用 Tunix：Rust 内核，内置 Tailscale 和抓包调试，招募内测",
+        "link": "https://www.v2ex.com/t/1269268",
+        "date": "2027-01-01T08:12:33+00:00",
         "date_is_observed": false,
         "categories": [
           "开发"
         ],
         "sources": [
-          "Hacker News"
+          "V2EX"
         ],
         "source_count": 1,
         "observed_days": 1
       },
       {
-        "title": "Plaud – Cybersecurity Incident",
-        "link": "https://security.plaud.ai/notice",
-        "date": "2026-12-31T23:32:05+00:00",
+        "title": "[分享创造] 别再混用 MCP、Agent Skills、AGENTS.md 和 ACP 了：我们在开源底座 a13n 上划清四层边界的实践",
+        "link": "https://www.v2ex.com/t/1269267",
+        "date": "2027-01-01T08:09:09+00:00",
         "date_is_observed": false,
         "categories": [
           "开发"
         ],
         "sources": [
-          "Hacker News"
+          "V2EX"
         ],
         "source_count": 1,
         "observed_days": 1
       },
       {
-        "title": "Trump hikes Canada auto tariffs to 35%",
-        "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-        "date": "2026-12-31T23:22:08+00:00",
+        "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+        "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+        "date": "2027-01-01T08:05:30+00:00",
         "date_is_observed": false,
         "categories": [
           "财经"
@@ -1166,15 +1131,57 @@
         "observed_days": 1
       },
       {
-        "title": "The Mac I Want is Linux",
-        "link": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
-        "date": "2026-12-31T22:35:04+00:00",
+        "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+        "link": "https://www.bbc.co.uk/news/articles/cw0778394981o",
+        "date": "2027-01-01T07:50:49+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "综合"
+        ],
+        "sources": [
+          "BBC World"
+        ],
+        "source_count": 1,
+        "observed_days": 1
+      },
+      {
+        "title": "[Android] idroid 跑 macos，当 mac mini 平替用怎么样？",
+        "link": "https://www.v2ex.com/t/1269266",
+        "date": "2027-01-01T07:24:56+00:00",
         "date_is_observed": false,
         "categories": [
           "开发"
         ],
         "sources": [
-          "Lobsters"
+          "V2EX"
+        ],
+        "source_count": 1,
+        "observed_days": 1
+      },
+      {
+        "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+        "link": "https://github.com/openai/codex/issues/71902",
+        "date": "2027-01-01T07:21:10+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "开发"
+        ],
+        "sources": [
+          "Hacker News"
+        ],
+        "source_count": 1,
+        "observed_days": 1
+      },
+      {
+        "title": "廣州法院宣告恆大地產破產",
+        "link": "https://www.bbc.com/zhongwen/articles/ck5yy4y22745o/trad",
+        "date": "2027-01-01T06:25:28+00:00",
+        "date_is_observed": false,
+        "categories": [
+          "综合"
+        ],
+        "sources": [
+          "BBC 中文"
         ],
         "source_count": 1,
         "observed_days": 1
@@ -1183,23 +1190,9 @@
     "by_category": {
       "开发": [
         {
-          "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-          "link": "https://news.ycombinator.com/item?id=51140488",
-          "date": "2026-12-31T23:58:38+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Hacker News"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "[深圳] 新的一年、又是 IT 日结工资的一年",
-          "link": "https://www.v2ex.com/t/1269195",
-          "date": "2026-12-31T23:49:07+00:00",
+          "title": "[分享创造] 元旦独立开发近况：WinkLingo 首页瘦身到 415KB、全端移除机械语音，以及查台词页的意外自然流量",
+          "link": "https://www.v2ex.com/t/1269270",
+          "date": "2027-01-01T08:21:43+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -1211,93 +1204,9 @@
           "observed_days": 1
         },
         {
-          "title": "What Do People Do All Day?",
-          "link": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
-          "date": "2026-12-31T23:45:18+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Hacker News"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Grok 5 and River-1-Base",
-          "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-          "date": "2026-12-31T23:40:31+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Hacker News"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Plaud – Cybersecurity Incident",
-          "link": "https://security.plaud.ai/notice",
-          "date": "2026-12-31T23:32:05+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Hacker News"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "The Mac I Want is Linux",
-          "link": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
-          "date": "2026-12-31T22:35:04+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Lobsters"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
-          "link": "https://news.ycombinator.com/item?id=51139671",
-          "date": "2026-12-31T22:33:02+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Hacker News"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
-          "link": "https://packages.ubuntu.com/",
-          "date": "2026-12-31T18:04:40+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Hacker News"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "[问与答] 最近几个月海外看抖音经常加载不出来图片",
-          "link": "https://www.v2ex.com/t/1269191",
-          "date": "2026-12-31T17:52:16+00:00",
+          "title": "[推广] 元旦快乐，来个福利（真诚征集大家对于 hiapi.ai 的建议和看法）送 2,000 积分（可以拿来测试生图）+ 抽 小米遥控器/Pro $79 套餐/真金白银算力",
+          "link": "https://www.v2ex.com/t/1269269",
+          "date": "2027-01-01T08:18:32+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -1309,9 +1218,107 @@
           "observed_days": 1
         },
         {
-          "title": "Most frontier labs are tracking you, and you cannot stop them",
-          "link": "https://awfulaitools.com/blog",
-          "date": "2026-12-31T17:22:05+00:00",
+          "title": "[分享创造] 写了一个 Mac / iPhone 代理应用 Tunix：Rust 内核，内置 Tailscale 和抓包调试，招募内测",
+          "link": "https://www.v2ex.com/t/1269268",
+          "date": "2027-01-01T08:12:33+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "V2EX"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "[分享创造] 别再混用 MCP、Agent Skills、AGENTS.md 和 ACP 了：我们在开源底座 a13n 上划清四层边界的实践",
+          "link": "https://www.v2ex.com/t/1269267",
+          "date": "2027-01-01T08:09:09+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "V2EX"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "[Android] idroid 跑 macos，当 mac mini 平替用怎么样？",
+          "link": "https://www.v2ex.com/t/1269266",
+          "date": "2027-01-01T07:24:56+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "V2EX"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+          "link": "https://github.com/openai/codex/issues/71902",
+          "date": "2027-01-01T07:21:10+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+          "link": "https://henrygetz.github.io/PhotoBomb3D/",
+          "date": "2027-01-01T06:00:27+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+          "link": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+          "date": "2027-01-01T05:54:22+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "The Joy of Kintsugi",
+          "link": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+          "date": "2027-01-01T04:28:53+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "Keeping SSH keys off my laptop",
+          "link": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+          "date": "2027-01-01T01:13:03+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -1374,10 +1381,96 @@
           "date": "2026-12-31T23:49:15+00:00",
           "date_is_observed": false,
           "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
+          "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+          "link": "https://www.bbc.co.uk/news/articles/cw0778394981o",
+          "date": "2027-01-01T07:50:49+00:00",
+          "date_is_observed": false,
+          "categories": [
             "综合"
           ],
           "sources": [
             "BBC World"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "廣州法院宣告恆大地產破產",
+          "link": "https://www.bbc.com/zhongwen/articles/ck5yy4y22745o/trad",
+          "date": "2027-01-01T06:25:28+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合"
+          ],
+          "sources": [
+            "BBC 中文"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "美國為何禁止銷售中國汽車？",
+          "link": "https://www.bbc.com/zhongwen/articles/cv622jp56npzo/trad",
+          "date": "2027-01-01T06:00:16+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合"
+          ],
+          "sources": [
+            "BBC 中文"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "演員興訴稱《GTA 6》角色與自己相似",
+          "link": "https://www.bbc.com/zhongwen/articles/c60rr5rgkqr2o/trad",
+          "date": "2027-01-01T05:14:28+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合"
+          ],
+          "sources": [
+            "BBC 中文"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+          "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
+          "date": "2027-01-01T02:52:11+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合"
+          ],
+          "sources": [
+            "BBC World"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "印控克什米爾雪崩造成嚴重傷亡",
+          "link": "https://www.bbc.com/zhongwen/articles/cmqll6np17zgo/trad",
+          "date": "2027-01-01T02:36:29+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合"
+          ],
+          "sources": [
+            "BBC 中文"
           ],
           "source_count": 1,
           "observed_days": 1
@@ -1412,6 +1505,50 @@
         }
       ],
       "财经": [
+        {
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+          "date": "2026-12-31T23:49:15+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合",
+            "财经"
+          ],
+          "sources": [
+            "BBC Business",
+            "BBC World"
+          ],
+          "source_count": 2,
+          "observed_days": 1
+        },
+        {
+          "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+          "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+          "date": "2027-01-01T08:05:30+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "财经"
+          ],
+          "sources": [
+            "CNBC"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+          "link": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+          "date": "2027-01-01T05:01:01+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "财经"
+          ],
+          "sources": [
+            "CNBC"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
         {
           "title": "Trump hikes Canada auto tariffs to 35%",
           "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
