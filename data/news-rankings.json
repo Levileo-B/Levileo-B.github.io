@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T23:45:04+00:00",
-  "updated": "2027-01-01T23:45:04+00:00",
+  "generated_at": "2027-01-02T06:31:00+00:00",
+  "updated": "2027-01-02T06:31:00+00:00",
   "timezone": "Asia/Singapore",
   "limit": 10,
   "week": {
     "start": "2026-12-28T00:00:00+08:00",
-    "end": "2027-01-01T23:45:04+00:00",
-    "total": 530,
+    "end": "2027-01-02T06:31:00+00:00",
+    "total": 550,
     "items": [
       {
         "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
@@ -1041,8 +1041,8 @@
   },
   "month": {
     "start": "2027-01-01T00:00:00+08:00",
-    "end": "2027-01-01T23:45:04+00:00",
-    "total": 104,
+    "end": "2027-01-02T06:31:00+00:00",
+    "total": 124,
     "items": [
       {
         "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -1190,6 +1190,20 @@
     "by_category": {
       "AI": [
         {
+          "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+          "link": "https://www.qbitai.com/2027/01/520632.html",
+          "date": "2027-01-01T14:33:22+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "AI"
+          ],
+          "sources": [
+            "量子位"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
           "title": "Until breathing feels good",
           "link": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
           "date": "2027-01-01T10:00:00+00:00",
@@ -1199,6 +1213,62 @@
           ],
           "sources": [
             "MIT Technology Review"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "把AI训疯的研究，顶会ICLR给全满分",
+          "link": "https://www.qbitai.com/2027/01/520618.html",
+          "date": "2027-01-01T08:24:00+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "AI"
+          ],
+          "sources": [
+            "量子位"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+          "link": "https://www.qbitai.com/2027/01/520603.html",
+          "date": "2027-01-01T08:22:55+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "AI"
+          ],
+          "sources": [
+            "量子位"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
+          "link": "https://www.qbitai.com/2027/01/520542.html",
+          "date": "2027-01-01T07:36:24+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "AI"
+          ],
+          "sources": [
+            "量子位"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "OpenAI也在偷偷回传用户隐私数据……",
+          "link": "https://www.qbitai.com/2027/01/520518.html",
+          "date": "2027-01-01T07:35:00+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "AI"
+          ],
+          "sources": [
+            "量子位"
           ],
           "source_count": 1,
           "observed_days": 1
@@ -1248,9 +1318,9 @@
           "observed_days": 2
         },
         {
-          "title": "[程序员] agy 又重置了，时间紧任务重",
-          "link": "https://www.v2ex.com/t/1269359",
-          "date": "2027-01-01T23:30:42+00:00",
+          "title": "[分享创造] 在高铁上手机开热点被烧到 50.7°C 强杀两次后，我写了个 480 KB 原生 Mac 菜单栏工具 HushDock",
+          "link": "https://www.v2ex.com/t/1269408",
+          "date": "2027-01-02T06:30:26+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -1262,9 +1332,9 @@
           "observed_days": 1
         },
         {
-          "title": "[分享创造] 一个自动标注难词的 实时翻译字幕 app，送兑换码",
-          "link": "https://www.v2ex.com/t/1269358",
-          "date": "2027-01-01T23:16:55+00:00",
+          "title": "[游戏] eros3.ai 高度可自定义的角色扮演游戏",
+          "link": "https://www.v2ex.com/t/1269407",
+          "date": "2027-01-02T06:29:25+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
@@ -1276,71 +1346,71 @@
           "observed_days": 1
         },
         {
-          "title": "Is there anything left in the dream of cold fusion?",
-          "link": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
-          "date": "2027-01-01T22:25:11+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Hacker News"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Weirdstuff Warehouse Reopens",
-          "link": "https://weirdstuff.com/",
-          "date": "2027-01-01T22:17:40+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Hacker News"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
-          "link": "https://www.heliosinc.ai/engineer",
-          "date": "2027-01-01T21:00:50+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Hacker News"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Detecting speech without AI in just 18 KiB of C",
-          "link": "https://arxiv.org/abs/2612.49265",
-          "date": "2027-01-01T20:54:03+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "开发"
-          ],
-          "sources": [
-            "Hacker News"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "[分享创造] 新人作品：缪斯围观，Muse 学习讨论的地方，欢迎围观提意见",
-          "link": "https://www.v2ex.com/t/1269357",
-          "date": "2027-01-01T20:35:17+00:00",
+          "title": "[分享创造] 做了个开源中文桌面助手，想请大家试一条能被打断的口令",
+          "link": "https://www.v2ex.com/t/1269406",
+          "date": "2027-01-02T06:17:15+00:00",
           "date_is_observed": false,
           "categories": [
             "开发"
           ],
           "sources": [
             "V2EX"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "[Telegram] 做了个浏览器插件：从 Telegram 网页版下载视频，相册按顺序保存、断了能续传",
+          "link": "https://www.v2ex.com/t/1269405",
+          "date": "2027-01-02T06:10:32+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "V2EX"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "[分享创造] 8-Zip 比 7-zip 快一点",
+          "link": "https://www.v2ex.com/t/1269404",
+          "date": "2027-01-02T06:04:58+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "V2EX"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "Stewart Brand Has Died",
+          "link": "http://oldvcr.blogspot.com/2027/01/stewart-brand-has-died.html",
+          "date": "2027-01-02T05:40:22+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+          "link": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+          "date": "2027-01-02T04:43:15+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "开发"
+          ],
+          "sources": [
+            "Hacker News"
           ],
           "source_count": 1,
           "observed_days": 1
@@ -1388,6 +1458,20 @@
           ],
           "source_count": 1,
           "observed_days": 2
+        },
+        {
+          "title": "App+1 | 光韵：让 Mac 的多屏亮度更好调节",
+          "link": "https://sspai.com/post/121503",
+          "date": "2027-01-02T03:02:27+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "科技"
+          ],
+          "sources": [
+            "少数派"
+          ],
+          "source_count": 1,
+          "observed_days": 1
         },
         {
           "title": "Plaud says a hacker may have accessed your private recordings and conversations",
@@ -1472,20 +1556,6 @@
           ],
           "source_count": 1,
           "observed_days": 1
-        },
-        {
-          "title": "2026 年可能是程序员停止手写代码的第一年",
-          "link": "https://www.solidot.org/story?sid=86317",
-          "date": "2027-01-01T15:07:41+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "科技"
-          ],
-          "sources": [
-            "Solidot"
-          ],
-          "source_count": 1,
-          "observed_days": 1
         }
       ],
       "综合": [
@@ -1548,6 +1618,62 @@
           "observed_days": 2
         },
         {
+          "title": "What we know about US and Israel's latest strikes on Iran",
+          "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+          "date": "2027-01-02T06:21:36+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合"
+          ],
+          "sources": [
+            "BBC World"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "美國和以色列再度攻擊伊朗：中東戰火重燃，目前已知什麼？",
+          "link": "https://www.bbc.com/zhongwen/articles/cmr44zdnqpe2o/trad",
+          "date": "2027-01-02T04:26:32+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合"
+          ],
+          "sources": [
+            "BBC 中文"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "特朗普重燃伊朗戰火，與國會的政治較量一觸即發",
+          "link": "https://www.bbc.com/zhongwen/articles/c6eqqg1xl7nwo/trad",
+          "date": "2027-01-02T04:07:20+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合"
+          ],
+          "sources": [
+            "BBC 中文"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
+          "title": "美國以色列大規模攻擊伊朗　哈梅內伊下落未明特朗普稱或已身亡",
+          "link": "https://www.bbc.com/zhongwen/articles/crz99y1j12y5o/trad",
+          "date": "2027-01-02T03:35:07+00:00",
+          "date_is_observed": false,
+          "categories": [
+            "综合"
+          ],
+          "sources": [
+            "BBC 中文"
+          ],
+          "source_count": 1,
+          "observed_days": 1
+        },
+        {
           "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
           "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo",
           "date": "2027-01-01T18:18:02+00:00",
@@ -1565,62 +1691,6 @@
           "title": "Inside Havana shipyard targeted by US strikes",
           "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko",
           "date": "2027-01-01T17:12:38+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合"
-          ],
-          "sources": [
-            "BBC World"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-          "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
-          "date": "2027-01-01T16:22:45+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合"
-          ],
-          "sources": [
-            "BBC World"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-          "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o",
-          "date": "2027-01-01T15:21:46+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合"
-          ],
-          "sources": [
-            "BBC World"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "賴清德稱「和平不能只靠一紙協定」 元旦演說能看到些什麼",
-          "link": "https://www.bbc.com/zhongwen/articles/c6d77g3qdypxo/trad",
-          "date": "2027-01-01T13:44:55+00:00",
-          "date_is_observed": false,
-          "categories": [
-            "综合"
-          ],
-          "sources": [
-            "BBC 中文"
-          ],
-          "source_count": 1,
-          "observed_days": 1
-        },
-        {
-          "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-          "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
-          "date": "2027-01-01T13:10:09+00:00",
           "date_is_observed": false,
           "categories": [
             "综合"
